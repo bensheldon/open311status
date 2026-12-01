@@ -4,27 +4,33 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
       interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
     open-pull-requests-limit: 10
     allow:
       - dependency-type: "all"
     groups:
-      bundler-lint:
+      bundler:
         patterns:
-          - "rubocop"
-          - "rubocop-*"
-          - "herb"
-      bundler-dev:
-        dependency-type: "development"
-        update-types:
-          - minor
-          - patch
-      bundler-all:
-        update-types:
-          - minor
-          - patch
-        exclude-patterns:
-          - rails
+          - "*"
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
+    open-pull-requests-limit: 10
+    groups:
+      npm:
+        patterns:
+          - "*"
