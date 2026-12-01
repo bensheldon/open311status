@@ -12,7 +12,7 @@ gem 'draper'
 gem 'font_assets'
 gem 'font-awesome-rails'
 # faraday_middleware 0.14 (via open311) calls JSON.parse with 2 positional args, removed in json 3
-gem 'json', '< 3'
+gem 'json', '< 4'
 gem 'kramdown'
 gem 'open311', github: 'bensheldon/open311', branch: 'api_headers'
 gem 'parklife'
