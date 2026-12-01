@@ -3,8 +3,8 @@ updates:
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: monthly
-      time: "08:55"
+      interval: cron
+      cronjob: "55 8 1 * *"
       timezone: "America/Los_Angeles"
     groups:
       github-actions:
@@ -13,8 +13,8 @@ updates:
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
-      interval: monthly
-      time: "08:55"
+      interval: cron
+      cronjob: "55 8 1 * *"
       timezone: "America/Los_Angeles"
     open-pull-requests-limit: 10
     allow:
@@ -26,8 +26,8 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: monthly
-      time: "08:55"
+      interval: cron
+      cronjob: "55 8 1 * *"
       timezone: "America/Los_Angeles"
     open-pull-requests-limit: 10
     groups:
