@@ -4,6 +4,8 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
     groups:
       github-actions:
         patterns:
@@ -12,6 +14,8 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
     open-pull-requests-limit: 10
     allow:
       - dependency-type: "all"
@@ -23,6 +27,8 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
+      time: "08:55"
+      timezone: "America/Los_Angeles"
     open-pull-requests-limit: 10
     groups:
       npm:
