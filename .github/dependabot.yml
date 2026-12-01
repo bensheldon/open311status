@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: monthly
+    groups:
+      github-actions:
+        patterns:
+          - "*"
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
@@ -12,19 +16,15 @@ updates:
     allow:
       - dependency-type: "all"
     groups:
-      bundler-lint:
+      bundler:
         patterns:
-          - "rubocop"
-          - "rubocop-*"
-          - "herb"
-      bundler-dev:
-        dependency-type: "development"
-        update-types:
-          - minor
-          - patch
-      bundler-all:
-        update-types:
-          - minor
-          - patch
-        exclude-patterns:
-          - rails
+          - "*"
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 10
+    groups:
+      npm:
+        patterns:
+          - "*"
