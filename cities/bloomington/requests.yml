@@ -1,0 +1,1902 @@
+---
+- service_request_id: 215859
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-05T16:24:33-05:00'
+  updated_datetime: '2026-12-05T16:24:43-05:00'
+  expected_datetime:
+  address: Limestone Crossing on Basswood
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "There is a parking lot light that has been out for months. I reported it twice to management and maintenance and nothing was done.\r\n\r\nThe light faces building 560 and is on a grassy island between two parking areas."
+- service_request_id: 215860
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-05T16:25:23-05:00'
+  updated_datetime: '2026-12-05T16:25:29-05:00'
+  expected_datetime:
+  address: Limestone Crossing on Basswood
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "There is a parking lot light that has been out for months. I reported it twice to management and maintenance and nothing was done.\r\n\r\nThe light faces building 560 and is on a grassy island between two parking areas."
+- service_request_id: 215861
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-05T16:26:05-05:00'
+  updated_datetime: '2026-12-05T16:26:11-05:00'
+  expected_datetime:
+  address: Limestone Crossing on Basswood
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "There is a parking lot light that has been out for months. I reported it twice to management and maintenance and nothing was done.\r\n\r\nThe light faces building 560 and is on a grassy island between two parking areas."
+- service_request_id: 215862
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-05T16:26:47-05:00'
+  updated_datetime: '2026-12-05T16:26:52-05:00'
+  expected_datetime:
+  address: Limestone Crossing Apts. on S. BASSWOOD
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "There is a parking lot light that has been out for months. I reported it twice to management and maintenance and nothing was done.\r\n\r\nThe light faces building 560 and is on a grassy island between two parking areas."
+- service_request_id: 215863
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:02:36-05:00'
+  updated_datetime: '2026-12-05T22:02:36-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215864
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:02:44-05:00'
+  updated_datetime: '2026-12-05T22:02:44-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215865
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:02:48-05:00'
+  updated_datetime: '2026-12-05T22:02:48-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215866
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:02:49-05:00'
+  updated_datetime: '2026-12-05T22:02:49-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215867
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:02:55-05:00'
+  updated_datetime: '2026-12-05T22:02:55-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215868
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:03:08-05:00'
+  updated_datetime: '2026-12-05T22:03:08-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215869
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:03:21-05:00'
+  updated_datetime: '2026-12-05T22:03:21-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215870
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:04:04-05:00'
+  updated_datetime: '2026-12-05T22:04:11-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215871
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-05T22:05:05-05:00'
+  updated_datetime: '2026-12-05T22:05:12-05:00'
+  expected_datetime:
+  address: Dodds and S College
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "'Wolfe's Lawn Care' sign in the grass on your right hand side, most likely in the ROW, when you are coming from the Kroger store, heading towards S Walnut, at the place where Dodds and S College merge."
+- service_request_id: 215872
+  status: open
+  service_name: Street Trees
+  service_code: 89
+  agency_responsible: Parks and Recreation
+  requested_datetime: '2026-12-06T09:24:14-05:00'
+  updated_datetime: '2026-12-06T09:24:14-05:00'
+  expected_datetime:
+  address: Highland & Winslow
+  lat: 39.13665390014648
+  long: -86.51749420166016
+  description: Tree down on Highland near Winslow and Winslow Park
+- service_request_id: 215873
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-06T09:49:38-05:00'
+  updated_datetime: '2026-12-06T09:49:38-05:00'
+  expected_datetime:
+  address: 1026 E Azalea Ln
+  address_id: 16546
+  zipcode: '47401'
+  lat: 39.1437873840332
+  long: -86.51952362060547
+  description: Behind my house is a culvert that the City maintains on City property. I have requested it be cleaned out and perhaps the city did. However, when rains like this happen, it is going to flood my home. So depending on how much more rain we get today my basement could be flooded and the city liable for not cleaning the culvert that they maintain.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/6/6b157602cf78c
+- service_request_id: 215874
+  status: open
+  service_name: Trails
+  service_code: 47
+  agency_responsible: Parks and Recreation
+  requested_datetime: '2026-12-06T10:49:55-05:00'
+  updated_datetime: '2026-12-06T10:49:55-05:00'
+  expected_datetime:
+  address: 921 W Cardinal CT
+  address_id: 16647
+  zipcode: '47403'
+  lat: 39.14392852783203
+  long: -86.5453872680664
+  description: Drainage culvert is full, and leading to substantial flooding in my backyard. The scrub plants, including invasive honeysuckle and bittersweet, are catching debris and causing water to divert directly into my backyard. It appears the culvert isn't wide enough to handle the amount of drainage coming from the park.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/6/6b1584240e28e
+- service_request_id: 215875
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-06T11:02:45-05:00'
+  updated_datetime: '2026-12-06T11:02:45-05:00'
+  expected_datetime:
+  address: 1034 E Azalea LN
+  address_id: 29090
+  zipcode: '47401'
+  lat: 39.14408111572266
+  long: -86.51920318603516
+  description: Clogged storm drain is causing major flooding on Azalea.
+- service_request_id: 215876
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-06T13:11:50-05:00'
+  updated_datetime: '2026-12-06T13:11:51-05:00'
+  expected_datetime:
+  address: 109 E Blue Ridge DR
+  address_id: 4854
+  zipcode: '47408'
+  lat: 39.19741058349609
+  long: -86.53401947021484
+  description: Drainage culvert on north side of Blue Ridge Drive that goes under Walnut is clogged with debris and is flooding Walnut and backing up on my property. There is also a dead deer floating in water.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/6/6b15a567baa64
+- service_request_id: 215877
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-06T13:57:26-05:00'
+  updated_datetime: '2026-12-06T13:57:26-05:00'
+  expected_datetime:
+  address: RCA Community Park
+  lat: 39.14462280273438
+  long: -86.54552459716797
+  description: The City owned trees’ leaves should NOT be the responsibility of property owners on RCA Park Drive! I know that the City stopped cleaning up leaves, and never adjusted OUR property taxes to compensate for the lack of cleanup that used happen ALWAYS every fall (clogging up drainage, etc!)! Also, the City wants to DOUBLE our sanitation pickup rate??? Our right as taxpayers should include leaf cleanup! Regardless of your thoughts on hiking up our sanitation rates!
+- service_request_id: 215878
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-06T15:38:09-05:00'
+  updated_datetime: '2026-12-06T15:38:09-05:00'
+  expected_datetime: '2026-12-15T15:38:09-05:00'
+  address: 1111 W Meadow LN
+  address_id: 2768
+  zipcode: '47404'
+  lat: 39.1948127746582
+  long: -86.5447769165039
+  description: A dumpster has been in the driveway for many months and is full, with trash piling up behind it.
+- service_request_id: 215879
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-06T17:16:51-05:00'
+  updated_datetime: '2026-12-06T17:16:52-05:00'
+  expected_datetime:
+  address: 1970 S Bernard DR
+  address_id: 74478
+  zipcode: '47403'
+  lat: 39.14649963378906
+  long: -86.54551696777344
+  description: Now that the pavement is down to connect Powerline trail to the RCA Park trail, all the rainwater floods down the walking path connecting to Bernard drive. It turns the walking path that connects to my front door into a river! Is there some way to divert or contain the rainwater so that it doesnt all go down this path? The trail connection is making stormwater concerns much worse is this neighborhood.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/6/6b15ded4a5b24
+- service_request_id: 215880
+  status: open
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-06T21:50:08-05:00'
+  updated_datetime: '2026-12-06T21:50:08-05:00'
+  expected_datetime:
+  address: Where Dodds and S College Mall merge
+  description: 'Going towards S Walnut, coming from Kroger, on the right hand side is a sign in the grass: Wolfe''s Lawncare.'
+- service_request_id: 215881
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-06T21:59:53-05:00'
+  updated_datetime: '2026-12-06T21:59:53-05:00'
+  expected_datetime:
+  address: 600 S College Ave
+  lat: 39.15903472900391
+  long: -86.53524780273438
+  description: "For the urban forester:\r\nVandalised or hit young tree (destroyed) next to the bus stop in front of Kroger's."
+- service_request_id: 215882
+  status: open
+  service_name: Website & Web Services Feedback
+  service_code: 53
+  agency_responsible: Information and Technology Services
+  requested_datetime: '2026-12-07T01:28:02-05:00'
+  updated_datetime: '2026-12-07T01:28:02-05:00'
+  expected_datetime: '2026-12-09T01:28:02-05:00'
+  description: failure to provide care
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b1651f2c27a9
+- service_request_id: 215883
+  status: open
+  service_name: Blocked Street
+  service_code: 17
+  agency_responsible: Engineering
+  requested_datetime: '2026-12-07T08:36:34-05:00'
+  updated_datetime: '2026-12-07T08:36:35-05:00'
+  expected_datetime:
+  address: 2401 E Canada DR
+  address_id: 23299
+  zipcode: '47401'
+  lat: 39.12784957885742
+  long: -86.50996398925781
+  description: Someone left their black gmc suv parked in front of the stop sign, it makes it hard to see when making right turns from E Canada Drive or making a left turn from The Stands Rd, additionally it makes it unsafe for people turning at the same time, this car has been here since before thanksgiving
+- service_request_id: 215884
+  status: closed
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-07T09:10:24-05:00'
+  updated_datetime: '2026-12-07T09:13:15-05:00'
+  expected_datetime:
+  address: 320 W 8th ST
+  address_id: 23379
+  zipcode: '47404'
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "Repeal your rainbow surrender commies supporters fagit raises. \r\n\r\nIn fact, what we need to do is hold a county wide fagit rainbow flag burning day.  \r\n\r\nStop flying the fagit rainbow flag on the flag pole."
+- service_request_id: 215885
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-07T09:45:44-05:00'
+  updated_datetime: '2026-12-07T09:45:44-05:00'
+  expected_datetime:
+  description: No complaints, just wanted to thank the uReport team for doing a great job with prompt responses and gracefully fielding everyone's issues. I'm not always impressed with the city but I am always impressed by you guys.
+- service_request_id: 215886
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-07T10:18:53-05:00'
+  updated_datetime: '2026-12-07T10:18:53-05:00'
+  expected_datetime: '2026-12-14T10:18:53-05:00'
+  address: 201 N Indiana AVE
+  address_id: 3984
+  zipcode: '47408'
+  lat: 39.1678352355957
+  long: -86.52696990966797
+  description: "In Sunday morning's heavy rains, the intersection of 7th and Indiana at Dunn meadow flooded. Someone wisely blocked Indiana with traffic cones.\r\nThat was good. Thank you.\r\nUnfortunately, the conrs were placed close to the water,  in a way that made it seem reasonable to divert west to an alley.\r\n Driving W, the alley dipped into alarmingly deep water. I made it through, but it was not ideal. No warning, it looked like all the other puddles. But it was up into my radiator.\r\n\r\nMy request: in the future, block Indiana a bit farther south so people know to take Kirkwood, or 4th or 3d to avoid the deep stuff in the alleys.  In my experience, people generally do what we are told. Please \"tell\" us where is safer to drive by putting cones next to the street you want us to take, eg the N side of Kirkwood/ Indiana.\r\n\r\nThanks! It must have been a scramble to deal with sudden flooding like that."
+- service_request_id: 215887
+  status: open
+  service_name: Parking Meters and Citations
+  service_code: 44
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-07T10:43:38-05:00'
+  updated_datetime: '2026-12-07T10:43:38-05:00'
+  expected_datetime:
+  address: 134 N Walnut ST
+  address_id: 30189
+  zipcode: '47404'
+  lat: 39.16743850708008
+  long: -86.53327178955078
+  description: "Parking meter was not recognizing credit/debit cards\r\n\r\nMeter #: 6THE102-B\r\n\r\nMeter appeared to be functioning but did not react to card being inserted."
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b16d42adab15
+- service_request_id: 215888
+  status: open
+  service_name: Trails
+  service_code: 47
+  agency_responsible: Parks and Recreation
+  requested_datetime: '2026-12-07T10:50:34-05:00'
+  updated_datetime: '2026-12-07T10:50:34-05:00'
+  expected_datetime:
+  description: "The crossing signal on the north side of where the Clear Creek Trail crosses Victor Pike is not working. The signal on the south side was functioning properly.\r\n\r\nSee #215734 which was closed without resolving the issue. I tested it today and it still does not function. The north side signal still does not work but the south side does. This is likely due to the signals were installed incorrectly. I believe that the north signal was installed on the south side and the south signal was installed on the north side which positioned the solar panels to the north which doesn't provide enough power to keep the batteries topped off. I am there early in the morning (between 7 and 8 AM)."
+- service_request_id: 215889
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-07T10:59:51-05:00'
+  updated_datetime: '2026-12-07T10:59:51-05:00'
+  expected_datetime:
+  address: 1107 E Sheridan DR
+  address_id: 15087
+  zipcode: '47401'
+  lat: 39.15622329711914
+  long: -86.51953887939453
+  description: We live at the intersection of Sheridan and Ballantine and continue to battle massive amounts of water. In 2016 our basement flooded with what we believe was city water due to a water main leak under our house. We have multiple sump pumps running constantly. During significant rainfalls we have large ponds of water accumulating on the southeast corner of our lawn (the same thing happens to our neighbor across the road on at 1223 E Sheridan Dr). When it storms the water will often flow down Sheridan and Ballantine and make it difficult to drive on these roads. It's quite bad!!!
+- service_request_id: 215890
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-07T12:01:32-05:00'
+  updated_datetime: '2026-12-07T12:01:32-05:00'
+  expected_datetime:
+  address: 4540 N Jewel LN
+  address_id: 62580
+  zipcode: '47404'
+  lat: 39.21482467651367
+  long: -86.62821197509766
+  description: There is a small tan pit mix that is always outside. She has an igloo dog house but doesn't have any hay/straw to help keep her warm. Just blankets that get wet when it rains. She looks malnourished.
+- service_request_id: 215891
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-07T12:33:20-05:00'
+  updated_datetime: '2026-12-07T12:33:20-05:00'
+  expected_datetime: '2026-12-16T12:33:20-05:00'
+  address: 3428 S Oaklawn CIR
+  address_id: 25145
+  zipcode: '47401'
+  lat: 39.12968444824219
+  long: -86.5007095336914
+  description: Trash bag on ground 12/7 Sunday
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b16ede105d07
+- service_request_id: 215892
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-07T13:07:40-05:00'
+  updated_datetime: '2026-12-07T13:07:40-05:00'
+  expected_datetime:
+  address: 109 E Blue Ridge Dr
+  address_id: 4854
+  zipcode: '47408'
+  lat: 39.19744491577148
+  long: -86.53396606445312
+  description: Dead deer laying beside northbound Walnut Street just north of E Blue Ridge.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b16f5ed6876d
+- service_request_id: 215894
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-07T14:22:36-05:00'
+  updated_datetime: '2026-12-07T14:26:43-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15811920166016
+  long: -86.52885437011719
+  description: A white truck is parked in the yard, facing the wrong direction
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b17077cefb06
+- service_request_id: 215895
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-07T14:32:12-05:00'
+  updated_datetime: '2026-12-07T14:49:39-05:00'
+  expected_datetime:
+  address: North side of Third Street, just west of the trail on the overpass
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: Lots of trash strewn along sidewalk
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b1709bd58108
+- service_request_id: 215896
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Utilities T & D
+  requested_datetime: '2026-12-07T15:00:07-05:00'
+  updated_datetime: '2026-12-07T15:01:53-05:00'
+  expected_datetime: '2026-12-14T15:00:07-05:00'
+  address: Lower Cascades Park
+  lat: 39.1965446472168
+  long: -86.5365982055664
+  description: Can you send a street sweeper down here? There’s a lot of debris in the road on lower Cascades near the south end of the park? Thanks in advance.
+- service_request_id: 215897
+  status: open
+  service_name: Blocked Street
+  service_code: 17
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-07T16:02:05-05:00'
+  updated_datetime: '2026-12-07T16:04:02-05:00'
+  expected_datetime:
+  address: 210 S Grant ST
+  address_id: 15387
+  zipcode: '47408'
+  lat: 39.16515731811523
+  long: -86.53005981445312
+  description: "This 2 cars has been parked there since 13:56 ( pictured attached ) until now. Please give them a ticket for blocking the alley for over 2 hours. Thank you \r\nPs : alley next to Cafe Bali"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/7/6b171ecdce632
+- service_request_id: 215898
+  status: open
+  service_name: Nuisance Lights
+  service_code: 94
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-07T16:21:24-05:00'
+  updated_datetime: '2026-12-07T16:21:24-05:00'
+  expected_datetime:
+  address: 1700 N Walnut ST
+  address_id: 13688
+  zipcode: '47404'
+  lat: 39.18191528320312
+  long: -86.53303527832031
+  description: 'Following up on Case #214547, location and brightness of light has not changed at all since NOV was issued and continues to disrupt visibility and sleep.'
+- service_request_id: 215899
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-07T16:30:04-05:00'
+  updated_datetime: '2026-12-07T16:30:04-05:00'
+  expected_datetime: '2026-12-16T16:30:04-05:00'
+  address: 1034 E Azalea LN
+  address_id: 29090
+  zipcode: '47401'
+  lat: 39.14408111572266
+  long: -86.51920318603516
+  description: Homeowner disposes of construction debris, recreational equipment (inflatable bounce house, trampoline, basketball goal, etc.), and yard waste over the fence in his backyard, which backs up to Walnut Woods. With the substantial rain we had over the weekend, water in the "creek" that runs behind the houses, a lot of debris was washed downstream leaving it for other residents to clean up. The debris also gets caught in a drainage pipe downstream causing flooding. It's a mess and getting worse with time as he has been doing this for years.
+- service_request_id: 215901
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-07T17:22:44-05:00'
+  updated_datetime: '2026-12-07T17:22:44-05:00'
+  expected_datetime:
+  address: Hyde Park
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: There is a dead deer on Sare Raod near Hyde Park Bloomington.
+- service_request_id: 215902
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-07T17:26:50-05:00'
+  updated_datetime: '2026-12-07T17:26:50-05:00'
+  expected_datetime:
+  address: 1306 1/2 W 6th ST
+  address_id: 20868
+  zipcode: '47404'
+  lat: 39.16781234741211
+  long: -86.55021667480469
+  description: 'URGENT: The open-air drainage ditch that runs along the eastern edge of my property (on the right side of the house, as you''re looking at the house from the street) is backing up during heavy rains. I believe this is due to too much accumulation of debris, sticks, logs, brush, etc. as the water enters the underground drainage which the creek/ditch connects to on West 6th Street. Over the past weekend (Dec. 5-6, 2026), during the heavy rains, my home was almost flooded because of this drain blockage. Please clean out this drainage ditch and the underground drainage as soon as possible to avoid problems with future floodwaters damaging my house. THANK YOU SO MUCH!'
+- service_request_id: 215903
+  status: open
+  service_name: Biking & Walking
+  service_code: 66
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-07T19:29:21-05:00'
+  updated_datetime: '2026-12-07T19:29:21-05:00'
+  expected_datetime:
+  address: Fee & 11th @ Business School
+  lat: 39.17276000976562
+  long: -86.51895904541016
+  description: Crosswalk markings on Fee Lane between 10th and 17th street are completely worn away.  There are 4 crosswalks that are no longer visible to traffic.  Given that Eagleson is closed this year for bridge repairs, there is a lot of extra traffic on Fee and the situation is dangerous.
+- service_request_id: 215905
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:10-05:00'
+  updated_datetime: '2026-12-08T05:57:10-05:00'
+  expected_datetime:
+  address: 346 S Davisson ST
+  address_id: 28372
+  zipcode: '47403'
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215906
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:18-05:00'
+  updated_datetime: '2026-12-08T05:57:18-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215907
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:20-05:00'
+  updated_datetime: '2026-12-08T05:57:20-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215908
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:21-05:00'
+  updated_datetime: '2026-12-08T05:57:21-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215909
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:22-05:00'
+  updated_datetime: '2026-12-08T05:57:22-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215910
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:23-05:00'
+  updated_datetime: '2026-12-08T05:57:23-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215911
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:24-05:00'
+  updated_datetime: '2026-12-08T05:57:24-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215912
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:25-05:00'
+  updated_datetime: '2026-12-08T05:57:25-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215913
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:27-05:00'
+  updated_datetime: '2026-12-08T05:57:27-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215914
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:27-05:00'
+  updated_datetime: '2026-12-08T05:57:27-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215915
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T05:57:29-05:00'
+  updated_datetime: '2026-12-08T05:57:29-05:00'
+  expected_datetime:
+  lat: 39.16299057006836
+  long: -86.54573822021484
+  description: Non stop barking dogs. At 4 am these obnoxious dogs disrupt my sleep at entire neighborhood. I’ve called I’ve begged and the cob does nothing. It’s like these city codes are not even real.   My peace of mind is being destroyed by these totally negligent and irresponsible dog owners. I am going to file a formal complaint with the mayor’s office and city council for the city of Bloomington’s total corruption and lack of accountability regarding municipal codes not being followed or enforced. Do something. Please. I have talked with neighbors and everyone agrees these dogs are out of control and if they escape a neighbor said they can be shot as they are loose. I’m not sure about that. I do not have a camera pointed at their house 24 hours a day to show you how they bark all the time at anything. And it’s loud, and pierces through everything. Fine the dog owners demand bark collars like many apartments and condos do. Get this corrected. I have consulted a lawyer and it is the city’s responsibility to correct noise violations by dogs.
+- service_request_id: 215916
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T05:59:09-05:00'
+  updated_datetime: '2026-12-08T05:59:09-05:00'
+  expected_datetime: '2026-12-17T05:59:09-05:00'
+  address: 345 S Davisson St
+  lat: 39.16303253173828
+  long: -86.54547119140625
+  description: Huge couch impeding sidewalk.for more than a week
+- service_request_id: 215917
+  status: open
+  service_name: Excessive Growth
+  service_code: 2
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T06:00:49-05:00'
+  updated_datetime: '2026-12-08T06:00:49-05:00'
+  expected_datetime: '2026-12-17T06:00:49-05:00'
+  address: 346 S Buckner ST
+  address_id: 27469
+  zipcode: '47403'
+  lat: 39.1629524230957
+  long: -86.54474639892578
+  description: Overgrown yard and fence can’t see at four way stop
+- service_request_id: 215918
+  status: open
+  service_name: Excessive Growth
+  service_code: 2
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T06:00:51-05:00'
+  updated_datetime: '2026-12-08T06:00:51-05:00'
+  expected_datetime: '2026-12-17T06:00:51-05:00'
+  address: 346 S Buckner ST
+  address_id: 27469
+  zipcode: '47403'
+  lat: 39.1629524230957
+  long: -86.54474639892578
+  description: Overgrown yard and fence can’t see at four way stop
+- service_request_id: 215919
+  status: open
+  service_name: Excessive Growth
+  service_code: 2
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T06:00:55-05:00'
+  updated_datetime: '2026-12-08T06:00:55-05:00'
+  expected_datetime: '2026-12-17T06:00:55-05:00'
+  address: 346 S Buckner ST
+  address_id: 27469
+  zipcode: '47403'
+  lat: 39.1629524230957
+  long: -86.54474639892578
+  description: Overgrown yard and fence can’t see at four way stop
+- service_request_id: 215920
+  status: closed
+  service_name: Request a new Street Light
+  service_code: 93
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T06:50:02-05:00'
+  updated_datetime: '2026-12-08T07:31:25-05:00'
+  expected_datetime:
+  address: 1702 E Caradon Hill
+  address_id: 21026
+  zipcode: '47401'
+  lat: 39.13677978515625
+  long: -86.5126724243164
+  description: "Requesting a street light at junction of Wexley and Caradon Hill\r\nFog the other day made it very difficult to see"
+- service_request_id: 215921
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T10:30:36-05:00'
+  updated_datetime: '2026-12-08T10:30:36-05:00'
+  expected_datetime:
+  address: 1351 South College Mall Road
+  address_id: 18952
+  zipcode: '47401'
+  lat: 39.150634765625
+  long: -86.49781036376953
+  description: "I'd like to request that the sidewalk be cleared of mud that has covered the path at the NE corner of College Mall and Moores Pike. \r\n\r\nThank you =)"
+- service_request_id: 215922
+  status: open
+  service_name: Biking & Walking
+  service_code: 66
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T10:37:51-05:00'
+  updated_datetime: '2026-12-08T10:37:51-05:00'
+  expected_datetime:
+  address: Gates Dr & Runkle Way
+  lat: 39.16633987426758
+  long: -86.57599639892578
+  description: "Subject: Request for West 3rd Street Corridor Pedestrian Study: Crosswalks, Traffic Calming, and Weather-Safe Transit Benches (N. Jacob Dr, N. Gates Dr, S. Liberty Dr & Walmart Corridor)\r\nCore Request: A Pedestrian Corridor Study & Transit Partnership\r\n I am submitting this uReport to formally request a pedestrian safety and connectivity corridor study for the West 3rd Street retail area, specifically focusing on N. Jacob Drive, N. Gates Drive, S. Liberty Drive, and the Whitehall Crossing / Walmart commercial corridor, with the goal of implementing marked crosswalks, traffic calming, and partnering with Bloomington Transit to install durable, weather-safe benches.\r\n A large share of the people who staff Bloomington's hospitality, retail, and service jobs are paid wages too low to afford a personal vehicle, meaning they rely directly on public transit and walking to get to work and run basic errands. Right now, the infrastructure around these workplaces and affordable stores is built almost exclusively for cars.\r\n Appreciation for West 3rd Street & My Perspective:\r\n First, I want to thank the City for the crosswalk and pedestrian safety improvements installed along West 3rd Street. Those upgrades were needed for a very long time and have made a real difference along the main road. However, the moment a person steps off West 3rd Street into the surrounding shopping plazas, this side of town remains overwhelmingly car-centric and hostile to anyone on foot, on a bike, or riding the bus.\r\n I am writing as a long-time Bloomington cyclist, pedestrian, and transit rider who frequently works in customer-facing service roles. Through my work and daily travel, I speak regularly with coworkers, customers, and neighbors who face these exact same hazards every day. While I understand parts of this corridor involve Monroe County boundaries, Bloomington Transit, or private retail property, I am asking the City to lead a corridor review and coordinate with those partners.\r\n Key Infrastructure & Pedestrian Safety Findings:\r\n * A textbook \"stroad\" and hazardous parking-lot environment: The connecting drives and surrounding roads in this retail zone function like stroads: neither safe, walkable neighborhood streets nor controlled highways, just wide corridors where cars travel far too fast while constantly turning in and out of commercial driveways. Even walking through the interconnected parking lots (such as between Style Encore and Fresh Thyme Market or Buy Low, the former Big Lots space) is genuinely dangerous. Drivers do not expect to see people on foot, and I nearly get hit almost every time I walk through there.\r\n  * Disconnected plazas, wasted hours, and lost commerce: Because adjacent plazas are cut off from one another without safe crosswalks, basic errands turn into exhausting ordeals. For example, if I go to Style Encore on my day off to sell clothes, it takes 45 minutes or more for staff to go through my items, yet there is nowhere safe to walk while waiting unless I risk crossing unmarked traffic or spend 20 minutes detouring all the way down to West 3rd Street and back. People avoid local businesses altogether because planning a single errand feels like planning an entire day around hostile infrastructure. Making this area safer will increase local commerce and support employment.\r\n  * First-mile / last-mile disconnect from bus stops: Once riders step off the bus along West 3rd Street / Highland Village, there are no safe, marked crosswalks connecting bus stops to major workplaces and affordable stores, such as crossing between the Five Below plaza and Dollar General, walking from Wendy's after using the crosswalk to head north into the nearby shopping plaza or back to the crosswalk along 3rd Street, or crossing S. Liberty Drive / the access road between the Style Encore / Once Upon a Child strip and the Fresh Thyme / Buy Low plaza.\r\n  * Lack of weather-safe seating & removal of existing benches: There is virtually nowhere to sit down on this side of town, and the situation has worsened. One of the only existing benches in the area, located in front of Planet Fitness near the former Jo-Ann Fabrics storefront, was removed some years ago. Beyond that, there is effectively only one bench along N. Gates Drive, no seating near Kroger when bus riders are carrying heavy shopping bags, and nowhere to sit outside Walmart (one of the area's largest employers and most affordable grocers, despite avoiding having a bus stop on its property). You can see the physical evidence of this unmet need in the abandoned shopping carts left around the corridor turned on their sides by people trying to make makeshift benches at the highway-side bus stop in the mud. It is a miserable place to stand in bad weather, with large trucks speeding down the road nearby making it even colder in the winter and the surrounding asphalt making it hotter in the summer. While I understand some shopkeepers have raised concerns about unhoused residents, removing and omitting benches acts as hostile architecture that punishes hospitality workers, transit riders, and shoppers, especially since evening and weekend buses often run only once per hour in all weather conditions. The lack of \"legitimate spaces\" like benches actually makes it more dangerous for shoppers and workers encountering people on foot without similar errands in mind. \r\n  * Unrealistic detours in bad weather: Expecting pedestrians to walk all the way back out to West 3rd Street just to reach a marked crosswalk adds roughly 20 minutes of extra walking, which is hazardous in rain, snow, ice, extreme temperatures, or after dark, forcing people to cross along unprotected desire lines.\r\nSpecific Locations & Improvements Requested:\r\n  * S. Liberty Drive / Access Road (Style Encore & Once Upon a Child to Fresh Thyme & Buy Low): Install marked crosswalks and pedestrian walkways/traffic calming connecting the smaller retail strip (Style Encore, Once Upon a Child) across to the Fresh Thyme Market / Buy Low plaza so shoppers and workers do not have to dodge turning cars in unmarked parking lots or detour out to West 3rd Street.\r\n  * N. Jacob Drive: Add high-visibility crosswalks and traffic-calming measures (speed humps/tables) near Great Clips, Starbucks, and adjacent storefronts/parking lots where pedestrians cross between shops, food spots, and transit routes.\r\n  * N. Gates Drive: Install marked crosswalks and traffic calming connecting the Five Below plaza to the Dollar General plaza, connecting Wendy's to the surrounding parking lots and Five Below plaza, and creating a safe crossing behind/around HomeGoods.\r\n  * Restore & Add Weather-Safe Seating (Planet Fitness / Former Jo-Ann's, N. Gates Drive, Kroger & Walmart Area): Reinstall the removed bench in front of Planet Fitness / former Jo-Ann Fabrics, and partner with Bloomington Transit, county officials, and property owners to install durable, weather-safe benches along N. Gates Drive, near Kroger, and near the Walmart perimeter/bus access points.\r\n Requested Next Steps:\r\n Please initiate a pedestrian connectivity and safety review across S. Liberty Drive, N. Jacob Drive, N. Gates Drive, and the Whitehall Crossing / Walmart / West 3rd Street retail corridor; clarify City, County, Bloomington Transit, and private property responsibilities; and prioritize marked crosswalks, traffic calming, and weather-safe transit seating for Bloomington's workforce and residents. Again, I realize parts of this area involve private or county property, so I ask that the City coordinate across jurisdictions to help fulfill Mayor Thomson's Vision Zero 2039 commitment and Bloomington's Safe Streets for All (SS4A) Transportation Safety Action Plan and Resolution.\r\nThank you for your time and consideration."
+- service_request_id: 215923
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T11:37:01-05:00'
+  updated_datetime: '2026-12-08T11:37:01-05:00'
+  expected_datetime:
+  address: 312 W 3rd St
+  lat: 39.16478729248047
+  long: -86.53665161132812
+  description: Needles, trash all along sidewalk and has been for sometime……
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b18322e49f2b
+- service_request_id: 215924
+  status: closed
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T11:37:26-05:00'
+  updated_datetime: '2026-12-08T12:04:14-05:00'
+  expected_datetime:
+  address: 312 W 3rd St
+  lat: 39.16478729248047
+  long: -86.53665161132812
+  description: Needles, trash all along sidewalk and has been for sometime……
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b183246b12dd
+- service_request_id: 215925
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T12:14:15-05:00'
+  updated_datetime: '2026-12-08T12:14:15-05:00'
+  expected_datetime:
+  address: 503 E 6th St
+  lat: 39.16788864135742
+  long: -86.52821350097656
+  description: Now that the new pole is in place, please fix the gutter here so it no longer poses a tripping hazard
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b183ae7c869b
+- service_request_id: 215926
+  status: open
+  service_name: Unsafe Buildings
+  service_code: 10
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T12:33:39-05:00'
+  updated_datetime: '2026-12-08T12:33:39-05:00'
+  expected_datetime: '2026-12-17T12:33:39-05:00'
+  address: 5960 IN-46
+  lat: 39.22701263427734
+  long: -86.61013793945312
+  description: Due to the conditions of the home I was renting for 7 years now and they are evicting me due to one month behind for the first time, because I refused to pay for this disaster of a place. They are basically robbing us. They do not fix anything. The conditions are so bad that me and my partner have developed asthma from the mold that has developed everywhere due to no ventilation, heat, air, and damages. It is not safe to breathe or live in this garage. I know it would not pass an inspection for safety hazards. What I realized I was paying $540 for 7 years and the landlord is taking money and letting people live in this place. Also let me say the roaches, mice etc. I am uploading pics for you to see.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b183f7396a67
+- service_request_id: 215927
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T14:07:07-05:00'
+  updated_datetime: '2026-12-08T14:07:07-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15818405151367
+  long: -86.52896881103516
+  description: "White truck is parked against traffic. \r\nSend asap please"
+- service_request_id: 215928
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T14:07:19-05:00'
+  updated_datetime: '2026-12-08T14:07:19-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15818405151367
+  long: -86.52896881103516
+  description: "White truck is parked against traffic. \r\nSend asap please"
+- service_request_id: 215929
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T14:07:46-05:00'
+  updated_datetime: '2026-12-08T14:07:46-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15818405151367
+  long: -86.52896881103516
+  description: "White truck is parked against traffic. \r\nSend asap please"
+- service_request_id: 215930
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T14:08:01-05:00'
+  updated_datetime: '2026-12-08T14:08:01-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15818405151367
+  long: -86.52896881103516
+  description: "White truck is parked against traffic. \r\nSend asap please"
+- service_request_id: 215931
+  status: open
+  service_name: Parking on Unimproved Surface
+  service_code: 29
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T14:08:49-05:00'
+  updated_datetime: '2026-12-08T14:08:49-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15816879272461
+  long: -86.52887725830078
+  description: "White truck is parked against traffic. \r\nSend asap please"
+- service_request_id: 215932
+  status: open
+  service_name: Traffic Related Complaints
+  service_code: 12
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T14:10:13-05:00'
+  updated_datetime: '2026-12-08T14:10:13-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15818405151367
+  long: -86.52896881103516
+  description: White truck is again parked illegally - wrong direction and in the yard. Please send a car asap. This is becoming a habit for him.
+- service_request_id: 215933
+  status: closed
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-08T14:15:28-05:00'
+  updated_datetime: '2026-12-08T14:37:04-05:00'
+  expected_datetime:
+  address: 345 S Davisson St
+  lat: 39.16303253173828
+  long: -86.54547119140625
+  description: Non stop day and night dogs barking creating disturbances for more than a year plus. Contained is an example of every five minutes.  The videos cannot be uploaded here as there’s not enough allocated space for a video.
+- service_request_id: 215934
+  status: closed
+  service_name: Sewer Problems (Storm Sewers)
+  service_code: 57
+  agency_responsible: Utilities T & D
+  requested_datetime: '2026-12-08T15:07:18-05:00'
+  updated_datetime: '2026-12-08T15:14:56-05:00'
+  expected_datetime:
+  address: 620 E 1st ST
+  address_id: 15042
+  zipcode: '47401'
+  lat: 39.15933609008789
+  long: -86.52616119384766
+  description: "Are there any storm drains / grates on First Street from Eagleson to Henderson (or other blicks of it)?\r\n\r\nI ask because I don't see what look like the storm drains and grate in front of my house at 806 S  Park.\r\n\r\nOn Sunday morning in.the heavy rain as I drove from Park to Henderson I noticed sheets of water covering a lot the road surface and no storm drains. \r\n\r\n I have noticed that in the past and wondered why there aren't drains on a major east-west street that slopes east to west (Vinegar HILL).  Also, when I used tonl walk to work and had to cross 1st  Street,  in heavy rain 9I always got my shoes and socks wet from water in the gutters wider than I could step across.\r\n\r\nOur stormwater infrastructure needs work and should be higher priority than it seems to be.\r\n\r\nThank you!"
+- service_request_id: 215935
+  status: open
+  service_name: Blocked Street
+  service_code: 17
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-08T15:15:35-05:00'
+  updated_datetime: '2026-12-08T15:16:09-05:00'
+  expected_datetime:
+  address: 806 S Park AVE
+  address_id: 21008
+  zipcode: '47401'
+  lat: 39.15887832641602
+  long: -86.52424621582031
+  description: "General Question:  STREETSWEEPING. \r\nToday 12-8 a streetsweeper cleaned my block (800 S Park).  This is the second time in recent weeks.  I am grateful that this service has resumed but I wonder whether it would be possible to notify neighbors in advance so we can move our cars (if possible).  There tend to be a lot of cars parked on our block, which means that a lot of the gutters---most important for keeping storm drains clear---are blocked and can't be swept.\r\n\r\nThank you!"
+- service_request_id: 215936
+  status: open
+  service_name: Parking Meters and Citations
+  service_code: 44
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-08T15:24:21-05:00'
+  updated_datetime: '2026-12-08T15:24:21-05:00'
+  expected_datetime:
+  address: N College Ave
+  lat: 39.17729949951172
+  long: -86.53472900390625
+  description: "Parking Meter COLN118-A not taking coins - took 4 quarters and did not credit any time.  Ended up paying with debit card, which worked.\r\n\r\nPlease send me $1.00"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b186775adb59
+- service_request_id: 215937
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T15:27:12-05:00'
+  updated_datetime: '2026-12-08T15:27:12-05:00'
+  expected_datetime: '2026-12-17T15:27:12-05:00'
+  address: 1709 E Circle DR
+  address_id: 6808
+  zipcode: '47401'
+  lat: 39.15577697753906
+  long: -86.51229858398438
+  description: We just had trash pick up on Monday. Trash bags are next to the trash can.
+- service_request_id: 215938
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-08T15:46:43-05:00'
+  updated_datetime: '2026-12-08T15:46:43-05:00'
+  expected_datetime: '2026-12-17T15:46:43-05:00'
+  address: 404 E 20th ST
+  address_id: 27025
+  zipcode: '47408'
+  lat: 39.18160247802734
+  long: -86.5290756225586
+  description: "trash carts left out for days after trash picked up\r\nreal problem. non-stop for past three months. Frustrated."
+- service_request_id: 215939
+  status: closed
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-08T16:07:25-05:00'
+  updated_datetime: '2026-12-08T16:32:41-05:00'
+  expected_datetime:
+  address: 430 S Dunn ST
+  address_id: 18493
+  zipcode: '47401'
+  lat: 39.16183090209961
+  long: -86.52871704101562
+  description: At the end of the property, along 2nd St, there have been 5 temporary leasing-related yard signs for a long time. The maximum per parcel is 3, no?
+- service_request_id: 215940
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-08T19:00:24-05:00'
+  updated_datetime: '2026-12-08T19:00:24-05:00'
+  expected_datetime:
+  address: 1107 E Sheridan DR
+  address_id: 15087
+  zipcode: '47401'
+  lat: 39.15623474121094
+  long: -86.51947784423828
+  description: Water drainage during monsoon rains.  Two or three days ago, water was really backing up at the intersection of S Ballantine and E Sheridan. there are several grates, which checked during the rain and they were clear, however, one discharge pipe into the ditch seames to be somewhat blocked with dirt (see photo) and probably requires removal.  This may help during the next heavy rainfall. Thank you. V/r, Mark
+  media_url: https://bloomington.in.gov/crm/media/2026/12/8/6b189a192ab0e
+- service_request_id: 215941
+  status: open
+  service_name: Drainage or Runoff
+  service_code: 74
+  agency_responsible: Utilities Engineering
+  requested_datetime: '2026-12-09T02:22:21-05:00'
+  updated_datetime: '2026-12-09T02:22:21-05:00'
+  expected_datetime:
+  address: S Village Dr at Highland Ave
+  lat: 39.16068649291992
+  long: -86.58377075195312
+  description: Lots of leaves, etc. are blocking the storm drain on the corner creating a big area of water in rain slow to drain. Thank you!
+- service_request_id: 215942
+  status: open
+  service_name: Line of Sight
+  service_code: 19
+  agency_responsible: Engineering
+  requested_datetime: '2026-12-09T07:52:00-05:00'
+  updated_datetime: '2026-12-09T07:52:00-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15814590454102
+  long: -86.52909088134766
+  description: "Debris blocking/ surrounding  the fire hydrant \r\nIt’s also on public property."
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b194ef11c4c6
+- service_request_id: 215943
+  status: closed
+  service_name: Line of Sight
+  service_code: 19
+  agency_responsible: Engineering
+  requested_datetime: '2026-12-09T07:52:15-05:00'
+  updated_datetime: '2026-12-09T09:47:22-05:00'
+  expected_datetime:
+  address: 412 E Wylie ST
+  address_id: 22161
+  zipcode: '47401'
+  lat: 39.15814590454102
+  long: -86.52909088134766
+  description: "Debris blocking/ surrounding  the fire hydrant \r\nIt’s also on public property."
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b194eff99c34
+- service_request_id: 215946
+  status: open
+  service_name: Parking Meters and Citations
+  service_code: 44
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-09T10:32:24-05:00'
+  updated_datetime: '2026-12-09T10:32:24-05:00'
+  expected_datetime:
+  address: 500 E Wylie ST
+  address_id: 14973
+  zipcode: '47401'
+  lat: 39.15820693969727
+  long: -86.52802276611328
+  description: White sedan parked within 2 or 3 feet of fire hydrant
+- service_request_id: 215947
+  status: closed
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-09T10:45:43-05:00'
+  updated_datetime: '2026-12-09T13:04:49-05:00'
+  expected_datetime:
+  address: 2500 S Banta Ave
+  lat: 39.13995361328125
+  long: -86.5448226928711
+  description: There is a dog that is roaming the neighborhood. He seems a little lost. He seems like an older dog
+- service_request_id: 215949
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T12:54:57-05:00'
+  updated_datetime: '2026-12-09T12:54:57-05:00'
+  expected_datetime:
+  address: 324 W 8th St
+  lat: 39.16952896118164
+  long: -86.53462982177734
+  description: Sidewalk is collapsing next to fire hydrant on NE corner of W 8th and N College intersection
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b1995f280317
+- service_request_id: 215950
+  status: open
+  service_name: Street Lights
+  service_code: 69
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T13:01:26-05:00'
+  updated_datetime: '2026-12-09T13:01:26-05:00'
+  expected_datetime:
+  address: 486 W 10th ST
+  address_id: 71186
+  zipcode: '47404'
+  lat: 39.17129516601562
+  long: -86.53848266601562
+  description: "Street light on SE corner of W 10th Street and N Rogers St has been off for a while\r\n\r\nI have checked this street light and it is not listed on Duke's website as belonging to them. I believe it might be under the maintenance of the City of Bloomington"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b1997772976f
+- service_request_id: 215951
+  status: open
+  service_name: Accessibility Problem
+  service_code: 82
+  agency_responsible: Community and Family Resources
+  requested_datetime: '2026-12-09T13:05:43-05:00'
+  updated_datetime: '2026-12-09T13:14:52-05:00'
+  expected_datetime:
+  address: 1010 W 11th ST
+  address_id: 13187
+  zipcode: '47404'
+  lat: 39.17331695556641
+  long: -86.54643249511719
+  description: Gravel driveway washed out. This is a driveway from our walk through report that consistently has large wash-outs onto the sidewalk and into the street. Reporting directly to CCA per post-walk through instructions.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b1998787a1fe
+- service_request_id: 215952
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T13:11:26-05:00'
+  updated_datetime: '2026-12-09T13:11:26-05:00'
+  expected_datetime:
+  address: 2824 E 3rd St
+  address_id: 24447
+  zipcode: '47401'
+  lat: 39.16407775878906
+  long: -86.49580383300781
+  description: "Hole in sidewalk. I believe this is missing a sewer cap. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b1999cedb16e
+- service_request_id: 215953
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T13:12:45-05:00'
+  updated_datetime: '2026-12-09T13:12:45-05:00'
+  expected_datetime:
+  address: 2748 E 3rd ST
+  address_id: 54224
+  zipcode: '47401'
+  lat: 39.1640510559082
+  long: -86.49618530273438
+  description: "Hole in sidewalk. I believe this is missing a sewer cap. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b199a1db84b2
+- service_request_id: 215954
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T13:16:55-05:00'
+  updated_datetime: '2026-12-09T13:16:55-05:00'
+  expected_datetime:
+  address: 3220 E 3rd ST
+  address_id: 1426
+  zipcode: '47401'
+  lat: 39.16403198242188
+  long: -86.49121856689453
+  description: "Rough section of sidewalk outside Bloomingfoods, unsafe to navigate with mobility aid. There's some holes forming in the sidewalk. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b199b17e17df
+- service_request_id: 215955
+  status: open
+  service_name: Street Trees
+  service_code: 89
+  agency_responsible: Parks and Recreation
+  requested_datetime: '2026-12-09T13:51:26-05:00'
+  updated_datetime: '2026-12-09T13:51:26-05:00'
+  expected_datetime:
+  address: 1906 W 3rd ST
+  address_id: 3379
+  zipcode: '47404'
+  lat: 39.16448593139648
+  long: -86.55817413330078
+  description: The shrubs in the median on West 3rd Street between Cory Ln and Landmark Ave have grown beyond the median and into the traffic lanes. The overgrowth is sticking out so much that cars cannot use the full left lane both eastbound and westbound. Could someone please trim these plants? It sometimes causes cars in those lanes to drift over into the right lanes and has become a hazard. Thank you!
+- service_request_id: 215956
+  status: closed
+  service_name: Traffic Related Complaints
+  service_code: 12
+  agency_responsible: Police Department
+  requested_datetime: '2026-12-09T14:07:40-05:00'
+  updated_datetime: '2026-12-09T14:41:49-05:00'
+  expected_datetime:
+  address: 2672 E 2nd St
+  lat: 39.16068649291992
+  long: -86.4987564086914
+  description: The driver of this car, changed lanes with out signal multiple times, sped and turned at a stop light with no stop and no signal almost turning into an on coming driver
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19a6fcd5715
+- service_request_id: 215957
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T14:53:33-05:00'
+  updated_datetime: '2026-12-09T14:53:33-05:00'
+  expected_datetime: '2026-12-16T14:53:33-05:00'
+  address: 4334 E 3rd ST
+  address_id: 20317
+  zipcode: '47401'
+  lat: 39.16382598876953
+  long: -86.47679901123047
+  description: "Paving of the crosswalk along E 3rd St across S Park Ridge Rd is very pothole-y and patchy. Rough to navigate with mobility aid or in wheelchair. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b1bdf0992
+- service_request_id: 215958
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T15:01:46-05:00'
+  updated_datetime: '2026-12-09T15:01:46-05:00'
+  expected_datetime:
+  address: 3517 E 3rd ST
+  address_id: 1706
+  zipcode: '47401'
+  lat: 39.16459274291992
+  long: -86.4881591796875
+  description: "Rough section of sidewalk, on south sidewalk along E 3rd St. Across the street from the house I put as the address in the report. Sidewalk is very wavy and difficult to navigate with mobility aid. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b3aabf4e3
+- service_request_id: 215959
+  status: open
+  service_name: Parking Meters and Citations
+  service_code: 44
+  agency_responsible: Parking Services
+  requested_datetime: '2026-12-09T15:04:36-05:00'
+  updated_datetime: '2026-12-09T15:04:36-05:00'
+  expected_datetime:
+  address: 308 W 4th ST
+  address_id: 32622
+  zipcode: '47404'
+  lat: 39.16555023193359
+  long: -86.53649139404297
+  description: I am a staff member at WonderLab. A guest received a parking citation and informed me that she had inserted over a dollar in coins into the meter. She said she thought the meter was broken as it was not displaying the coin amount interested. I checked the parking meter, inserted a coin, and the meter did not accept the coin, nor display a time. I informed her that I am making a uReport and to attach this uReport number to her citation appeal, whenever she submits it.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b454f1796
+- service_request_id: 215960
+  status: open
+  service_name: Water Utility Billing Problems
+  service_code: 21
+  agency_responsible: Utilities Finance
+  requested_datetime: '2026-12-09T15:10:33-05:00'
+  updated_datetime: '2026-12-09T15:10:34-05:00'
+  expected_datetime:
+  address: 2209 S Olde Mill DR
+  address_id: 16261
+  zipcode: '47401'
+  lat: 39.13954162597656
+  long: -86.5191650390625
+  description: "We paid our last bill by check issued by IUCU on 11/13/26.  I have paperwork from the credit union showing a check was sent by them since an electronic transfer was impossible based on YOUR billing system. We just got a bill today stating our last bill was not paid!\r\nThe check in the amount of $105.48 has cleared our checking account.\r\n\r\nWe only owe $105.48 which states must be received by 12/31/26.  NOT $210.96 as stated by the bill mailed to us and received on 12/9/26.\r\n\r\nWhat is going on with BILLING?"
+- service_request_id: 215961
+  status: open
+  service_name: Accessibility Problem
+  service_code: 82
+  agency_responsible: Community and Family Resources
+  requested_datetime: '2026-12-09T15:20:09-05:00'
+  updated_datetime: '2026-12-09T15:20:09-05:00'
+  expected_datetime:
+  address: 2748 E 3rd ST
+  address_id: 54224
+  zipcode: '47401'
+  lat: 39.16388702392578
+  long: -86.4962158203125
+  description: There's a couple spots along the sidewalk around Panera, the route to get from E 3rd to Fresh Thyme and the rest of College Mall on that side, that have raised sidewalk slabs. I would love if the mall can grind these down so mobility aids don't get stuck and it's not so jarring of a bump to get over.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b7fa499ad
+- service_request_id: 215962
+  status: open
+  service_name: Accessibility Problem
+  service_code: 82
+  agency_responsible: Community and Family Resources
+  requested_datetime: '2026-12-09T15:21:24-05:00'
+  updated_datetime: '2026-12-09T15:21:25-05:00'
+  expected_datetime:
+  address: 2748 E 3rd ST
+  address_id: 54224
+  zipcode: '47401'
+  lat: 39.16398239135742
+  long: -86.49629974365234
+  description: Submitting additional photo for ureport 215961
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b84584cd1
+- service_request_id: 215963
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T15:24:20-05:00'
+  updated_datetime: '2026-12-09T15:24:20-05:00'
+  expected_datetime:
+  address: 3020 E 3rd ST
+  address_id: 6131
+  zipcode: '47401'
+  lat: 39.16403961181641
+  long: -86.49360656738281
+  description: "Raised/tilted sidewalk slab next to Chick Fil A drive through\r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19b8f4b8a95
+- service_request_id: 215964
+  status: open
+  service_name: Street & Traffic Signs
+  service_code: 86
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T15:29:01-05:00'
+  updated_datetime: '2026-12-09T15:29:01-05:00'
+  expected_datetime:
+  address: 3000 E 3rd ST
+  address_id: 5949
+  zipcode: '47401'
+  lat: 39.16390228271484
+  long: -86.49488067626953
+  description: The pedestrian crossing button at the SW corner of E 3rd St and Pete Ellis Dr intersection that is pressed to cross to the SE corner, doesn't light up or have audio response to being pressed. Unclear to me if it activates the pedestrian crossing signal or not.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19ba0e17111
+- service_request_id: 215965
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T15:35:43-05:00'
+  updated_datetime: '2026-12-09T15:35:43-05:00'
+  expected_datetime:
+  address: 489 W 10th ST
+  address_id: 49222
+  zipcode: '47404'
+  lat: 39.17111206054688
+  long: -86.53777313232422
+  description: "Raised sidewalk slab, requesting to be grinded down. This is on W 10th St on the back side of City Hall building \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19bb9fe6114
+- service_request_id: 215966
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T16:07:10-05:00'
+  updated_datetime: '2026-12-09T16:07:10-05:00'
+  expected_datetime:
+  address: 3900 E 3rd ST
+  address_id: 26344
+  zipcode: '47401'
+  lat: 39.16380310058594
+  long: -86.47947692871094
+  description: "Experiencing sidewalk issues in front of The Office Lounge and Liquor Store. \r\n\r\nThere is no clear route for a pedestrian to take through their parking lot. The parking lot has a lot of potholes and broken pavement. There's a section of sidewalk right after the parking lot to the West that is completely gravel. \r\n\r\nBecause the parking lot is so torn up, a pedestrian with a mobility aid needs to travel almost through the center of their parking lot in order to avoid the most pavement obstacles. And because there is no clear delineation for a pedestrian path across the parking lot, cars park blocking the sidewalk access. \r\n\r\nI will be sending one additional photo for this in another report, which will show a truck blocking the sidewalk. \r\n\r\nPlease CC the ADA coordinator on this issue"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19c2ff53b31
+- service_request_id: 215967
+  status: open
+  service_name: Sidewalk & Curb Complaints
+  service_code: 34
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T16:08:25-05:00'
+  updated_datetime: '2026-12-09T16:08:25-05:00'
+  expected_datetime:
+  address: 3900 E 3rd ST
+  address_id: 26344
+  zipcode: '47401'
+  lat: 39.16380310058594
+  long: -86.47947692871094
+  description: Additional photo for uReport 215966, showing vehicle parked blocking sidewalk
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19c34a23c5b
+- service_request_id: 215968
+  status: open
+  service_name: Blocked Sidewalk
+  service_code: 78
+  agency_responsible: Engineering
+  requested_datetime: '2026-12-09T17:34:49-05:00'
+  updated_datetime: '2026-12-09T17:34:49-05:00'
+  expected_datetime:
+  address: 301 E 3rd St, Bloomington, IN 47401
+  address_id: 24506
+  zipcode: '47401'
+  lat: 39.16049194335938
+  long: -86.49365997314453
+  description: 'A silver Honda with License # EDM735 parked in front of a restaurant’s parking area on the sidewalk. The restaurant is Turkuaz Cafe. The car blocked a red jeep and another car from exiting until the driver finally returned.'
+  media_url: https://bloomington.in.gov/crm/media/2026/12/9/6b19d78a5d2e0
+- service_request_id: 215969
+  status: open
+  service_name: Street & Traffic Signs
+  service_code: 86
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T18:02:45-05:00'
+  updated_datetime: '2026-12-09T18:02:45-05:00'
+  expected_datetime:
+  address: Hyway 46 bypass and 17th st
+  description: When traveling north, the left turn light is only green or red. It can be the middle of the night and you have to wait quite a few minutes before you're allowed to turn left cuz it never puts it on yellow. Even though there's a sign that says you may turn left on a yellow light. It's been that way for about 3 months. Please correct. It's really slowing down traffic.
+- service_request_id: 215970
+  status: open
+  service_name: Street & Traffic Signs
+  service_code: 86
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T18:03:03-05:00'
+  updated_datetime: '2026-12-09T18:03:03-05:00'
+  expected_datetime:
+  address: Hyway 46 bypass and 17th st
+  description: When traveling north, the left turn light is only green or red. It can be the middle of the night and you have to wait quite a few minutes before you're allowed to turn left cuz it never puts it on yellow. Even though there's a sign that says you may turn left on a yellow light. It's been that way for about 3 months. Please correct. It's really slowing down traffic.
+- service_request_id: 215971
+  status: open
+  service_name: Street & Traffic Signs
+  service_code: 86
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T18:03:29-05:00'
+  updated_datetime: '2026-12-09T18:03:29-05:00'
+  expected_datetime:
+  description: When traveling north, the left turn light is only green or red. It can be the middle of the night and you have to wait quite a few minutes before you're allowed to turn left cuz it never puts it on yellow. Even though there's a sign that says you may turn left on a yellow light. It's been that way for about 3 months. Please correct. It's really slowing down traffic.
+- service_request_id: 215972
+  status: open
+  service_name: Street & Traffic Signs
+  service_code: 86
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T18:03:33-05:00'
+  updated_datetime: '2026-12-09T18:03:33-05:00'
+  expected_datetime:
+  description: When traveling north, the left turn light is only green or red. It can be the middle of the night and you have to wait quite a few minutes before you're allowed to turn left cuz it never puts it on yellow. Even though there's a sign that says you may turn left on a yellow light. It's been that way for about 3 months. Please correct. It's really slowing down traffic.
+- service_request_id: 215973
+  status: open
+  service_name: Debris Removal (Sand, General Street Debris)
+  service_code: 26
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-09T20:20:34-05:00'
+  updated_datetime: '2026-12-09T20:20:35-05:00'
+  expected_datetime:
+  address: 404 E 1st ST
+  address_id: 14962
+  zipcode: '47401'
+  lat: 39.15915298461914
+  long: -86.52930450439453
+  description: "Urgent Street Sweeping & Drain Clearing Needed: E. 1st Street (Henderson to Grant)\r\n\r\nHello,\r\n\r\nI am writing to request urgent street sweeping and storm drain clearing on 1st Street between Henderson and Grant. Following Sunday's storm, runoff washed a massive accumulation of leaves down the hill, completely clogging the street gutters and storm drains in front of our homes. Because the drains are blocked, our basements have flooded.\r\n\r\nI noticed crews cleaning Fess Avenue on Tuesday and hoped they would continue onto 1st Street—which is in much worse condition—but our block was missed. Due to the heavy volume of debris, temporary No Parking signs will likely be necessary so crews can properly clear the curb line and drains.\r\n\r\nAdditionally, because the street runoff pushed the uphill leaves onto my yard at 404 E. 1st Street (the runoff water turns the corner/south at my property line), could your crew also assist with clearing that washed-up debris?\r\n\r\nNo photos are attached because this debris is not moving from the area.\r\n\r\nThank you for your prompt attention to this issue.\r\n\r\nSincerely,\r\nELIDA C. BEHAR\r\n\r\n404 E 1st Street\r\n12/09/26"
+- service_request_id: 215974
+  status: closed
+  service_name: Temporary Signage w/o permit
+  service_code: 9
+  agency_responsible: Planning and Transportation
+  requested_datetime: '2026-12-09T21:44:16-05:00'
+  updated_datetime: '2026-12-10T08:27:25-05:00'
+  expected_datetime:
+  address: Corner of E Winston Rd and S Sare Rd
+  description: "'Go All In' sign in the grass at the corner."
+- service_request_id: 215975
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-10T09:32:29-05:00'
+  updated_datetime: '2026-12-10T09:32:29-05:00'
+  expected_datetime:
+  address: 1730 S Olive ST
+  address_id: 21002
+  zipcode: '47401'
+  lat: 39.14743423461914
+  long: -86.51933288574219
+  description: "#215731 Email from Cheyenne Bowlen. I tried to reply back that I am not able to reach a person at Comcast or Xfinity. The email said no reply allowed. Not sure what to do from here."
+- service_request_id: 215976
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-10T11:32:11-05:00'
+  updated_datetime: '2026-12-10T11:32:11-05:00'
+  expected_datetime:
+  address: 501 N Morton St, Ste 212
+  description: The A/C keeps coming on in our suite, alternating with the heater coming on. The two are battling to maintain a constant temperature. Can't the A/C be shut off for the season? It's cold outside.
+- service_request_id: 215977
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-10T11:37:52-05:00'
+  updated_datetime: '2026-12-10T11:37:52-05:00'
+  expected_datetime: '2026-12-19T11:37:52-05:00'
+  address: W 17th St
+  lat: 39.17903518676758
+  long: -86.54581451416016
+  description: "On West 17th Street at Monroe Street there is a mattress.\r\n\r\nIt is right at the round a bout that goes up the hill to Monroe Street (by the school)  \r\n\r\nAs you are going west on 17th coming into the roundabout the mattress is laying on the railing by the City utility building.    It looks like a twin mattress.  I has been there a few days now.  Thank you"
+- service_request_id: 215978
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-10T11:40:51-05:00'
+  updated_datetime: '2026-12-10T11:40:51-05:00'
+  expected_datetime: '2026-12-17T11:40:51-05:00'
+  address: N Dunn St at Clover Lane
+  lat: 39.18710327148438
+  long: -86.5284652709961
+  description: "As you are driving on N Dunn Street, towards Griffy Lake, on the right hand side right at Clover Lane there is a very deep drop off on the shoulder.  \r\n\r\nI noticed it yesterday as driving and turning left onto Clover Lane.  The area could definitely use some fill there and looks dangerous.    Thank you"
+- service_request_id: 215979
+  status: open
+  service_name: Other
+  service_code: 4
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-10T15:24:04-05:00'
+  updated_datetime: '2026-12-10T15:24:04-05:00'
+  expected_datetime:
+  address: 1227 E Sheridan DR
+  address_id: 15089
+  zipcode: '47401'
+  lat: 39.15589904785156
+  long: -86.51864624023438
+  description: "The Weeping Willow located at tree plot 28327, has seen better days and is rotting away. Would it be possible to remove this tree before it falls?\r\nAlso, there are three empty tree plots located nearby at; 28294, 28139, and 28146. Would it be possible to have some new trees planted in these locations?\r\nThank you. V/r, Mark"
+  media_url: https://bloomington.in.gov/crm/media/2026/12/10/6b1b0a65621b5
+- service_request_id: 215980
+  status: open
+  service_name: Abandoned Vehicle
+  service_code: 52
+  agency_responsible: Police Department
+  requested_datetime: '2026-12-10T20:31:30-05:00'
+  updated_datetime: '2026-12-10T20:31:30-05:00'
+  expected_datetime:
+  address: 1577 W Leighton LN
+  address_id: 31251
+  zipcode: '47403'
+  lat: 39.12345123291016
+  long: -86.55270385742188
+  description: Light blue Ford sedan has sat there for months without moving. It has expired tags
+- service_request_id: 215981
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:09:27-05:00'
+  updated_datetime: '2026-12-10T22:09:28-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215982
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:09:56-05:00'
+  updated_datetime: '2026-12-10T22:09:56-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215983
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:10:35-05:00'
+  updated_datetime: '2026-12-10T22:10:35-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215984
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:10:52-05:00'
+  updated_datetime: '2026-12-10T22:10:52-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215985
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:11:12-05:00'
+  updated_datetime: '2026-12-10T22:11:12-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215986
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-10T22:11:31-05:00'
+  updated_datetime: '2026-12-10T22:11:31-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'Urban forester: alas, another young tree broken in two, at this address. Looks like a recently planted city tree.'
+- service_request_id: 215987
+  status: open
+  service_name: Parks & Playgrounds
+  service_code: 33
+  agency_responsible: Parks and Recreation
+  requested_datetime: '2026-12-11T07:41:12-05:00'
+  updated_datetime: '2026-12-11T07:43:36-05:00'
+  expected_datetime:
+  address: Rogers St & 10th St at the B Line Trail
+  lat: 39.17099761962891
+  long: -86.53861236572266
+  description: I think it could be really helpful to have a light here because as I crossed over the speed table there was someone entering the crosswalk and I had not seen them until I was going over the speed table and was right next to them. If there already is a light, it was not on at 7:15 this morning, when it was still dark.
+- service_request_id: 215988
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-11T08:46:10-05:00'
+  updated_datetime: '2026-12-11T08:46:10-05:00'
+  expected_datetime: '2026-12-20T08:46:10-05:00'
+  address: 1917 S Walnut ST
+  address_id: 45325
+  zipcode: '47401'
+  lat: 39.14626693725586
+  long: -86.53111267089844
+  description: There is a homeless encampment beside AND behind the Healing Hands Outreach Center building . There is trash everywhere, at least 3 mattresses, syringes,  drug paraphernalia, etc. I’m unsure if anyone is still staying there. It’s disgusting .
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1bfea2eb7e7
+- service_request_id: 215989
+  status: closed
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-11T08:46:17-05:00'
+  updated_datetime: '2026-12-11T08:52:59-05:00'
+  expected_datetime: '2026-12-20T08:46:17-05:00'
+  address: 1917 S Walnut ST
+  address_id: 45325
+  zipcode: '47401'
+  lat: 39.14626693725586
+  long: -86.53111267089844
+  description: There is a homeless encampment beside AND behind the Healing Hands Outreach Center building . There is trash everywhere, at least 3 mattresses, syringes,  drug paraphernalia, etc. I’m unsure if anyone is still staying there. It’s disgusting .
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1bfeaa7c85b
+- service_request_id: 215991
+  status: closed
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-11T10:18:08-05:00'
+  updated_datetime: '2026-12-11T10:40:53-05:00'
+  expected_datetime:
+  address: 320 W 8th ST
+  address_id: 23379
+  zipcode: '47404'
+  lat: 39.16992568969727
+  long: -86.53680419921875
+  description: "Looks like the rainbow surrender commies. After voting for themselves, a raise for government officials are now being instructed by the command & control that they have to trash said rainbow trash flag.\r\nI hope to read the news bloomington.City officials burn all the queer flags that they've been flying in government, including all the flagpole.\r\n\r\nRepeal your raise, a queer do not deserve  a raise for just being one that likes to suck on turd covered packer. Forcing the taxpayers to pay just so you can stand to be acknowledged as a queer."
+- service_request_id: 215993
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-11T12:18:33-05:00'
+  updated_datetime: '2026-12-11T12:18:33-05:00'
+  expected_datetime:
+  address: 1814 E Southdowns DR
+  address_id: 6771
+  zipcode: '47401'
+  lat: 39.1552734375
+  long: -86.51133728027344
+  description: 'For the urban forester: what looks like a young city tree is broken in two.'
+- service_request_id: 215995
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-11T15:05:58-05:00'
+  updated_datetime: '2026-12-11T15:05:58-05:00'
+  expected_datetime:
+  address: 109 E Blue Ridge Dr
+  address_id: 4854
+  zipcode: '47408'
+  lat: 39.19744491577148
+  long: -86.53396606445312
+  description: This is second request to remove dead deer. Previous request was referred to Animal Control then closed. I did see animal control and tried to flag them down, they kept going. I called Animal Control and left message. Deer is still there today. It is not on my property. It is on County property next to N Walnut. I am attaching another picture. If deer is not going to be removed, show me the courtesy of letting me know why.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1c57a71157a
+- service_request_id: 215996
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-11T15:06:17-05:00'
+  updated_datetime: '2026-12-11T15:06:17-05:00'
+  expected_datetime:
+  address: 109 E Blue Ridge Dr
+  address_id: 4854
+  zipcode: '47408'
+  lat: 39.19744491577148
+  long: -86.53396606445312
+  description: This is second request to remove dead deer. Previous request was referred to Animal Control then closed. I did see animal control and tried to flag them down, they kept going. I called Animal Control and left message. Deer is still there today. It is not on my property. It is on County property next to N Walnut. I am attaching another picture. If deer is not going to be removed, show me the courtesy of letting me know why.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1c57ba3be3d
+- service_request_id: 215997
+  status: open
+  service_name: Animal Control & Neglected Pets
+  service_code: 32
+  agency_responsible: Animal Control
+  requested_datetime: '2026-12-11T15:06:34-05:00'
+  updated_datetime: '2026-12-11T15:06:34-05:00'
+  expected_datetime:
+  address: 109 E Blue Ridge Dr
+  address_id: 4854
+  zipcode: '47408'
+  lat: 39.19744491577148
+  long: -86.53396606445312
+  description: This is second request to remove dead deer. Previous request was referred to Animal Control then closed. I did see animal control and tried to flag them down, they kept going. I called Animal Control and left message. Deer is still there today. It is not on my property. It is on County property next to N Walnut. I am attaching another picture. If deer is not going to be removed, show me the courtesy of letting me know why.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1c57cb1ecf7
+- service_request_id: 215998
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-11T15:11:19-05:00'
+  updated_datetime: '2026-12-11T15:11:19-05:00'
+  expected_datetime: '2026-12-20T15:11:19-05:00'
+  address: 2128 E 5th ST
+  address_id: 5842
+  zipcode: '47408'
+  lat: 39.16667556762695
+  long: -86.5074462890625
+  description: Trash dump for 2 weeks
+  media_url: https://bloomington.in.gov/crm/media/2026/12/11/6b1c58e829665
+- service_request_id: 215999
+  status: open
+  service_name: Trash
+  service_code: 5
+  agency_responsible: HAND
+  requested_datetime: '2026-12-11T15:13:20-05:00'
+  updated_datetime: '2026-12-11T15:13:21-05:00'
+  expected_datetime: '2026-12-20T15:13:20-05:00'
+  address: 2100 E 5th ST
+  address_id: 18882
+  zipcode: '47408'
+  lat: 39.16668701171875
+  long: -86.5080795288086
+  description: Large items at curb not collected.
+- service_request_id: 216000
+  status: open
+  service_name: Water Utility Problems
+  service_code: 13
+  agency_responsible: Utilities T & D
+  requested_datetime: '2026-12-11T15:31:49-05:00'
+  updated_datetime: '2026-12-11T15:31:49-05:00'
+  expected_datetime:
+  address: 362 E Melrose AVE
+  address_id: 32945
+  zipcode: '47401'
+  lat: 39.14870834350586
+  long: -86.5300521850586
+  description: The water hand pump next to the manhole has been on for weeks. The handle is in the "off" position, but it will not turn off. It is in the patch of grass across from my address.
+- service_request_id: 216001
+  status: open
+  service_name: Traffic Related Complaints
+  service_code: 12
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-11T22:10:32-05:00'
+  updated_datetime: '2026-12-11T22:10:33-05:00'
+  expected_datetime:
+  address: 601 S Woodlawn AVE
+  address_id: 15169
+  zipcode: '47401'
+  lat: 39.16106414794922
+  long: -86.52261352539062
+  description: In the past week, I have observed two different car accidents at the intersection of 2nd and Woodlawn. Both involved a driver traveling on 2nd St. not stopping at the stop sign when crossing Woodlawn. Thankfully both did not involve serious injuries, but the damage to vehicles was extensive and had pedestrians or cyclists been involved they likely would have been deadly. It seems the issue is mostly that drivers traveling east-west on 2nd do not stop. If there's any way to add flashing lights or some other thing to draw attention to the stop signs on 2nd St, I think it would be a great idea that would prevent accidents.
+- service_request_id: 216002
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-12T05:32:10-05:00'
+  updated_datetime: '2026-12-12T05:32:10-05:00'
+  expected_datetime:
+  address: 219 S Walnut ST
+  address_id: 18499
+  zipcode: '47404'
+  lat: 39.1644287109375
+  long: -86.53349304199219
+  description: "Summary: Bloomington Transit once-an-hour cuts driving ridership decline on West 11th St. / Crestmont / Route 2 West\r\nI am submitting this uReport following earlier uReports I have filed on Bloomington Transit service, safety, and station conditions, including cases 213181, 213251, 213273, and 213337. This report addresses once-an-hour service cuts affecting West 11th Street, Crestmont, and the Route 2 West corridor, as well as evening and weekend schedules.\r\nThis is why ridership is down. Ridership is falling because routes feel redundant and the downtown transit terminal functions as a fallout crisis shelter, and cutting service further will drive ridership down even more. Many riders would rather walk to a nearby convenience store for unhealthy food than take a four-hour bus trip to buy groceries for a full meal and carry them back on the bus, all while facing platform conditions where commuters on predictable schedules experience prolonged observation and boundary testing from people loitering without any intention of riding. Leadership should question anyone who claims this decline is simply a post-COVID-19 shift of office workers staying home. Bloomington's hospitality industry depends on this transit system so low-wage workers can arrive on time and give guests a good experience, even as their own daily lives feel like a hamster on a wheel where work hours are restricted by bus schedules.\r\nCutting frequency to once an hour, combined with missed transfers, one-way stop changes, and buses already running behind that will fall even further behind during upcoming construction, undermines basic reliability. Missing a bus now means waiting a full hour. Whenever construction is planned, the city and Bloomington Transit must coordinate, communicate, and prepare ahead of time instead of forcing riders and schedules to absorb the disruption.\r\nIn an earlier uReport response, Gretchen Knapp stated that Bloomington Transit has a budget and a plan to address these issues, yet the current plan cuts service even further and forces riders to wait on the platform even longer. Using lower ridership to justify deeper cuts pushes more riders away instead of fixing the frequency reductions, reliability failures, staffing shortages, and terminal conditions causing the decline.\r\nI also want to note ongoing safety concerns. The fallout repeatedly falls on riders and drivers who are paid to drive buses, not manage mental health crises, while the downtown transit terminal continues to operate as an unmanaged crisis shelter, especially in cold weather. Drivers deserve a raise rather than administration making these decisions from the comfort of what will soon be a fancy new office.\r\nIn addition, although the public was invited to submit public comment, my public comment was answered with a private email from Nick rather than entered into or made part of the board meeting record whatsoever.\r\nPlease log this uReport with Bloomington Transit and the City's public record ahead of the December 15 and December 16 meetings.\r\nThis feedback doesn't need to remain hidden in the new transit director's inbox."
+- service_request_id: 216003
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-12T05:32:46-05:00'
+  updated_datetime: '2026-12-12T05:32:46-05:00'
+  expected_datetime:
+  address: 219 S Walnut ST
+  address_id: 18499
+  zipcode: '47404'
+  lat: 39.1644287109375
+  long: -86.53349304199219
+  description: "Summary: Bloomington Transit once-an-hour cuts driving ridership decline on West 11th St. / Crestmont / Route 2 West\r\nI am submitting this uReport following earlier uReports I have filed on Bloomington Transit service, safety, and station conditions, including cases 213181, 213251, 213273, and 213337. This report addresses once-an-hour service cuts affecting West 11th Street, Crestmont, and the Route 2 West corridor, as well as evening and weekend schedules.\r\nThis is why ridership is down. Ridership is falling because routes feel redundant and the downtown transit terminal functions as a fallout crisis shelter, and cutting service further will drive ridership down even more. Many riders would rather walk to a nearby convenience store for unhealthy food than take a four-hour bus trip to buy groceries for a full meal and carry them back on the bus, all while facing platform conditions where commuters on predictable schedules experience prolonged observation and boundary testing from people loitering without any intention of riding. Leadership should question anyone who claims this decline is simply a post-COVID-19 shift of office workers staying home. Bloomington's hospitality industry depends on this transit system so low-wage workers can arrive on time and give guests a good experience, even as their own daily lives feel like a hamster on a wheel where work hours are restricted by bus schedules.\r\nCutting frequency to once an hour, combined with missed transfers, one-way stop changes, and buses already running behind that will fall even further behind during upcoming construction, undermines basic reliability. Missing a bus now means waiting a full hour. Whenever construction is planned, the city and Bloomington Transit must coordinate, communicate, and prepare ahead of time instead of forcing riders and schedules to absorb the disruption.\r\nIn an earlier uReport response, Gretchen Knapp stated that Bloomington Transit has a budget and a plan to address these issues, yet the current plan cuts service even further and forces riders to wait on the platform even longer. Using lower ridership to justify deeper cuts pushes more riders away instead of fixing the frequency reductions, reliability failures, staffing shortages, and terminal conditions causing the decline.\r\nI also want to note ongoing safety concerns. The fallout repeatedly falls on riders and drivers who are paid to drive buses, not manage mental health crises, while the downtown transit terminal continues to operate as an unmanaged crisis shelter, especially in cold weather. Drivers deserve a raise rather than administration making these decisions from the comfort of what will soon be a fancy new office.\r\nIn addition, although the public was invited to submit public comment, my public comment was answered with a private email from Nick rather than entered into or made part of the board meeting record whatsoever.\r\nPlease log this uReport with Bloomington Transit and the City's public record ahead of the December 15 and December 16 meetings.\r\nThis feedback doesn't need to remain hidden in the new transit director's inbox."
+- service_request_id: 216004
+  status: open
+  service_name: City Performance
+  service_code: 39
+  agency_responsible: Mayor's Office
+  requested_datetime: '2026-12-12T05:34:36-05:00'
+  updated_datetime: '2026-12-12T05:34:36-05:00'
+  expected_datetime:
+  address: 219 S Walnut ST
+  address_id: 18499
+  zipcode: '47404'
+  lat: 39.1644401550293
+  long: -86.53347778320312
+  description: "Summary: Bloomington Transit once-an-hour cuts driving ridership decline on West 11th St. / Crestmont / Route 2 West\r\nI am submitting this uReport following earlier uReports I have filed on Bloomington Transit service, safety, and station conditions, including cases 213181, 213251, 213273, and 213337. This report addresses once-an-hour service cuts affecting West 11th Street, Crestmont, and the Route 2 West corridor, as well as evening and weekend schedules.\r\nThis is why ridership is down. Ridership is falling because routes feel redundant and the downtown transit terminal functions as a fallout crisis shelter, and cutting service further will drive ridership down even more. Many riders would rather walk to a nearby convenience store for unhealthy food than take a four-hour bus trip to buy groceries for a full meal and carry them back on the bus, all while facing platform conditions where commuters on predictable schedules experience prolonged observation and boundary testing from people loitering without any intention of riding. Leadership should question anyone who claims this decline is simply a post-COVID-19 shift of office workers staying home. Bloomington's hospitality industry depends on this transit system so low-wage workers can arrive on time and give guests a good experience, even as their own daily lives feel like a hamster on a wheel where work hours are restricted by bus schedules.\r\nCutting frequency to once an hour, combined with missed transfers, one-way stop changes, and buses already running behind that will fall even further behind during upcoming construction, undermines basic reliability. Missing a bus now means waiting a full hour. Whenever construction is planned, the city and Bloomington Transit must coordinate, communicate, and prepare ahead of time instead of forcing riders and schedules to absorb the disruption.\r\nIn an earlier uReport response, Gretchen Knapp stated that Bloomington Transit has a budget and a plan to address these issues, yet the current plan cuts service even further and forces riders to wait on the platform even longer. Using lower ridership to justify deeper cuts pushes more riders away instead of fixing the frequency reductions, reliability failures, staffing shortages, and terminal conditions causing the decline.\r\nI also want to note ongoing safety concerns. The fallout repeatedly falls on riders and drivers who are paid to drive buses, not manage mental health crises, while the downtown transit terminal continues to operate as an unmanaged crisis shelter, especially in cold weather. Drivers deserve a raise rather than administration making these decisions from the comfort of what will soon be a fancy new office.\r\nIn addition, although the public was invited to submit public comment, my public comment was answered with a private email from Nick rather than entered into or made part of the board meeting record whatsoever.\r\nPlease log this uReport with Bloomington Transit and the City's public record ahead of the December 15 and December 16 meetings.\r\nThis feedback doesn't need to remain hidden in the new transit director's inbox."
+- service_request_id: 216005
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-12T11:31:54-05:00'
+  updated_datetime: '2026-12-12T11:31:54-05:00'
+  expected_datetime: '2026-12-19T11:31:54-05:00'
+  address: 313 S Rogers ST
+  address_id: 20765
+  zipcode: '47403'
+  lat: 39.1641960144043
+  long: -86.5384292602539
+  description: Not sure who to talk to about this but they just finished repaving the entirety of the stretch of Rogers by my house. It was a huge relief since the road was in such bad shape that traffic was becoming very loud. Just a few days ago someone came and put a large metal plate on the road right in front of my house and it's making an incredibly loud bang every time someone drives over it. It's just been there for a few days and it's becoming very frustrating and waking me up at night. I figured once they had finished repaving that was the end of it. Why the metal plates now?
+  media_url: https://bloomington.in.gov/crm/media/2026/12/12/6b1d76fbf1235
+- service_request_id: 216006
+  status: open
+  service_name: Water Utility Problems
+  service_code: 13
+  agency_responsible: Utilities T & D
+  requested_datetime: '2026-12-12T12:41:54-05:00'
+  updated_datetime: '2026-12-12T12:41:54-05:00'
+  expected_datetime:
+  address: 2926 E 3rd St
+  address_id: 28526
+  zipcode: '47401'
+  lat: 39.16435241699219
+  long: -86.4949722290039
+  description: The fire hydrant at the northwest corner of the Pete Ellis Dr and E 3rd St intersection is leaking a steady stream of drops out the right side of the hydrant. The ground is becoming soggy/muddy.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/12/6b1d8762e9a1b
+- service_request_id: 216007
+  status: open
+  service_name: Water Utility Problems
+  service_code: 13
+  agency_responsible: Utilities T & D
+  requested_datetime: '2026-12-12T12:42:15-05:00'
+  updated_datetime: '2026-12-12T12:42:15-05:00'
+  expected_datetime:
+  address: 2926 E 3rd St
+  address_id: 28526
+  zipcode: '47401'
+  lat: 39.16435241699219
+  long: -86.4949722290039
+  description: The fire hydrant at the northwest corner of the Pete Ellis Dr and E 3rd St intersection is leaking a steady stream of drops out the right side of the hydrant. The ground is becoming soggy/muddy.
+  media_url: https://bloomington.in.gov/crm/media/2026/12/12/6b1d8778048e0
+- service_request_id: 216008
+  status: open
+  service_name: Fire Hazards
+  service_code: 8
+  agency_responsible: Fire Department
+  requested_datetime: '2026-12-12T13:33:42-05:00'
+  updated_datetime: '2026-12-12T13:33:42-05:00'
+  expected_datetime:
+  address: 1610 S Dorchester DR
+  address_id: 19641
+  zipcode: '47401'
+  lat: 39.1490592956543
+  long: -86.51327514648438
+  description: "I am submitting a complaint regarding an ongoing parking problem at the Heritage apartment complex in Bloomington, Indiana.\r\nResidents and/or visitors are repeatedly parking in an area designated for emergency vehicles and emergency access. This area is supposed to remain clear at all times to allow fire trucks, ambulances, police, and other emergency responders to access the property when needed.\r\nThis situation creates a serious safety concern because parked vehicles could prevent or delay emergency responders from reaching residents during a fire, medical emergency, or other life-threatening situation.\r\nAdditionally, vehicles parking in this designated area are interfering with trash collection services. As a result, trash pickup is being obstructed or missed, causing additional inconvenience, unsanitary conditions, and potential health concerns for residents.\r\nThis is not simply a parking inconvenience. It is affecting resident safety, emergency access, sanitation, and essential property services.\r\nI am requesting that the appropriate City of Bloomington department investigate this situation, determine whether parking regulations and fire lane requirements are being violated, and take appropriate enforcement action.\r\nI also request that steps be taken to ensure this designated area remains clear at all times so emergency responders and trash collection services can access the property without obstruction.\r\nPlease take this complaint seriously and provide information regarding any investigation or corrective action.\r\nThank you for your attention to this important safety and quality-of-life concern."
+  media_url: https://bloomington.in.gov/crm/media/2026/12/12/6b1d9387654ee
+- service_request_id: 216009
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-12T15:06:24-05:00'
+  updated_datetime: '2026-12-12T15:06:24-05:00'
+  expected_datetime: '2026-12-19T15:06:24-05:00'
+  address: 723 W 12th ST
+  address_id: 13280
+  zipcode: '47404'
+  lat: 39.17412948608398
+  long: -86.54195404052734
+  description: There's a new, large pile of broken up asphalt making drivers pull onto the sidewalk to get around the debris.
+- service_request_id: 216010
+  status: open
+  service_name: Potholes, Other Street Repair
+  service_code: 25
+  agency_responsible: Street Department
+  requested_datetime: '2026-12-12T15:06:43-05:00'
+  updated_datetime: '2026-12-12T15:06:43-05:00'
+  expected_datetime: '2026-12-19T15:06:43-05:00'
+  address: 723 W 12th ST
+  address_id: 13280
+  zipcode: '47404'
+  lat: 39.17412948608398
+  long: -86.54195404052734
+  description: There's a new, large pile of broken up asphalt making drivers pull onto the sidewalk to get around the debris.
