@@ -1,0 +1,2369 @@
+---
+- service_request_id: 128855
+  status_notes:
+  status: pending
+  service_code: 160
+  service_name: Altfahrzeug/Schrottfahrrad
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Altfahrzeuge)
+  service_notice:
+  requested_datetime: '2026-12-19T12:43:09.502+01:00'
+  updated_datetime: '2026-12-19T12:43:09.502+01:00'
+  expected_datetime:
+  address: Platz der Freiheit 6 (Hansaviertel)
+  adress_id:
+  lat: 54.08688451168507
+  long: 12.095704190444287
+  media_url:
+  zipcode:
+- service_request_id: 128856
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-19T14:51:51.029+01:00'
+  updated_datetime: '2026-12-19T14:51:51.029+01:00'
+  expected_datetime:
+  address: Klosterbachstraße 5 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.09000515545833
+  long: 12.115805464126941
+  media_url:
+  zipcode:
+- service_request_id: 128857
+  status_notes:
+  status: received
+  service_code: 13
+  service_name: Bauabfall
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-19T14:55:33.886+01:00'
+  updated_datetime: '2026-12-19T14:57:26.909+01:00'
+  expected_datetime:
+  address: Barnstorfer Weg 20 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.08779482681539
+  long: 12.117379757456966
+  media_url:
+  zipcode:
+- service_request_id: 128858
+  status_notes:
+  status: pending
+  service_code: 14
+  service_name: Beutel in Hundetoilette fehlen
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Papierkörbe; Straßenreinigung; Winterdienst)
+  service_notice:
+  requested_datetime: '2026-12-19T15:38:17.750+01:00'
+  updated_datetime: '2026-12-19T15:38:17.750+01:00'
+  expected_datetime:
+  address: Am Bäckerhörn 52 (Brinckmansdorf)
+  adress_id:
+  lat: 54.09570205125755
+  long: 12.175461215461139
+  media_url:
+  zipcode:
+- service_request_id: 128859
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-19T15:45:35.472+01:00'
+  updated_datetime: '2026-12-19T15:46:30.370+01:00'
+  expected_datetime:
+  address: Brückenweg 14a (Dierkow-Neu)
+  adress_id:
+  lat: 54.10417266080651
+  long: 12.184434850714569
+  media_url:
+  zipcode:
+- service_request_id: 128860
+  status_notes:
+  status: received
+  service_code: 67
+  service_name: Haltestelle schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtentwicklung, Stadtplanung und Mobilität (ÖPNV)
+  service_notice:
+  requested_datetime: '2026-12-19T15:48:52.817+01:00'
+  updated_datetime: '2026-12-19T15:49:26.302+01:00'
+  expected_datetime:
+  address: Südring 1 (Südstadt)
+  adress_id:
+  lat: 54.07494988878412
+  long: 12.121903400213561
+  media_url:
+  zipcode:
+- service_request_id: 128861
+  status_notes:
+  status: received
+  service_code: 1
+  service_name: Ampel schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Ampeln)
+  service_notice:
+  requested_datetime: '2026-12-19T20:29:08.180+01:00'
+  updated_datetime: '2026-12-19T21:23:05.815+01:00'
+  expected_datetime:
+  address: Erich-Schlesinger-Straße 34 (Südstadt)
+  adress_id:
+  lat: 54.074702331588554
+  long: 12.124228919761299
+  media_url:
+  zipcode:
+- service_request_id: 128862
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-19T21:25:39.371+01:00'
+  updated_datetime: '2026-12-19T21:53:12.257+01:00'
+  expected_datetime:
+  address: Am Westfriedhof 3 (Gartenstadt/Stadtweide)
+  adress_id:
+  lat: 54.08097227556999
+  long: 12.071523030244705
+  media_url:
+  zipcode:
+- service_request_id: 128863
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-19T23:12:40.315+01:00'
+  updated_datetime: '2026-12-19T23:12:40.315+01:00'
+  expected_datetime:
+  address: Martin-Niemöller-Straße 28 (Toitenwinkel)
+  adress_id:
+  lat: 54.10923820000002
+  long: 12.1573515
+  media_url:
+  zipcode:
+- service_request_id: 128864
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-20T01:47:00.707+01:00'
+  updated_datetime: '2026-12-20T01:47:17.351+01:00'
+  expected_datetime:
+  address: Peter-E.-Erichson-Weg 4 (Brinckmansdorf)
+  adress_id:
+  lat: 54.07488635612171
+  long: 12.169166141378788
+  media_url:
+  zipcode:
+- service_request_id: 128865
+  status_notes:
+  status: pending
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-20T08:14:48.408+01:00'
+  updated_datetime: '2026-12-20T08:14:48.408+01:00'
+  expected_datetime:
+  address: Willi-Bredel-Straße 14 (Evershagen)
+  adress_id:
+  lat: 54.12294724273721
+  long: 12.056314452046637
+  media_url:
+  zipcode:
+- service_request_id: 128866
+  status_notes:
+  status: received
+  service_code: 17
+  service_name: Hausmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T08:57:40.524+01:00'
+  updated_datetime: '2026-12-20T09:00:36.963+01:00'
+  expected_datetime:
+  address: An der Jägerbäk 4 (Reutershagen)
+  adress_id:
+  lat: 54.112025823195836
+  long: 12.078304040174531
+  media_url:
+  zipcode:
+- service_request_id: 128867
+  status_notes:
+  status: received
+  service_code: 11
+  service_name: Wegereinigung fehlt
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Papierkörbe; Straßenreinigung; Winterdienst)
+  service_notice:
+  requested_datetime: '2026-12-20T08:59:57.578+01:00'
+  updated_datetime: '2026-12-20T09:00:28.385+01:00'
+  expected_datetime:
+  address: An der Jägerbäk 4 (Reutershagen)
+  adress_id:
+  lat: 54.11213793916539
+  long: 12.078875789029006
+  media_url:
+  zipcode:
+- service_request_id: 128868
+  status_notes:
+  status: received
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T09:50:19.932+01:00'
+  updated_datetime: '2026-12-20T09:50:39.374+01:00'
+  expected_datetime:
+  address: Ellernhorst 7 (Stadtmitte)
+  adress_id:
+  lat: 54.09070988497763
+  long: 12.144193882735014
+  media_url:
+  zipcode:
+- service_request_id: 128869
+  status_notes:
+  status: pending
+  service_code: 4
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-20T09:56:00.989+01:00'
+  updated_datetime: '2026-12-20T09:56:00.989+01:00'
+  expected_datetime:
+  address: Johann-S.-Bach-Straße 1 (Seebad Warnemünde)
+  adress_id:
+  lat: 54.17266919262824
+  long: 12.085726367528803
+  media_url:
+  zipcode:
+- service_request_id: 128870
+  status_notes:
+  status: received
+  service_code: 19
+  service_name: Nebenablagerungen an Recycling-Container
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Container)
+  service_notice:
+  requested_datetime: '2026-12-20T10:51:59.087+01:00'
+  updated_datetime: '2026-12-20T10:52:40.980+01:00'
+  expected_datetime:
+  address: Fahnenstraße 2a (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.08337609494731
+  long: 12.112349417730876
+  media_url:
+  zipcode:
+- service_request_id: 128871
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T11:04:57.379+01:00'
+  updated_datetime: '2026-12-20T11:08:09.713+01:00'
+  expected_datetime:
+  address: Ostseeallee 44 (Lütten Klein)
+  adress_id:
+  lat: 54.13822716420816
+  long: 12.041886989518057
+  media_url:
+  zipcode:
+- service_request_id: 128872
+  status_notes:
+  status: pending
+  service_code: 172
+  service_name: Einkaufskörbe/Einkaufswagen
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T11:07:41.199+01:00'
+  updated_datetime: '2026-12-20T11:07:41.199+01:00'
+  expected_datetime:
+  address: Lichtenhäger Chaussee 3 (Lütten Klein)
+  adress_id:
+  lat: 54.14010367309936
+  long: 12.037768172034733
+  media_url:
+  zipcode:
+- service_request_id: 128873
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T11:20:58.941+01:00'
+  updated_datetime: '2026-12-20T11:21:38.671+01:00'
+  expected_datetime:
+  address: Nobelstraße 12 (Südstadt)
+  adress_id:
+  lat: 54.0691097699644
+  long: 12.116184921786399
+  media_url:
+  zipcode:
+- service_request_id: 128874
+  status_notes:
+  status: received
+  service_code: 62
+  service_name: Ampel schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Ampeln)
+  service_notice:
+  requested_datetime: '2026-12-20T14:23:19.784+01:00'
+  updated_datetime: '2026-12-20T14:23:41.479+01:00'
+  expected_datetime:
+  address: Schutower Straße 10 (Reutershagen)
+  adress_id:
+  lat: 54.10725982078554
+  long: 12.065104459694624
+  media_url:
+  zipcode:
+- service_request_id: 128875
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-20T14:36:19.817+01:00'
+  updated_datetime: '2026-12-20T14:36:37.018+01:00'
+  expected_datetime:
+  address: Eutiner Straße 3a (Lichtenhagen)
+  adress_id:
+  lat: 54.14886836693702
+  long: 12.060596471751696
+  media_url:
+  zipcode:
+- service_request_id: 128876
+  status_notes:
+  status: received
+  service_code: 4
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-20T17:04:11.381+01:00'
+  updated_datetime: '2026-12-20T18:56:20.131+01:00'
+  expected_datetime:
+  address: Zum Zollamt 1 (Seebad Warnemünde)
+  adress_id:
+  lat: 54.16935711507299
+  long: 12.084541573151395
+  media_url:
+  zipcode:
+- service_request_id: 128877
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-20T19:19:42.769+01:00'
+  updated_datetime: '2026-12-20T20:08:54.327+01:00'
+  expected_datetime:
+  address: Humperdinckstraße 6 (Reutershagen)
+  adress_id:
+  lat: 54.09070486554131
+  long: 12.085799015043897
+  media_url:
+  zipcode:
+- service_request_id: 128878
+  status_notes:
+  status: received
+  service_code: 49
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-20T23:18:03.409+01:00'
+  updated_datetime: '2026-12-20T23:19:07.031+01:00'
+  expected_datetime:
+  address: Bei der Tweel 6 (Hansaviertel)
+  adress_id:
+  lat: 54.08004932667046
+  long: 12.114142355597581
+  media_url:
+  zipcode:
+- service_request_id: 128879
+  status_notes:
+  status: received
+  service_code: 64
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-20T23:19:01.517+01:00'
+  updated_datetime: '2026-12-20T23:19:10.139+01:00'
+  expected_datetime:
+  address: Südring 12a (Südstadt)
+  adress_id:
+  lat: 54.073722849906034
+  long: 12.12042720670626
+  media_url:
+  zipcode:
+- service_request_id: 128880
+  status_notes:
+  status: received
+  service_code: 147
+  service_name: Grabenpflege
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Gewässer)
+  service_notice:
+  requested_datetime: '2026-12-21T07:14:45.436+01:00'
+  updated_datetime: '2026-12-21T07:14:58.167+01:00'
+  expected_datetime:
+  address: Nobelstraße 12 (Südstadt)
+  adress_id:
+  lat: 54.0685368825126
+  long: 12.11617789627147
+  media_url:
+  zipcode:
+- service_request_id: 128881
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T08:03:56.571+01:00'
+  updated_datetime: '2026-12-21T08:04:10.377+01:00'
+  expected_datetime:
+  address: Arnold-Bernhard-Straße 25 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.08585269118703
+  long: 12.11975384263811
+  media_url:
+  zipcode:
+- service_request_id: 128882
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T08:05:21.615+01:00'
+  updated_datetime: '2026-12-21T08:05:33.512+01:00'
+  expected_datetime:
+  address: Holbeinplatz 10 (Hansaviertel)
+  adress_id:
+  lat: 54.092461846484696
+  long: 12.100161336277148
+  media_url:
+  zipcode:
+- service_request_id: 128884
+  status_notes:
+  status: received
+  service_code: 138
+  service_name: Mülltonne/Abfallbehälter überfüllt
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Mülltonnen)
+  service_notice:
+  requested_datetime: '2026-12-21T08:15:32.491+01:00'
+  updated_datetime: '2026-12-21T08:15:49.349+01:00'
+  expected_datetime:
+  address: Doberaner Straße 57 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.09197542472998
+  long: 12.11186782143434
+  media_url:
+  zipcode:
+- service_request_id: 128885
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T08:18:47.093+01:00'
+  updated_datetime: '2026-12-21T08:18:59.821+01:00'
+  expected_datetime:
+  address: Doberaner Straße 61 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.092219876654156
+  long: 12.110981902753604
+  media_url:
+  zipcode:
+- service_request_id: 128886
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T09:32:58.408+01:00'
+  updated_datetime: '2026-12-21T09:33:10.220+01:00'
+  expected_datetime:
+  address: A.-Tischbein-Straße 23 (Groß Klein)
+  adress_id:
+  lat: 54.14879523102255
+  long: 12.073545316168646
+  media_url:
+  zipcode:
+- service_request_id: 128887
+  status_notes:
+  status: received
+  service_code: 90
+  service_name: Ampelschaltung ändern
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Ampeln)
+  service_notice:
+  requested_datetime: '2026-12-21T09:44:28.530+01:00'
+  updated_datetime: '2026-12-21T09:44:57.965+01:00'
+  expected_datetime:
+  address: Alte Wisch 19 (Brinckmansdorf)
+  adress_id:
+  lat: 54.09535787472066
+  long: 12.172030670027134
+  media_url:
+  zipcode:
+- service_request_id: 128888
+  status_notes:
+  status: received
+  service_code: 15
+  service_name: Elektroschrott
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T10:31:14.641+01:00'
+  updated_datetime: '2026-12-21T10:34:02.694+01:00'
+  expected_datetime:
+  address: Kolumbusring 64 (Schmarl)
+  adress_id:
+  lat: 54.13436831362114
+  long: 12.07419467291456
+  media_url:
+  zipcode:
+- service_request_id: 128889
+  status_notes:
+  status: received
+  service_code: 15
+  service_name: Elektroschrott
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T10:31:44.333+01:00'
+  updated_datetime: '2026-12-21T10:34:06.651+01:00'
+  expected_datetime:
+  address: Kolumbusring 11 (Schmarl)
+  adress_id:
+  lat: 54.13501536603712
+  long: 12.076844064196083
+  media_url:
+  zipcode:
+- service_request_id: 128890
+  status_notes:
+  status: received
+  service_code: 15
+  service_name: Elektroschrott
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T10:32:31.028+01:00'
+  updated_datetime: '2026-12-21T10:34:09.643+01:00'
+  expected_datetime:
+  address: Kolumbusring 9 (Schmarl)
+  adress_id:
+  lat: 54.1345890626265
+  long: 12.076356098288505
+  media_url:
+  zipcode:
+- service_request_id: 128891
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T10:33:42.668+01:00'
+  updated_datetime: '2026-12-21T10:34:12.736+01:00'
+  expected_datetime:
+  address: Vitus-Bering-Straße 6 (Schmarl)
+  adress_id:
+  lat: 54.13531932343409
+  long: 12.071180203817068
+  media_url:
+  zipcode:
+- service_request_id: 128892
+  status_notes:
+  status: received
+  service_code: 4
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-21T10:37:25.911+01:00'
+  updated_datetime: '2026-12-21T10:37:26.047+01:00'
+  expected_datetime:
+  address: Pressentinstraße 18 (Gehlsdorf)
+  adress_id:
+  lat: 54.1085601199037
+  long: 12.11028668473599
+  media_url:
+  zipcode:
+- service_request_id: 128893
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:32:48.513+01:00'
+  updated_datetime: '2026-12-21T11:32:48.513+01:00'
+  expected_datetime:
+  address: Schiffbauerring 31 (Groß Klein)
+  adress_id:
+  lat: 54.14811707810338
+  long: 12.074192568858342
+  media_url:
+  zipcode:
+- service_request_id: 128894
+  status_notes:
+  status: pending
+  service_code: 15
+  service_name: Elektroschrott
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:33:34.513+01:00'
+  updated_datetime: '2026-12-21T11:33:34.513+01:00'
+  expected_datetime:
+  address: Blockmacherring 25 (Groß Klein)
+  adress_id:
+  lat: 54.1454928146035
+  long: 12.072926736213466
+  media_url:
+  zipcode:
+- service_request_id: 128895
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:34:00.345+01:00'
+  updated_datetime: '2026-12-21T11:34:00.345+01:00'
+  expected_datetime:
+  address: Blockmacherring 25 (Groß Klein)
+  adress_id:
+  lat: 54.1454928146035
+  long: 12.072926736213466
+  media_url:
+  zipcode:
+- service_request_id: 128896
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:34:31.597+01:00'
+  updated_datetime: '2026-12-21T11:34:31.597+01:00'
+  expected_datetime:
+  address: Blockmacherring 27 (Groß Klein)
+  adress_id:
+  lat: 54.14501853357547
+  long: 12.072934210050015
+  media_url:
+  zipcode:
+- service_request_id: 128897
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:34:59.829+01:00'
+  updated_datetime: '2026-12-21T11:34:59.829+01:00'
+  expected_datetime:
+  address: Blockmacherring 16 (Groß Klein)
+  adress_id:
+  lat: 54.14597289951885
+  long: 12.074638295526874
+  media_url:
+  zipcode:
+- service_request_id: 128898
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:35:31.716+01:00'
+  updated_datetime: '2026-12-21T11:35:31.716+01:00'
+  expected_datetime:
+  address: Blockmacherring 20 (Groß Klein)
+  adress_id:
+  lat: 54.14542901216737
+  long: 12.074460767557746
+  media_url:
+  zipcode:
+- service_request_id: 128899
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:36:16.049+01:00'
+  updated_datetime: '2026-12-21T11:36:16.049+01:00'
+  expected_datetime:
+  address: Schiffbauerring 44 (Groß Klein)
+  adress_id:
+  lat: 54.15013265631919
+  long: 12.075129786958826
+  media_url:
+  zipcode:
+- service_request_id: 128900
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:37:06.679+01:00'
+  updated_datetime: '2026-12-21T11:37:48.986+01:00'
+  expected_datetime:
+  address: Gerüstbauerring 37 (Groß Klein)
+  adress_id:
+  lat: 54.14923501335062
+  long: 12.078147223533726
+  media_url:
+  zipcode:
+- service_request_id: 128901
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T11:59:49.479+01:00'
+  updated_datetime: '2026-12-21T12:00:12.584+01:00'
+  expected_datetime:
+  address: Trotzenburger Weg 6a (Gartenstadt/Stadtweide)
+  adress_id:
+  lat: 54.0842409
+  long: 12.0874492
+  media_url:
+  zipcode:
+- service_request_id: 128902
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T12:18:20.019+01:00'
+  updated_datetime: '2026-12-21T12:18:33.730+01:00'
+  expected_datetime:
+  address: Alexandrinenstraße 60 (Seebad Warnemünde)
+  adress_id:
+  lat: 54.17866064618556
+  long: 12.086257459452042
+  media_url:
+  zipcode:
+- service_request_id: 128903
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T13:24:23.799+01:00'
+  updated_datetime: '2026-12-21T13:25:07.582+01:00'
+  expected_datetime:
+  address: Schweriner Straße 20a (Reutershagen)
+  adress_id:
+  lat: 54.095840350193555
+  long: 12.09476450764367
+  media_url:
+  zipcode:
+- service_request_id: 128905
+  status_notes:
+  status: reviewed
+  service_code: 22
+  service_name: Sperrmüll
+  description: 1 Schrank
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T13:43:09.165+01:00'
+  updated_datetime: '2026-12-21T14:18:43.864+01:00'
+  expected_datetime:
+  address: A.-Tischbein-Straße 15 (Groß Klein)
+  adress_id:
+  lat: 54.14836787313922
+  long: 12.071452389727312
+  media_url: https://www.klarschiff-hro.de/backoffice/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQ0NDA5LCJwdXIiOiJibG9iX2lkIn19--71f434187d1675d6a6f03cc97ed72492f91005ef/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlszNjAsMzYwXX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--65abc9a82efc84e5dfdb72a54125bef04c4c6bbd/filename.jpg
+  zipcode:
+- service_request_id: 128906
+  status_notes:
+  status: received
+  service_code: 139
+  service_name: Mülltonne/Abfallbehälter schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Mülltonnen)
+  service_notice:
+  requested_datetime: '2026-12-21T14:16:14.863+01:00'
+  updated_datetime: '2026-12-21T14:16:29.692+01:00'
+  expected_datetime:
+  address: Nobelstraße 9 (Südstadt)
+  adress_id:
+  lat: 54.06955529626762
+  long: 12.116205424513188
+  media_url:
+  zipcode:
+- service_request_id: 128907
+  status_notes:
+  status: pending
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T14:47:05.567+01:00'
+  updated_datetime: '2026-12-21T14:47:05.567+01:00'
+  expected_datetime:
+  address: Kurt-Tucholsky-Straße 37 (Südstadt)
+  adress_id:
+  lat: 54.071940313381916
+  long: 12.122517035829391
+  media_url:
+  zipcode:
+- service_request_id: 128909
+  status_notes:
+  status: received
+  service_code: 7
+  service_name: Gully schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T15:09:57.675+01:00'
+  updated_datetime: '2026-12-21T15:10:20.258+01:00'
+  expected_datetime:
+  address: Hannes-Meyer-Platz 22 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10410480446052
+  long: 12.16799222460747
+  media_url:
+  zipcode:
+- service_request_id: 128910
+  status_notes:
+  status: received
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T15:15:59.124+01:00'
+  updated_datetime: '2026-12-21T15:20:51.007+01:00'
+  expected_datetime:
+  address: Zur Mooskuhle 18a (Südstadt)
+  adress_id:
+  lat: 54.06928517557454
+  long: 12.138490214581038
+  media_url:
+  zipcode:
+- service_request_id: 128911
+  status_notes: Vielen Dank für Ihren Hinweis. Die Meldung wurde zur Störungsbeseitigung weitergeleitet.
+  status: in_process
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: Straßenlaterne defekt-Wackelkontakt! Bereits am 14.11.2026 mit dem falschparkendem Motorrad gemeldet.
+  agency_responsible: 'Tiefbauamt (Beleuchtung) [delegiert an: Stadtwerke Rostock AG]'
+  service_notice:
+  requested_datetime: '2026-12-21T15:44:04.448+01:00'
+  updated_datetime: '2026-12-21T16:17:51.574+01:00'
+  expected_datetime:
+  address: Werner-Seelenbinder-Straße 5 (Reutershagen)
+  adress_id:
+  lat: 54.09758216139417
+  long: 12.072424174906098
+  media_url:
+  zipcode:
+- service_request_id: 128912
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T16:39:08.718+01:00'
+  updated_datetime: '2026-12-21T16:39:08.858+01:00'
+  expected_datetime:
+  address: Koßfelderstraße 17 (Stadtmitte)
+  adress_id:
+  lat: 54.092048662615156
+  long: 12.13953339289223
+  media_url:
+  zipcode:
+- service_request_id: 128913
+  status_notes:
+  status: received
+  service_code: 172
+  service_name: Einkaufskörbe/Einkaufswagen
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T17:32:00.651+01:00'
+  updated_datetime: '2026-12-21T17:32:22.592+01:00'
+  expected_datetime:
+  address: Helsinkier Straße 58 (Lütten Klein)
+  adress_id:
+  lat: 54.13261985397753
+  long: 12.055607105101375
+  media_url:
+  zipcode:
+- service_request_id: 128914
+  status_notes:
+  status: pending
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T17:35:54.039+01:00'
+  updated_datetime: '2026-12-21T17:35:54.039+01:00'
+  expected_datetime:
+  address: Erich-Weinert-Straße 16 (Südstadt)
+  adress_id:
+  lat: 54.07056135036024
+  long: 12.123166192900047
+  media_url:
+  zipcode:
+- service_request_id: 128915
+  status_notes:
+  status: received
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T17:37:01.445+01:00'
+  updated_datetime: '2026-12-21T17:37:32.739+01:00'
+  expected_datetime:
+  address: Erich-Weinert-Straße 18 (Südstadt)
+  adress_id:
+  lat: 54.070468723187005
+  long: 12.124122805796265
+  media_url:
+  zipcode:
+- service_request_id: 128916
+  status_notes:
+  status: received
+  service_code: 54
+  service_name: Haltestelle schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtentwicklung, Stadtplanung und Mobilität (ÖPNV)
+  service_notice:
+  requested_datetime: '2026-12-21T18:14:05.599+01:00'
+  updated_datetime: '2026-12-21T18:14:21.759+01:00'
+  expected_datetime:
+  address: Aleksis-Kivi-Straße 15 (Evershagen)
+  adress_id:
+  lat: 54.12899186372877
+  long: 12.057370695237992
+  media_url:
+  zipcode:
+- service_request_id: 128917
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T20:40:08.927+01:00'
+  updated_datetime: '2026-12-21T20:41:19.394+01:00'
+  expected_datetime:
+  address: Am Feldrain 77 (Biestow)
+  adress_id:
+  lat: 54.06106340366344
+  long: 12.113920525283756
+  media_url:
+  zipcode:
+- service_request_id: 128918
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T20:40:47.395+01:00'
+  updated_datetime: '2026-12-21T20:41:05.963+01:00'
+  expected_datetime:
+  address: Am Feldrain 78 (Biestow)
+  adress_id:
+  lat: 54.060827265587534
+  long: 12.113915160865727
+  media_url:
+  zipcode:
+- service_request_id: 128919
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-21T21:48:38.129+01:00'
+  updated_datetime: '2026-12-21T21:50:25.225+01:00'
+  expected_datetime:
+  address: Heinrich-Heine-Straße 4 (Seebad Warnemünde)
+  adress_id:
+  lat: 54.17847399334818
+  long: 12.083054748521986
+  media_url:
+  zipcode:
+- service_request_id: 128920
+  status_notes:
+  status: received
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T22:06:16.380+01:00'
+  updated_datetime: '2026-12-21T22:07:51.462+01:00'
+  expected_datetime:
+  address: Kleiner Warnowdamm 1a (Groß Klein)
+  adress_id:
+  lat: 54.144323720560635
+  long: 12.068829909534406
+  media_url:
+  zipcode:
+- service_request_id: 128921
+  status_notes:
+  status: received
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-21T22:14:30.983+01:00'
+  updated_datetime: '2026-12-21T22:14:42.765+01:00'
+  expected_datetime:
+  address: Kolumbusring 10 (Schmarl)
+  adress_id:
+  lat: 54.134597616305996
+  long: 12.077268374454052
+  media_url:
+  zipcode:
+- service_request_id: 128922
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-21T22:31:57.683+01:00'
+  updated_datetime: '2026-12-21T22:32:14.488+01:00'
+  expected_datetime:
+  address: Schliemannstraße 31 (Hansaviertel)
+  adress_id:
+  lat: 54.08077859956563
+  long: 12.10585064243941
+  media_url:
+  zipcode:
+- service_request_id: 128923
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:28:43.832+01:00'
+  updated_datetime: '2026-12-22T06:28:43.832+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 4 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08316782724819
+  long: 12.193647315454822
+  media_url:
+  zipcode:
+- service_request_id: 128924
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:29:34.312+01:00'
+  updated_datetime: '2026-12-22T06:29:34.312+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 4 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08299160479248
+  long: 12.193641951036792
+  media_url:
+  zipcode:
+- service_request_id: 128925
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:30:46.211+01:00'
+  updated_datetime: '2026-12-22T06:30:46.211+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 8 (Brinckmansdorf)
+  adress_id:
+  lat: 54.084799804258324
+  long: 12.193679501963008
+  media_url:
+  zipcode:
+- service_request_id: 128926
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:31:46.771+01:00'
+  updated_datetime: '2026-12-22T06:31:46.771+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 11 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08371975747542
+  long: 12.193660479937773
+  media_url:
+  zipcode:
+- service_request_id: 128927
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:32:36.623+01:00'
+  updated_datetime: '2026-12-22T06:32:36.623+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 2a (Brinckmansdorf)
+  adress_id:
+  lat: 54.08272198924061
+  long: 12.19365029486653
+  media_url:
+  zipcode:
+- service_request_id: 128928
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:33:27.808+01:00'
+  updated_datetime: '2026-12-22T06:33:27.808+01:00'
+  expected_datetime:
+  address: Timmermannsstrat 12 (Brinckmansdorf)
+  adress_id:
+  lat: 54.082435201118045
+  long: 12.193711405293975
+  media_url:
+  zipcode:
+- service_request_id: 128929
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T06:35:28.496+01:00'
+  updated_datetime: '2026-12-22T06:39:50.516+01:00'
+  expected_datetime:
+  address: Zorenappelweg 68 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08260874269121
+  long: 12.185489553040323
+  media_url:
+  zipcode:
+- service_request_id: 128931
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T07:13:21.625+01:00'
+  updated_datetime: '2026-12-22T07:14:47.716+01:00'
+  expected_datetime:
+  address: Kleiner Warnowdamm 1a (Groß Klein)
+  adress_id:
+  lat: 54.144323720560635
+  long: 12.068829909534406
+  media_url:
+  zipcode:
+- service_request_id: 128932
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T07:19:06.672+01:00'
+  updated_datetime: '2026-12-22T07:19:30.228+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 21 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10495823663021
+  long: 12.16449245974903
+  media_url:
+  zipcode:
+- service_request_id: 128933
+  status_notes:
+  status: pending
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T07:20:11.361+01:00'
+  updated_datetime: '2026-12-22T07:20:11.361+01:00'
+  expected_datetime:
+  address: Am Feldrain 29 (Biestow)
+  adress_id:
+  lat: 54.061644765589506
+  long: 12.115890997445096
+  media_url:
+  zipcode:
+- service_request_id: 128934
+  status_notes: "Ihre Meldung wurde zur Abholung des Sperrmülls an die Stadtentsorgung Rostock weitergeleitet! \nFarbeimer werden von der Stadtentsorgung Rostock nicht abgeholt! \nDer Hausmüll gehört in die vorhandenen Mülltonnen!"
+  status: in_process
+  service_code: 22
+  service_name: Sperrmüll
+  description: Ein Farbeimer, Hausmüll und ein Möbelbrett befinden sich im Sperrmüllplatz!
+  agency_responsible: 'Amt für Umwelt- und Klimaschutz (Umweltaufsicht) [delegiert an: Stadtentsorgung Rostock GmbH (Entsorgung)]'
+  service_notice:
+  requested_datetime: '2026-12-22T08:07:13.917+01:00'
+  updated_datetime: '2026-12-22T08:39:47.003+01:00'
+  expected_datetime: '2027-01-04'
+  address: Willem-Barents-Straße 19 (Schmarl)
+  adress_id:
+  lat: 54.13000595006952
+  long: 12.068481895129128
+  media_url: https://www.klarschiff-hro.de/backoffice/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTQ0NDM1LCJwdXIiOiJibG9iX2lkIn19--2f117c6d648d0b1f6cd8f1b71a7fd9527146c188/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlszNjAsMzYwXX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--65abc9a82efc84e5dfdb72a54125bef04c4c6bbd/filename.jpg
+  zipcode:
+- service_request_id: 128935
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T08:43:49.808+01:00'
+  updated_datetime: '2026-12-22T08:44:23.678+01:00'
+  expected_datetime:
+  address: Pressentinstraße 22 (Gehlsdorf)
+  adress_id:
+  lat: 54.10958716842171
+  long: 12.109563654856869
+  media_url:
+  zipcode:
+- service_request_id: 128939
+  status_notes:
+  status: pending
+  service_code: 160
+  service_name: Altfahrzeug/Schrottfahrrad
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Altfahrzeuge)
+  service_notice:
+  requested_datetime: '2026-12-22T09:13:09.494+01:00'
+  updated_datetime: '2026-12-22T09:13:09.494+01:00'
+  expected_datetime:
+  address: Helsinkier Straße 58 (Lütten Klein)
+  adress_id:
+  lat: 54.13228347496579
+  long: 12.05555351793505
+  media_url:
+  zipcode:
+- service_request_id: 128940
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T09:49:51.638+01:00'
+  updated_datetime: '2026-12-22T09:49:51.702+01:00'
+  expected_datetime:
+  address: Martin-Luther-King-Allee 16 (Toitenwinkel)
+  adress_id:
+  lat: 54.1136538364818
+  long: 12.156589134476539
+  media_url:
+  zipcode:
+- service_request_id: 128941
+  status_notes: Danke für Ihren Hinweis. Die Meldung wurde zur Störungsbeseitigung weitergeleitet.
+  status: in_process
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: Die Beleuchtung funktioniert nicht.
+  agency_responsible: 'Tiefbauamt (Beleuchtung) [delegiert an: Stadtwerke Rostock AG]'
+  service_notice:
+  requested_datetime: '2026-12-22T09:50:42.387+01:00'
+  updated_datetime: '2026-12-22T13:02:30.729+01:00'
+  expected_datetime:
+  address: Bertrand-Russell-Allee 12 (Toitenwinkel)
+  adress_id:
+  lat: 54.11332276123787
+  long: 12.15889416085074
+  media_url:
+  zipcode:
+- service_request_id: 128948
+  status_notes:
+  status: pending
+  service_code: 145
+  service_name: Gehweg/Radweg/Straße überflutet
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T13:26:45.048+01:00'
+  updated_datetime: '2026-12-22T13:26:45.048+01:00'
+  expected_datetime:
+  address: Hanning-Klauk-Weg 4 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08152214922984
+  long: 12.18856316640752
+  media_url:
+  zipcode:
+- service_request_id: 128949
+  status_notes:
+  status: received
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T14:19:18.303+01:00'
+  updated_datetime: '2026-12-22T14:21:58.517+01:00'
+  expected_datetime:
+  address: Adam-J.-Krusenstern-Straße 28 (Schmarl)
+  adress_id:
+  lat: 54.13262575534259
+  long: 12.076605821989608
+  media_url:
+  zipcode:
+- service_request_id: 128950
+  status_notes:
+  status: received
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T14:21:15.595+01:00'
+  updated_datetime: '2026-12-22T14:22:07.343+01:00'
+  expected_datetime:
+  address: Adam-J.-Krusenstern-Straße 2 (Schmarl)
+  adress_id:
+  lat: 54.12937017279853
+  long: 12.072445996835837
+  media_url:
+  zipcode:
+- service_request_id: 128951
+  status_notes:
+  status: received
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-22T14:34:45.187+01:00'
+  updated_datetime: '2026-12-22T14:34:58.506+01:00'
+  expected_datetime:
+  address: Gerüstbauerring 33 (Groß Klein)
+  adress_id:
+  lat: 54.14943895665388
+  long: 12.078841465703118
+  media_url:
+  zipcode:
+- service_request_id: 128952
+  status_notes:
+  status: received
+  service_code: 105
+  service_name: Beleuchtung verändern
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T14:36:34.501+01:00'
+  updated_datetime: '2026-12-22T14:36:47.972+01:00'
+  expected_datetime:
+  address: F.-M.-Scharffenberg-Weg 11 (Groß Klein)
+  adress_id:
+  lat: 54.14940781053579
+  long: 12.08196813897373
+  media_url:
+  zipcode:
+- service_request_id: 128953
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T14:45:45.841+01:00'
+  updated_datetime: '2026-12-22T14:48:50.677+01:00'
+  expected_datetime:
+  address: Etkar-André-Straße 22 (Reutershagen)
+  adress_id:
+  lat: 54.096765150517825
+  long: 12.06883313105817
+  media_url:
+  zipcode:
+- service_request_id: 128954
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T14:46:24.985+01:00'
+  updated_datetime: '2026-12-22T14:48:43.217+01:00'
+  expected_datetime:
+  address: Walter-Stoecker-Straße 30 (Reutershagen)
+  adress_id:
+  lat: 54.09880667393142
+  long: 12.069870101121756
+  media_url:
+  zipcode:
+- service_request_id: 128955
+  status_notes:
+  status: received
+  service_code: 10
+  service_name: Sitzgelegenheit schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtgrün, Naturschutz und Friedhofswesen (Ausstattung)
+  service_notice:
+  requested_datetime: '2026-12-22T15:06:46.855+01:00'
+  updated_datetime: '2026-12-22T15:07:04.197+01:00'
+  expected_datetime:
+  address: Warnowallee 27 (Lütten Klein)
+  adress_id:
+  lat: 54.138838624960954
+  long: 12.051099845655555
+  media_url:
+  zipcode:
+- service_request_id: 128956
+  status_notes:
+  status: pending
+  service_code: 19
+  service_name: Nebenablagerungen an Recycling-Container
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Container)
+  service_notice:
+  requested_datetime: '2026-12-22T15:33:23.727+01:00'
+  updated_datetime: '2026-12-22T15:33:23.727+01:00'
+  expected_datetime:
+  address: Küterbruch 5 (Stadtmitte)
+  adress_id:
+  lat: 54.088831066680825
+  long: 12.149557656647985
+  media_url:
+  zipcode:
+- service_request_id: 128957
+  status_notes:
+  status: received
+  service_code: 31
+  service_name: Grünanlage ungepflegt
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtgrün, Naturschutz und Friedhofswesen (Grünflächen; Ordnungswidrigkeiten)
+  service_notice:
+  requested_datetime: '2026-12-22T16:16:56.957+01:00'
+  updated_datetime: '2026-12-22T16:18:28.230+01:00'
+  expected_datetime:
+  address: Helmuth-Mentz-Straße 9 (Gehlsdorf)
+  adress_id:
+  lat: 54.10942437499952
+  long: 12.10767714351789
+  media_url:
+  zipcode:
+- service_request_id: 128958
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-22T16:21:50.937+01:00'
+  updated_datetime: '2026-12-22T16:23:40.936+01:00'
+  expected_datetime:
+  address: Schwaaner Landstraße 10 (Stadtmitte)
+  adress_id:
+  lat: 54.07426490297635
+  long: 12.13960093878849
+  media_url:
+  zipcode:
+- service_request_id: 128960
+  status_notes:
+  status: received
+  service_code: 171
+  service_name: Tierkadaver
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Allgemeiner Ordnungsdienst)
+  service_notice:
+  requested_datetime: '2026-12-22T16:57:08.062+01:00'
+  updated_datetime: '2026-12-22T16:57:20.158+01:00'
+  expected_datetime:
+  address: Salvador-Allende-Straße 41 (Toitenwinkel)
+  adress_id:
+  lat: 54.11699132894046
+  long: 12.146774725546042
+  media_url:
+  zipcode:
+- service_request_id: 128961
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-22T18:26:17.996+01:00'
+  updated_datetime: '2026-12-22T18:26:49.701+01:00'
+  expected_datetime:
+  address: Lewarkweg 14 (Dierkow-Ost)
+  adress_id:
+  lat: 54.099858345773
+  long: 12.161579402513182
+  media_url:
+  zipcode:
+- service_request_id: 128963
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-23T06:11:11.950+01:00'
+  updated_datetime: '2026-12-23T06:11:11.950+01:00'
+  expected_datetime:
+  address: Zorenappelweg 90 (Brinckmansdorf)
+  adress_id:
+  lat: 54.08270768586897
+  long: 12.180748461232913
+  media_url:
+  zipcode:
+- service_request_id: 128964
+  status_notes:
+  status: pending
+  service_code: 120
+  service_name: dauerhaftes Falschparken
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Stadtamt (Verkehrsüberwachung)
+  service_notice:
+  requested_datetime: '2026-12-23T06:27:00.489+01:00'
+  updated_datetime: '2026-12-23T06:27:00.489+01:00'
+  expected_datetime:
+  address: Friedrich-Fischer-Straße 8 (Gehlsdorf)
+  adress_id:
+  lat: 54.10804041099516
+  long: 12.106360919719018
+  media_url:
+  zipcode:
+- service_request_id: 128965
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T06:42:46.203+01:00'
+  updated_datetime: '2026-12-23T06:43:11.028+01:00'
+  expected_datetime:
+  address: Willem-Barents-Straße 7 (Schmarl)
+  adress_id:
+  lat: 54.12920554631651
+  long: 12.068798965264333
+  media_url:
+  zipcode:
+- service_request_id: 128966
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T07:11:22.450+01:00'
+  updated_datetime: '2026-12-23T07:11:45.387+01:00'
+  expected_datetime:
+  address: Hundsburgallee 1 (Schmarl)
+  adress_id:
+  lat: 54.1284337743603
+  long: 12.074546006544065
+  media_url:
+  zipcode:
+- service_request_id: 128967
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T08:59:39.185+01:00'
+  updated_datetime: '2026-12-23T09:00:00.592+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 46a (Dierkow-Neu)
+  adress_id:
+  lat: 54.10434385507202
+  long: 12.162980574100029
+  media_url:
+  zipcode:
+- service_request_id: 128970
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T10:01:22.516+01:00'
+  updated_datetime: '2026-12-23T10:02:17.267+01:00'
+  expected_datetime:
+  address: Krämerstraße 7 (Stadtmitte)
+  adress_id:
+  lat: 54.09037405860607
+  long: 12.141879847075842
+  media_url:
+  zipcode:
+- service_request_id: 128971
+  status_notes:
+  status: pending
+  service_code: 138
+  service_name: Mülltonne/Abfallbehälter überfüllt
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Mülltonnen)
+  service_notice:
+  requested_datetime: '2026-12-23T10:07:21.753+01:00'
+  updated_datetime: '2026-12-23T10:07:21.753+01:00'
+  expected_datetime:
+  address: Kurt-Schumacher-Ring 161a (Dierkow-Neu)
+  adress_id:
+  lat: 54.10152763268169
+  long: 12.17177279348872
+  media_url:
+  zipcode:
+- service_request_id: 128972
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T10:24:33.664+01:00'
+  updated_datetime: '2026-12-23T10:29:03.567+01:00'
+  expected_datetime:
+  address: Stephan-Jantzen-Ring 51 (Schmarl)
+  adress_id:
+  lat: 54.12965411067975
+  long: 12.071625455716307
+  media_url:
+  zipcode:
+- service_request_id: 128973
+  status_notes: Danke für Ihren Hinweis. Der Lichtmast wurde angefahren und muss gewechselt werden. Die Instandsetzung erfolgt Anfang Januar.
+  status: in_process
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: |-
+    057-28-4-7/4
+    Was ist mit der Laterne?
+    Die fehlt!!!
+    Wann kommt die wieder?
+    Ziemlich dunkel auf dem Stück.
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-23T10:50:31.490+01:00'
+  updated_datetime: '2026-12-23T12:17:31.493+01:00'
+  expected_datetime:
+  address: Luisenstraße 2 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.08930025493527
+  long: 12.12569655666744
+  media_url:
+  zipcode:
+- service_request_id: 128977
+  status_notes:
+  status: pending
+  service_code: 61
+  service_name: Spielgerät schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtgrün, Naturschutz und Friedhofswesen (Spielplatzservice)
+  service_notice:
+  requested_datetime: '2026-12-23T13:12:11.304+01:00'
+  updated_datetime: '2026-12-23T13:12:11.304+01:00'
+  expected_datetime:
+  address: Am Schmarler Bach 1 (Schmarl)
+  adress_id:
+  lat: 54.137400093052605
+  long: 12.074455954872306
+  media_url:
+  zipcode:
+- service_request_id: 128978
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T13:50:57.224+01:00'
+  updated_datetime: '2026-12-23T14:03:35.020+01:00'
+  expected_datetime:
+  address: Bonhoefferstraße 1 (Reutershagen)
+  adress_id:
+  lat: 54.09532903603542
+  long: 12.072458630624917
+  media_url:
+  zipcode:
+- service_request_id: 128979
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T13:51:44.707+01:00'
+  updated_datetime: '2026-12-23T14:03:44.408+01:00'
+  expected_datetime:
+  address: Südring 42 (Südstadt)
+  adress_id:
+  lat: 54.072972812329255
+  long: 12.114453368711667
+  media_url:
+  zipcode:
+- service_request_id: 128980
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T13:52:26.269+01:00'
+  updated_datetime: '2026-12-23T14:03:52.898+01:00'
+  expected_datetime:
+  address: Hamburger Straße 131a (Reutershagen)
+  adress_id:
+  lat: 54.09467696316895
+  long: 12.094763199101935
+  media_url:
+  zipcode:
+- service_request_id: 128981
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T14:16:13.580+01:00'
+  updated_datetime: '2026-12-23T14:16:23.328+01:00'
+  expected_datetime:
+  address: A.-Tischbein-Straße 22 (Groß Klein)
+  adress_id:
+  lat: 54.148139001230106
+  long: 12.073092989176168
+  media_url:
+  zipcode:
+- service_request_id: 128982
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T15:12:29.698+01:00'
+  updated_datetime: '2026-12-23T15:12:41.247+01:00'
+  expected_datetime:
+  address: Signalgastweg 8 (Groß Klein)
+  adress_id:
+  lat: 54.15509024645223
+  long: 12.076416100223376
+  media_url:
+  zipcode:
+- service_request_id: 128983
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T17:43:14.463+01:00'
+  updated_datetime: '2026-12-23T17:45:40.857+01:00'
+  expected_datetime:
+  address: Am Dorfteich 6 (Biestow)
+  adress_id:
+  lat: 54.060779775628475
+  long: 12.105883020606013
+  media_url:
+  zipcode:
+- service_request_id: 128984
+  status_notes:
+  status: received
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T19:12:10.605+01:00'
+  updated_datetime: '2026-12-23T19:12:25.448+01:00'
+  expected_datetime:
+  address: Kolumbusring 42 (Schmarl)
+  adress_id:
+  lat: 54.136234854802154
+  long: 12.069405056626668
+  media_url:
+  zipcode:
+- service_request_id: 128985
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T19:52:38.907+01:00'
+  updated_datetime: '2026-12-23T19:52:54.542+01:00'
+  expected_datetime:
+  address: Südring 9 (Südstadt)
+  adress_id:
+  lat: 54.073729971780836
+  long: 12.12102330637886
+  media_url:
+  zipcode:
+- service_request_id: 128986
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T20:37:49.726+01:00'
+  updated_datetime: '2026-12-23T20:39:06.369+01:00'
+  expected_datetime:
+  address: Biestower Damm 1 (Biestow)
+  adress_id:
+  lat: 54.063004171973205
+  long: 12.103800983789261
+  media_url:
+  zipcode:
+- service_request_id: 128987
+  status_notes:
+  status: received
+  service_code: 2
+  service_name: bauliche Gefahrenstelle
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-23T20:55:30.620+01:00'
+  updated_datetime: '2026-12-23T20:55:56.550+01:00'
+  expected_datetime:
+  address: Biestower Damm 1 (Biestow)
+  adress_id:
+  lat: 54.063129665160744
+  long: 12.103847650097432
+  media_url:
+  zipcode:
+- service_request_id: 128988
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-24T00:18:07.937+01:00'
+  updated_datetime: '2026-12-24T00:18:07.937+01:00'
+  expected_datetime:
+  address: Küterbruch 10 (Stadtmitte)
+  adress_id:
+  lat: 54.089177679414036
+  long: 12.148039790667713
+  media_url:
+  zipcode:
+- service_request_id: 128989
+  status_notes:
+  status: received
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T01:13:22.714+01:00'
+  updated_datetime: '2026-12-24T01:13:42.477+01:00'
+  expected_datetime:
+  address: Haedgestraße 14 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.09153226273983
+  long: 12.126476869918937
+  media_url:
+  zipcode:
+- service_request_id: 128990
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T08:39:39.912+01:00'
+  updated_datetime: '2026-12-24T08:40:07.199+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 27 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10463920413753
+  long: 12.164456999581752
+  media_url:
+  zipcode:
+- service_request_id: 128992
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T09:22:34.654+01:00'
+  updated_datetime: '2026-12-24T09:22:52.197+01:00'
+  expected_datetime:
+  address: Schonenfahrerstraße 7 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.100433920372836
+  long: 12.100437490176079
+  media_url:
+  zipcode:
+- service_request_id: 128993
+  status_notes:
+  status: received
+  service_code: 19
+  service_name: Nebenablagerungen an Recycling-Container
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Container)
+  service_notice:
+  requested_datetime: '2026-12-24T11:39:51.975+01:00'
+  updated_datetime: '2026-12-24T11:40:19.776+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 34 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10377952197223
+  long: 12.165685255872933
+  media_url:
+  zipcode:
+- service_request_id: 128994
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T11:42:46.158+01:00'
+  updated_datetime: '2026-12-24T11:43:15.212+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 7 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10560004415072
+  long: 12.164686718083221
+  media_url:
+  zipcode:
+- service_request_id: 128995
+  status_notes:
+  status: received
+  service_code: 17
+  service_name: Hausmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T11:45:19.191+01:00'
+  updated_datetime: '2026-12-24T11:45:33.182+01:00'
+  expected_datetime:
+  address: Heinrich-Tessenow-Straße 38 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10370267884795
+  long: 12.164824159940338
+  media_url:
+  zipcode:
+- service_request_id: 128996
+  status_notes:
+  status: pending
+  service_code: 4
+  service_name: Beschilderung/Markierung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beschilderung)
+  service_notice:
+  requested_datetime: '2026-12-24T13:12:21.654+01:00'
+  updated_datetime: '2026-12-24T13:12:21.654+01:00'
+  expected_datetime:
+  address: Johannes-Kepler-Straße 42 (Gartenstadt/Stadtweide)
+  adress_id:
+  lat: 54.08860187234802
+  long: 12.087011692266925
+  media_url:
+  zipcode:
+- service_request_id: 128997
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-24T13:17:04.650+01:00'
+  updated_datetime: '2026-12-24T13:17:45.217+01:00'
+  expected_datetime:
+  address: Helsinkier Straße 92 (Lütten Klein)
+  adress_id:
+  lat: 54.13758925671007
+  long: 12.053077290617864
+  media_url:
+  zipcode:
+- service_request_id: 128998
+  status_notes:
+  status: received
+  service_code: 7
+  service_name: Gully schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-24T15:42:23.759+01:00'
+  updated_datetime: '2026-12-24T15:42:48.544+01:00'
+  expected_datetime:
+  address: Semmelweisstraße 2 (Südstadt)
+  adress_id:
+  lat: 54.065672982350094
+  long: 12.124400876112073
+  media_url:
+  zipcode:
+- service_request_id: 128999
+  status_notes:
+  status: pending
+  service_code: 35
+  service_name: Spielgerät schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Stadtgrün, Naturschutz und Friedhofswesen (Spielplatzservice)
+  service_notice:
+  requested_datetime: '2026-12-25T10:08:51.888+01:00'
+  updated_datetime: '2026-12-25T10:08:51.888+01:00'
+  expected_datetime:
+  address: Anne-Frank-Weg 18 (Evershagen)
+  adress_id:
+  lat: 54.113220872422616
+  long: 12.059353367817765
+  media_url:
+  zipcode:
+- service_request_id: 129000
+  status_notes:
+  status: received
+  service_code: 160
+  service_name: Altfahrzeug/Schrottfahrrad
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Altfahrzeuge)
+  service_notice:
+  requested_datetime: '2026-12-25T11:42:24.624+01:00'
+  updated_datetime: '2026-12-25T11:42:45.833+01:00'
+  expected_datetime:
+  address: Biestower Damm 10c (Biestow)
+  adress_id:
+  lat: 54.06529273325822
+  long: 12.105733864152826
+  media_url:
+  zipcode:
+- service_request_id: 129001
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-25T11:42:45.518+01:00'
+  updated_datetime: '2026-12-25T12:04:24.506+01:00'
+  expected_datetime:
+  address: Erich-Mühsam-Straße 45 (Reutershagen)
+  adress_id:
+  lat: 54.09301241631678
+  long: 12.073468095050137
+  media_url:
+  zipcode:
+- service_request_id: 129002
+  status_notes:
+  status: pending
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-25T14:06:13.879+01:00'
+  updated_datetime: '2026-12-25T14:06:13.879+01:00'
+  expected_datetime:
+  address: Gaffelschonerweg 3 (Stadtmitte)
+  adress_id:
+  lat: 54.09229691604651
+  long: 12.152497672862514
+  media_url:
+  zipcode:
+- service_request_id: 129003
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-25T16:40:55.496+01:00'
+  updated_datetime: '2026-12-25T16:41:26.685+01:00'
+  expected_datetime:
+  address: Schliemannstraße 26 (Hansaviertel)
+  adress_id:
+  lat: 54.08013213344219
+  long: 12.104623969050154
+  media_url:
+  zipcode:
+- service_request_id: 129004
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-25T20:55:56.797+01:00'
+  updated_datetime: '2026-12-25T21:01:26.442+01:00'
+  expected_datetime:
+  address: Patriotischer Weg 44 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.09197106381515
+  long: 12.116812228108094
+  media_url:
+  zipcode:
+- service_request_id: 129005
+  status_notes:
+  status: received
+  service_code: 3
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-25T21:00:54.031+01:00'
+  updated_datetime: '2026-12-25T21:01:43.374+01:00'
+  expected_datetime:
+  address: Lohmühlenweg 16 (Kröpeliner-Tor-Vorstadt)
+  adress_id:
+  lat: 54.091396173965904
+  long: 12.11583342519084
+  media_url:
+  zipcode:
+- service_request_id: 129006
+  status_notes:
+  status: received
+  service_code: 128
+  service_name: Papierkorb/Abfalleimer überfüllt
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Papierkörbe; Straßenreinigung; Winterdienst)
+  service_notice:
+  requested_datetime: '2026-12-25T22:24:24.252+01:00'
+  updated_datetime: '2026-12-25T22:34:48.926+01:00'
+  expected_datetime:
+  address: An der Jägerbäk 4 (Reutershagen)
+  adress_id:
+  lat: 54.112027635439944
+  long: 12.078559476030918
+  media_url:
+  zipcode:
+- service_request_id: 129007
+  status_notes:
+  status: received
+  service_code: 172
+  service_name: Einkaufskörbe/Einkaufswagen
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-25T23:19:02.866+01:00'
+  updated_datetime: '2026-12-25T23:19:13.090+01:00'
+  expected_datetime:
+  address: Taklerring 19 (Groß Klein)
+  adress_id:
+  lat: 54.1515568
+  long: 12.0755155
+  media_url:
+  zipcode:
+- service_request_id: 129008
+  status_notes:
+  status: received
+  service_code: 7
+  service_name: Gully schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Straßenaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T00:17:15.454+01:00'
+  updated_datetime: '2026-12-26T00:17:43.168+01:00'
+  expected_datetime:
+  address: Schutower Straße 4 (Reutershagen)
+  adress_id:
+  lat: 54.1085599056305
+  long: 12.067409669596763
+  media_url:
+  zipcode:
+- service_request_id: 129009
+  status_notes:
+  status: received
+  service_code: 63
+  service_name: Beleuchtung schadhaft
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Tiefbauamt (Beleuchtung)
+  service_notice:
+  requested_datetime: '2026-12-26T02:15:28.859+01:00'
+  updated_datetime: '2026-12-26T02:16:00.910+01:00'
+  expected_datetime:
+  address: Hinrichsdorfer Straße 1 (Dierkow-Neu)
+  adress_id:
+  lat: 54.10840771514256
+  long: 12.15671590002361
+  media_url:
+  zipcode:
+- service_request_id: 129010
+  status_notes:
+  status: received
+  service_code: 17
+  service_name: Hausmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T03:26:39.664+01:00'
+  updated_datetime: '2026-12-26T03:29:55.244+01:00'
+  expected_datetime:
+  address: Hedwig-von-Goetzen-Straße 18 (Südstadt)
+  adress_id:
+  lat: 54.0662558716609
+  long: 12.110776447584053
+  media_url:
+  zipcode:
+- service_request_id: 129011
+  status_notes:
+  status: received
+  service_code: 13
+  service_name: Bauabfall
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T03:35:08.652+01:00'
+  updated_datetime: '2026-12-26T03:35:31.755+01:00'
+  expected_datetime:
+  address: Biestower Damm 47 (Biestow)
+  adress_id:
+  lat: 54.06387315167325
+  long: 12.106937773322365
+  media_url:
+  zipcode:
+- service_request_id: 129012
+  status_notes:
+  status: received
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T08:30:34.762+01:00'
+  updated_datetime: '2026-12-26T08:30:48.476+01:00'
+  expected_datetime:
+  address: Taklerring 19 (Groß Klein)
+  adress_id:
+  lat: 54.1515592
+  long: 12.0754749
+  media_url:
+  zipcode:
+- service_request_id: 129013
+  status_notes:
+  status: pending
+  service_code: 21
+  service_name: Sondermüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T10:58:56.367+01:00'
+  updated_datetime: '2026-12-26T10:58:56.367+01:00'
+  expected_datetime:
+  address: Ernst-Heydemann-Straße 7a (Hansaviertel)
+  adress_id:
+  lat: 54.083336
+  long: 12.100811
+  media_url:
+  zipcode:
+- service_request_id: 129014
+  status_notes:
+  status: pending
+  service_code: 22
+  service_name: Sperrmüll
+  description: redaktionelle Prüfung ausstehend
+  agency_responsible: Amt für Umwelt- und Klimaschutz (Umweltaufsicht)
+  service_notice:
+  requested_datetime: '2026-12-26T11:32:44.491+01:00'
+  updated_datetime: '2026-12-26T11:32:44.491+01:00'
+  expected_datetime:
+  address: Sievershagener Weg 17 (Evershagen)
+  adress_id:
+  lat: 54.11418388733755
+  long: 12.05492082705536
+  media_url:
+  zipcode:
