@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open311 Status - 311 API monitoring and analysis</title>
+    <meta name="description" content="Open311 Status monitors and aggregates the status of dozens of Open311 API endpoints, providing benchmarks and comparative insights.">
+    <link rel="stylesheet" href="/assets/application-45e5b11b619b5705bf263c519a28d2e8d3bf924969219c0eec2930067e356a5d.css" media="all" />
+    
+    <script src="/vite/assets/application-ATYA0P_R.js" crossorigin="" type="module"></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary mb-3">
+  <div class="container">
+    <a class="navbar-brand" href="/">Open311 Status</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <form class="d-flex ms-auto my-2 my-lg-0" action="/search" method="get" role="search">
+        <input id="navbar-search" class="form-control form-control-sm" type="search" name="q" placeholder="Search requests" aria-label="Search service requests" autocomplete="off">
+      </form>
+      <ul class="nav navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="/about">
+            <i class="fa fa-question-circle"></i>
+            About
+</a>        </li>
+        <li class="nav-item">
+          <a target="_blank" rel="noopener" class="nav-link" href="https://github.com/codeforamerica/open311status">
+            <i class="fa fa-github-alt"></i>
+            Github
+</a>        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    </header>
+    <main role="main" class="flex-grow-1">
+      <div class="container">
+        <div class="well mb-3">
+  <strong>
+    Scanning 4 Open311 endpoints every hour.
+    For endpoint information visit the <a href="http://wiki.open311.org/GeoReport_v2/Servers" rel="noopener">Open311 Wiki</a>.
+  </strong>
+</div>
+
+<div class="card card-default mb-3">
+  <div class="card-header">
+    <h3 class="card-title">Service Requests created during previous 48 hours</h3>
+  </div>
+  <div class="card-body">
+    <div data-controller="line-chart" data-line-chart-series-value="[{&quot;name&quot;:&quot;Bloomington, IN&quot;,&quot;data&quot;:{&quot;2026-12-24T12:00:00Z&quot;:0,&quot;2026-12-24T13:00:00Z&quot;:0,&quot;2026-12-24T14:00:00Z&quot;:0,&quot;2026-12-24T15:00:00Z&quot;:1,&quot;2026-12-24T16:00:00Z&quot;:0,&quot;2026-12-24T17:00:00Z&quot;:0,&quot;2026-12-24T18:00:00Z&quot;:0,&quot;2026-12-24T19:00:00Z&quot;:0,&quot;2026-12-24T20:00:00Z&quot;:1,&quot;2026-12-24T21:00:00Z&quot;:0,&quot;2026-12-24T22:00:00Z&quot;:1,&quot;2026-12-24T23:00:00Z&quot;:0,&quot;2026-12-25T00:00:00Z&quot;:0,&quot;2026-12-25T01:00:00Z&quot;:0,&quot;2026-12-25T02:00:00Z&quot;:0,&quot;2026-12-25T03:00:00Z&quot;:0,&quot;2026-12-25T04:00:00Z&quot;:0,&quot;2026-12-25T05:00:00Z&quot;:0,&quot;2026-12-25T06:00:00Z&quot;:0,&quot;2026-12-25T07:00:00Z&quot;:0,&quot;2026-12-25T08:00:00Z&quot;:0,&quot;2026-12-25T09:00:00Z&quot;:0,&quot;2026-12-25T10:00:00Z&quot;:0,&quot;2026-12-25T11:00:00Z&quot;:0,&quot;2026-12-25T12:00:00Z&quot;:0,&quot;2026-12-25T13:00:00Z&quot;:0,&quot;2026-12-25T14:00:00Z&quot;:0,&quot;2026-12-25T15:00:00Z&quot;:0,&quot;2026-12-25T16:00:00Z&quot;:0,&quot;2026-12-25T17:00:00Z&quot;:0,&quot;2026-12-25T18:00:00Z&quot;:0,&quot;2026-12-25T19:00:00Z&quot;:0,&quot;2026-12-25T20:00:00Z&quot;:0,&quot;2026-12-25T21:00:00Z&quot;:0,&quot;2026-12-25T22:00:00Z&quot;:0,&quot;2026-12-25T23:00:00Z&quot;:1,&quot;2026-12-26T00:00:00Z&quot;:0,&quot;2026-12-26T01:00:00Z&quot;:0,&quot;2026-12-26T02:00:00Z&quot;:0,&quot;2026-12-26T03:00:00Z&quot;:0,&quot;2026-12-26T04:00:00Z&quot;:0,&quot;2026-12-26T05:00:00Z&quot;:0,&quot;2026-12-26T06:00:00Z&quot;:0,&quot;2026-12-26T07:00:00Z&quot;:0,&quot;2026-12-26T08:00:00Z&quot;:0,&quot;2026-12-26T09:00:00Z&quot;:0,&quot;2026-12-26T10:00:00Z&quot;:0,&quot;2026-12-26T11:00:00Z&quot;:0}},{&quot;name&quot;:&quot;Chicago, IL&quot;,&quot;data&quot;:{&quot;2026-12-24T12:00:00Z&quot;:61,&quot;2026-12-24T13:00:00Z&quot;:60,&quot;2026-12-24T14:00:00Z&quot;:73,&quot;2026-12-24T15:00:00Z&quot;:115,&quot;2026-12-24T16:00:00Z&quot;:109,&quot;2026-12-24T17:00:00Z&quot;:93,&quot;2026-12-24T18:00:00Z&quot;:105,&quot;2026-12-24T19:00:00Z&quot;:94,&quot;2026-12-24T20:00:00Z&quot;:74,&quot;2026-12-24T21:00:00Z&quot;:62,&quot;2026-12-24T22:00:00Z&quot;:62,&quot;2026-12-24T23:00:00Z&quot;:44,&quot;2026-12-25T00:00:00Z&quot;:26,&quot;2026-12-25T01:00:00Z&quot;:42,&quot;2026-12-25T02:00:00Z&quot;:20,&quot;2026-12-25T03:00:00Z&quot;:24,&quot;2026-12-25T04:00:00Z&quot;:26,&quot;2026-12-25T05:00:00Z&quot;:30,&quot;2026-12-25T06:00:00Z&quot;:8,&quot;2026-12-25T07:00:00Z&quot;:7,&quot;2026-12-25T08:00:00Z&quot;:10,&quot;2026-12-25T09:00:00Z&quot;:7,&quot;2026-12-25T10:00:00Z&quot;:19,&quot;2026-12-25T11:00:00Z&quot;:8,&quot;2026-12-25T12:00:00Z&quot;:11,&quot;2026-12-25T13:00:00Z&quot;:26,&quot;2026-12-25T14:00:00Z&quot;:17,&quot;2026-12-25T15:00:00Z&quot;:29,&quot;2026-12-25T16:00:00Z&quot;:27,&quot;2026-12-25T17:00:00Z&quot;:50,&quot;2026-12-25T18:00:00Z&quot;:35,&quot;2026-12-25T19:00:00Z&quot;:35,&quot;2026-12-25T20:00:00Z&quot;:38,&quot;2026-12-25T21:00:00Z&quot;:29,&quot;2026-12-25T22:00:00Z&quot;:35,&quot;2026-12-25T23:00:00Z&quot;:46,&quot;2026-12-26T00:00:00Z&quot;:27,&quot;2026-12-26T01:00:00Z&quot;:26,&quot;2026-12-26T02:00:00Z&quot;:18,&quot;2026-12-26T03:00:00Z&quot;:19,&quot;2026-12-26T04:00:00Z&quot;:31,&quot;2026-12-26T05:00:00Z&quot;:13,&quot;2026-12-26T06:00:00Z&quot;:6,&quot;2026-12-26T07:00:00Z&quot;:4,&quot;2026-12-26T08:00:00Z&quot;:14,&quot;2026-12-26T09:00:00Z&quot;:2,&quot;2026-12-26T10:00:00Z&quot;:8,&quot;2026-12-26T11:00:00Z&quot;:8}},{&quot;name&quot;:&quot;Köln / Cologne, Deutschland&quot;,&quot;data&quot;:{&quot;2026-12-24T12:00:00Z&quot;:0,&quot;2026-12-24T13:00:00Z&quot;:3,&quot;2026-12-24T14:00:00Z&quot;:4,&quot;2026-12-24T15:00:00Z&quot;:2,&quot;2026-12-24T16:00:00Z&quot;:4,&quot;2026-12-24T17:00:00Z&quot;:0,&quot;2026-12-24T18:00:00Z&quot;:0,&quot;2026-12-24T19:00:00Z&quot;:0,&quot;2026-12-24T20:00:00Z&quot;:0,&quot;2026-12-24T21:00:00Z&quot;:0,&quot;2026-12-24T22:00:00Z&quot;:3,&quot;2026-12-24T23:00:00Z&quot;:0,&quot;2026-12-25T00:00:00Z&quot;:5,&quot;2026-12-25T01:00:00Z&quot;:0,&quot;2026-12-25T02:00:00Z&quot;:0,&quot;2026-12-25T03:00:00Z&quot;:0,&quot;2026-12-25T04:00:00Z&quot;:0,&quot;2026-12-25T05:00:00Z&quot;:0,&quot;2026-12-25T06:00:00Z&quot;:1,&quot;2026-12-25T07:00:00Z&quot;:1,&quot;2026-12-25T08:00:00Z&quot;:0,&quot;2026-12-25T09:00:00Z&quot;:1,&quot;2026-12-25T10:00:00Z&quot;:3,&quot;2026-12-25T11:00:00Z&quot;:4,&quot;2026-12-25T12:00:00Z&quot;:0,&quot;2026-12-25T13:00:00Z&quot;:0,&quot;2026-12-25T14:00:00Z&quot;:5,&quot;2026-12-25T15:00:00Z&quot;:5,&quot;2026-12-25T16:00:00Z&quot;:1,&quot;2026-12-25T17:00:00Z&quot;:7,&quot;2026-12-25T18:00:00Z&quot;:0,&quot;2026-12-25T19:00:00Z&quot;:2,&quot;2026-12-25T20:00:00Z&quot;:4,&quot;2026-12-25T21:00:00Z&quot;:0,&quot;2026-12-25T22:00:00Z&quot;:1,&quot;2026-12-25T23:00:00Z&quot;:0,&quot;2026-12-26T00:00:00Z&quot;:0,&quot;2026-12-26T01:00:00Z&quot;:0,&quot;2026-12-26T02:00:00Z&quot;:0,&quot;2026-12-26T03:00:00Z&quot;:0,&quot;2026-12-26T04:00:00Z&quot;:0,&quot;2026-12-26T05:00:00Z&quot;:0,&quot;2026-12-26T06:00:00Z&quot;:0,&quot;2026-12-26T07:00:00Z&quot;:0,&quot;2026-12-26T08:00:00Z&quot;:6,&quot;2026-12-26T09:00:00Z&quot;:9,&quot;2026-12-26T10:00:00Z&quot;:10,&quot;2026-12-26T11:00:00Z&quot;:3}},{&quot;name&quot;:&quot;Rostock, Deutschland&quot;,&quot;data&quot;:{&quot;2026-12-24T12:00:00Z&quot;:2,&quot;2026-12-24T13:00:00Z&quot;:0,&quot;2026-12-24T14:00:00Z&quot;:1,&quot;2026-12-24T15:00:00Z&quot;:0,&quot;2026-12-24T16:00:00Z&quot;:0,&quot;2026-12-24T17:00:00Z&quot;:0,&quot;2026-12-24T18:00:00Z&quot;:0,&quot;2026-12-24T19:00:00Z&quot;:0,&quot;2026-12-24T20:00:00Z&quot;:0,&quot;2026-12-24T21:00:00Z&quot;:0,&quot;2026-12-24T22:00:00Z&quot;:0,&quot;2026-12-24T23:00:00Z&quot;:0,&quot;2026-12-25T00:00:00Z&quot;:0,&quot;2026-12-25T01:00:00Z&quot;:0,&quot;2026-12-25T02:00:00Z&quot;:0,&quot;2026-12-25T03:00:00Z&quot;:0,&quot;2026-12-25T04:00:00Z&quot;:0,&quot;2026-12-25T05:00:00Z&quot;:0,&quot;2026-12-25T06:00:00Z&quot;:0,&quot;2026-12-25T07:00:00Z&quot;:0,&quot;2026-12-25T08:00:00Z&quot;:0,&quot;2026-12-25T09:00:00Z&quot;:1,&quot;2026-12-25T10:00:00Z&quot;:2,&quot;2026-12-25T11:00:00Z&quot;:0,&quot;2026-12-25T12:00:00Z&quot;:0,&quot;2026-12-25T13:00:00Z&quot;:1,&quot;2026-12-25T14:00:00Z&quot;:0,&quot;2026-12-25T15:00:00Z&quot;:1,&quot;2026-12-25T16:00:00Z&quot;:0,&quot;2026-12-25T17:00:00Z&quot;:0,&quot;2026-12-25T18:00:00Z&quot;:0,&quot;2026-12-25T19:00:00Z&quot;:1,&quot;2026-12-25T20:00:00Z&quot;:1,&quot;2026-12-25T21:00:00Z&quot;:1,&quot;2026-12-25T22:00:00Z&quot;:1,&quot;2026-12-25T23:00:00Z&quot;:1,&quot;2026-12-26T00:00:00Z&quot;:0,&quot;2026-12-26T01:00:00Z&quot;:1,&quot;2026-12-26T02:00:00Z&quot;:2,&quot;2026-12-26T03:00:00Z&quot;:0,&quot;2026-12-26T04:00:00Z&quot;:0,&quot;2026-12-26T05:00:00Z&quot;:0,&quot;2026-12-26T06:00:00Z&quot;:0,&quot;2026-12-26T07:00:00Z&quot;:1,&quot;2026-12-26T08:00:00Z&quot;:0,&quot;2026-12-26T09:00:00Z&quot;:1,&quot;2026-12-26T10:00:00Z&quot;:1,&quot;2026-12-26T11:00:00Z&quot;:0}}]"></div>
+  </div>
+</div>
+
+<div class="card card-default mb-3 card-table">
+  <table class="table table-sm table-bordered table-striped">
+    <thead>
+      <tr>
+        <th>Endpoint</th>
+        <th>Services</th>
+        <th>Requests</th>
+        <th>Request Types</th>
+        <th data-sorter="false">
+          Submitted requests
+          <span class="badge badge-info">48 hours</span>
+        </th>
+        <th>Total</th>
+        <th>Min/Hour</th>
+        <th>Max/Hour</th>
+        <th>Avg/Hour</th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr id="city_bloomington">
+          <td>
+  <strong>
+    <a href="/cities/bloomington">Bloomington, IN</a>
+  </strong>
+</td>
+
+  <td data-sort-value="200-303-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="https://bloomington.in.gov/crm/open311/v2/services.xml?jurisdiction_id=bloomington.in.gov" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 303 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        98.42% uptime
+      </small>
+    </div>
+  </td>
+
+  <td data-sort-value="200-494-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="https://bloomington.in.gov/crm/open311/v2/requests.xml?jurisdiction_id=bloomington.in.gov" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 494 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        98.42% uptime
+      </small>
+    </div>
+  </td>
+
+<td>63 types</td>
+<td>
+  <span class="sparkline" data-controller="sparkline" data-sparkline-values-value="[0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0]"></span>
+</td>
+<td>4</td>
+<td>0</td>
+<td>1</td>
+<td>0.1</td>
+
+        </tr>
+        <tr id="city_chicago">
+          <td>
+  <strong>
+    <a href="/cities/chicago">Chicago, IL</a>
+  </strong>
+</td>
+
+  <td data-sort-value="200-429-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="http://311api.cityofchicago.org/open311/v2/services.xml" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 429 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        100.0% uptime
+      </small>
+    </div>
+  </td>
+
+  <td data-sort-value="200-48-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="http://311api.cityofchicago.org/open311/v2/requests.xml" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 48 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        100.0% uptime
+      </small>
+    </div>
+  </td>
+
+<td>124 types</td>
+<td>
+  <span class="sparkline" data-controller="sparkline" data-sparkline-values-value="[61,60,73,115,109,93,105,94,74,62,62,44,26,42,20,24,26,30,8,7,10,7,19,8,11,26,17,29,27,50,35,35,38,29,35,46,27,26,18,19,31,13,6,4,14,2,8,8]"></span>
+</td>
+<td>1733</td>
+<td>2</td>
+<td>115</td>
+<td>36.1</td>
+
+        </tr>
+        <tr id="city_koln">
+          <td>
+  <strong>
+    <a href="/cities/koln">Köln / Cologne, Deutschland</a>
+  </strong>
+</td>
+
+  <td data-sort-value="200-1009-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-warning" href="https://sags-uns.stadt-koeln.de/georeport/v2/services.xml?jurisdiction_id=stadt-koeln.de" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server slow response of 1009 ms">Slow</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        82.63% uptime
+      </small>
+    </div>
+  </td>
+
+  <td data-sort-value="200-791-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="https://sags-uns.stadt-koeln.de/georeport/v2/requests.xml?jurisdiction_id=stadt-koeln.de" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 791 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        82.63% uptime
+      </small>
+    </div>
+  </td>
+
+<td>42 types</td>
+<td>
+  <span class="sparkline" data-controller="sparkline" data-sparkline-values-value="[0,3,4,2,4,0,0,0,0,0,3,0,5,0,0,0,0,0,1,1,0,1,3,4,0,0,5,5,1,7,0,2,4,0,1,0,0,0,0,0,0,0,0,0,6,9,10,3]"></span>
+</td>
+<td>84</td>
+<td>0</td>
+<td>10</td>
+<td>1.8</td>
+
+        </tr>
+        <tr id="city_rostok">
+          <td>
+  <strong>
+    <a href="/cities/rostok">Rostock, Deutschland</a>
+  </strong>
+</td>
+
+  <td data-sort-value="200-952-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="https://www.klarschiff-hro.de/backoffice/citysdk/services.xml?jurisdiction_id=rostock.de" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 952 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        100.0% uptime
+      </small>
+    </div>
+  </td>
+
+  <td data-sort-value="200-492-">
+    <div class="text-center">
+      <a class="btn btn-sm btn-success" href="https://www.klarschiff-hro.de/backoffice/citysdk/requests.xml?jurisdiction_id=rostock.de" rel="noopener nofollow" data-bs-toggle="tooltip" title="Server responded in 492 ms">Okay</a>
+      <br>
+      <small>
+        less than a minute ago
+        <br>
+        100.0% uptime
+      </small>
+    </div>
+  </td>
+
+<td>166 types</td>
+<td>
+  <span class="sparkline" data-controller="sparkline" data-sparkline-values-value="[2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,0,1,0,0,0,1,1,1,1,1,0,1,2,0,0,0,0,1,0,1,1,0]"></span>
+</td>
+<td>19</td>
+<td>0</td>
+<td>2</td>
+<td>0.4</td>
+
+        </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Recent Service Requests</h3>
+<div class="card card-default card-table">
+  <table class="table table-condensed table-bordered table-striped table-responsive">
+  <thead>
+    <tr>
+      <th>Endpoint</th>
+      <th>Service Name</th>
+      <th>Status</th>
+      <th>Description</th>
+      <th>Media</th>
+      <th>Requested At</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526506">1 minute ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Sanitation Code Violation</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526505">2 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526503">5 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>
+wie immer seit Jahren: Müll um die Container am Parkplatz Aldi,Neue Eiler Strasse,
+mit Lieferautos,die Centimeter an den Containern parken dürfen.
+bitte machen Sie was,geben Sie das an die Volksvertreter in Porz weiter.</td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30217-2026/wie-immer-seit-jahren-mull-um-die-container-am-parkplatz-aldineue-eiler-strasse-mit-lieferautosdie-c">10 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Graffiti Removal Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526499">10 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Graffiti Removal Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526498">11 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Graffiti Removal Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526497">13 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Seit einigen Monaten stehen in der Kurve der Straße Zum Engelshof, 50996 Köln, drei Fahrräder, die mit einem Fahrradschloss abgeschlossen wurden. Offensichtlich wurden diese der Verootung im öffentlichen Straßenraum überlassen.</td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30216-2026/seit-einigen-monaten-stehen-in-der-kurve-der-strasse-zum-engelshof-50996-koln-drei-fahrrader-die-mit">15 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Crisis Referral</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526493">18 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Graffiti Removal Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526488">24 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrott-Kfz</td>
+        <td>open</td>
+        <td>Guten Tag, das Auto hat warum auch immer 4 Platte Reifen.
+
+Mit freundlichen Grüßen</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000226950.jpg">
+              <img class="img-responsive" alt="Schrott-Kfz" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000226950.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30215-2026/guten-tag-das-auto-hat-warum-auch-immer-4-platte-reifen-mit-freundlichen-grussen">28 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Defekte Oberfläche</td>
+        <td>open</td>
+        <td>Nachdem durch eine Fremdfirma Glasfaser auf der Rösrather Straße in Höhe von Haus 491 verlegt wurde, bildet sich auf dem Bürgersteig eine große Pfütze, die ein Sicherheitsrisiko birgt.
+Der Bürgersteig an dieser Stelle wird durch Fußgänger und Radfahrer gleichermaßen genutzt.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/image_102.jpg">
+              <img class="img-responsive" alt="Defekte Oberfläche" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/image_102.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30214-2026/nachdem-durch-eine-fremdfirma-glasfaser-auf-der-rosrather-strasse-in-hohe-von-haus-491-verlegt-wurde">40 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>sperrmüllentsorgung, kennzeichen an stadt köln übermittelt.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_7789_0.jpeg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_7789_0.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30213-2026/sperrmullentsorgung-kennzeichen-an-stadt-koln-ubermittelt">44 minutes ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526475">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Siehe Bild.</td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30212-2026/siehe-bild">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526473">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Garbage Cart Maintenance</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526469">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Nuisance Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526465">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526464">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Rostock, Deutschland</td>
+        <td>Sperrmüll</td>
+        <td>pending</td>
+        <td>redaktionelle Prüfung ausstehend</td>
+        <td>
+        </td>
+        <td><a href="/cities/rostok/requests/129014/redaktionelle-prufung-ausstehend">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Der Abfallbehälter ist voll </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/2026-12-2611.31.546309913076725593873.jpg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/2026-12-2611.31.546309913076725593873.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30211-2026/der-abfallbehalter-ist-voll">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Equipment Noise Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526459">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526458">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Abfallbehälter ist voll und etlichenr Müll liegt bereits daneben. </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/2026-12-2611.15.223826958510019095174.jpg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/2026-12-2611.15.223826958510019095174.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30210-2026/abfallbehalter-ist-voll-und-etlichenr-mull-liegt-bereits-daneben">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Abgestellter Sperrmüll ohne Info </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100704.jpg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100704.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30209-2026/abgestellter-sperrmull-ohne-info">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Ein Schrottfahrrad </td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30208-2026/ein-schrottfahrrad">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526454">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Ein Schrottfahrrad </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100701.jpg">
+              <img class="img-responsive" alt="Schrottfahrräder" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100701.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30207-2026/ein-schrottfahrrad">about 1 hour ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Mehrere Schrottfahrräder die schon lange vor sich hingammeln </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100698.jpg">
+              <img class="img-responsive" alt="Schrottfahrräder" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100698.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30206-2026/mehrere-schrottfahrrader-die-schon-lange-vor-sich-hingammeln">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Zwei Schrottfahrräder</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100696.jpg">
+              <img class="img-responsive" alt="Schrottfahrräder" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100696.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30205-2026/zwei-schrottfahrrader">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Rostock, Deutschland</td>
+        <td>Sondermüll</td>
+        <td>pending</td>
+        <td>redaktionelle Prüfung ausstehend</td>
+        <td>
+        </td>
+        <td><a href="/cities/rostok/requests/129013/redaktionelle-prufung-ausstehend">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Schrottfahrräder</td>
+        <td>open</td>
+        <td>Ein Schrottfahrrad </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100695.jpg">
+              <img class="img-responsive" alt="Schrottfahrräder" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100695.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30204-2026/ein-schrottfahrrad">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Matratze abgelegt </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100694.jpg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000100694.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30203-2026/matratze-abgelegt">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Defekte Verkehrszeichen</td>
+        <td>open</td>
+        <td>Wie bei allen neuen Pollern lösen sich auch hier die Reflektoren. </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_4477.jpeg">
+              <img class="img-responsive" alt="Defekte Verkehrszeichen" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_4477.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30202-2026/wie-bei-allen-neuen-pollern-losen-sich-auch-hier-die-reflektoren">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Glascontainer voll</td>
+        <td>open</td>
+        <td>Glascontainer überfüllt</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000164244.jpg">
+              <img class="img-responsive" alt="Glascontainer voll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000164244.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30201-2026/glascontainer-uberfullt">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Leuchtmittel tagsüber in Betrieb</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30200-2026">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Leuchtmittel tagsüber in Betrieb</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30199-2026">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Fußgängerampel defekt</td>
+        <td>open</td>
+        <td>Das Symbol was anzeigt, dass gedrückt wurde ist seit langem kaputt. An der Fußgängerampel.</td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30198-2026/das-symbol-was-anzeigt-dass-gedruckt-wurde-ist-seit-langem-kaputt-an-der-fussgangerampel">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Defekte Oberfläche</td>
+        <td>open</td>
+        <td>An der Stelle sind seit Wochen zwei Gullis verstopft, so dass nach Regen lange Zeit eine Riesen Pfütze auf der Straße entsteht. An der Vertiefung des Radweges ist dieser nicht mehr passierbar. Im Ergebnis muss man als Radfahrer in den Autogegenverkehr fahren und wird dann anschließend wegen der Pfütze geduscht.</td>
+        <td>
+        </td>
+        <td><a href="/cities/koln/requests/30197-2026/an-der-stelle-sind-seit-wochen-zwei-gullis-verstopft-so-dass-nach-regen-lange-zeit-eine-riesen-pfutz">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526428">about 2 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shared Housing/Vacation Rental Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526427">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Der Container steht nun seit einem Jahr etwa da und zieht immer weiteren Müll an. </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_5730.jpeg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_5730.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30196-2026/der-container-steht-nun-seit-einem-jahr-etwa-da-und-zieht-immer-weiteren-mull-an">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526425">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526424">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Defekte Verkehrszeichen</td>
+        <td>open</td>
+        <td>Schilder schief und stark verwittert. Reflektion gleich Null. </td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_4465.jpeg">
+              <img class="img-responsive" alt="Defekte Verkehrszeichen" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_4465.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30195-2026/schilder-schief-und-stark-verwittert-reflektion-gleich-null">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Graffiti</td>
+        <td>open</td>
+        <td>Neben den Graffitis ist der Bauwagen beschädigt und die Fenster nicht mehr schließbar. Es liegen Scherben auf dem boden</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/image_101.jpg">
+              <img class="img-responsive" alt="Graffiti" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/image_101.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30194-2026/neben-den-graffitis-ist-der-bauwagen-beschadigt-und-die-fenster-nicht-mehr-schliessbar-es-liegen-sch">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Mülleimer komplett überfüllt, alles liegt drumherum. Des Weiteren wurde auch offensichtlich privater Müll entsorgt, inklusive Adressetikett auf dem Paket.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_3064.jpeg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_3064.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30193-2026/mulleimer-komplett-uberfullt-alles-liegt-drumherum-des-weiteren-wurde-auch-offensichtlich-privater-m">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Pole Damage Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526418">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Bulk Pickup</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526417">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526413">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526412">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526411">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526409">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Nuisance Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526408">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526406">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Fly Dumping Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526405">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td></td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000101956.jpg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/1000101956.jpg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30192-2026">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Defekte Oberfläche</td>
+        <td>open</td>
+        <td>Stark beschädigte Fahrbahn</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_9143.jpeg">
+              <img class="img-responsive" alt="Defekte Oberfläche" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_9143.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30191-2026/stark-beschadigte-fahrbahn">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526402">about 3 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Vicious Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526401">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Tree Emergency</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526399">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Köln / Cologne, Deutschland</td>
+        <td>Wilder Müll</td>
+        <td>open</td>
+        <td>Liebe Stadt Köln, bitte eine Art Deckel als Rabenschutz an dieser Mülltonne anbringen, da die Vögel regelmäßig den Müll von beiden Seiten rausruhen - Danke</td>
+        <td>
+            <a rel="noopener nofollow" href="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_6537.jpeg">
+              <img class="img-responsive" alt="Wilder Müll" src="https://sags-uns.stadt-koeln.de/system/files/2026-12/IMG_6537.jpeg" />
+</a>        </td>
+        <td><a href="/cities/koln/requests/30190-2026/liebe-stadt-koln-bitte-eine-art-deckel-als-rabenschutz-an-dieser-mulltonne-anbringen-da-die-vogel-re">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Tree Emergency</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526379">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Rostock, Deutschland</td>
+        <td>Sperrmüll</td>
+        <td>received</td>
+        <td>redaktionelle Prüfung ausstehend</td>
+        <td>
+        </td>
+        <td><a href="/cities/rostok/requests/129012/redaktionelle-prufung-ausstehend">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Restaurant Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526375">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526374">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Equipment Noise Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526373">about 4 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Stray Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526356">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526333">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526331">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Yard Waste Pick-Up Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526326">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526321">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Garbage Cart Maintenance</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526320">about 5 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526312">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Rodent Baiting/Rat Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526309">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Nuisance Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526297">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Restaurant Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526291">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Abandoned Vehicle Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526290">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>City Vehicle Sticker Violation</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526285">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526284">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526283">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Shelter Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526280">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Nuisance Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526275">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Cab Feedback</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526274">about 6 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Traffic Signal Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526268">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526267">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526265">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Pothole in Street Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526263">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526262">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Garbage Cart Maintenance</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526261">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Buildings - Furnace Violation</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526259">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Abandoned Vehicle Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526254">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526252">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Street Light Out Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526249">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Dead Animal Pick-Up Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526242">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Stray Animal Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526239">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Sidewalk Inspection Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526238">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Garbage Cart Maintenance</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526237">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Water in Basement Complaint</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526234">about 7 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Chicago, IL</td>
+        <td>Dead Animal Pick-Up Request</td>
+        <td>open</td>
+        <td></td>
+        <td>
+        </td>
+        <td><a href="/cities/chicago/requests/SR26-02526232">about 7 hours ago</a></td>
+      </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div class="text-center mt-3">
+  <a class="btn btn-outline-dark" href="/requests">View all Service Requests</a>
+</div>
+
+<p class="text-muted text-center mt-3"><small>Generated 2026-12-26 11:36 UTC</small></p>
+
+      </div>
+    </main>
+    <footer class="page-footer">
+      <div class="container">
+  <div class="row">
+    <div class="col-md-6">
+      <p><strong>Open311 Status</strong> monitors and aggregates the status of dozens of Open311 API endpoints, providing benchmarks and comparative insights.</p>
+    </div>
+    <div class="col-md-6">
+      <ul>
+        <li>
+          Learn more about the <strong>Open311 API</strong> at
+          <a rel="noopener" href="http://www.open311.org/">
+            <i class="fa fa-bullhorn"></i>
+            Open311.org
+</a>        </li>
+        <li>
+          Help us <strong>improve the code</strong> at
+          <a rel="noopener" href="https://github.com/codeforamerica/open311status">
+            <i class="fa fa-github-alt"></i>
+            Github
+</a>        </li>
+        <li>
+          Send us an <strong>email</strong> at
+          <a href="mailto:bensheldon@gmail.com">
+            <i class="fa fa-paper-plane"></i>
+            bensheldon@gmail.com
+</a>        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+    </footer>
+  </body>
+</html>

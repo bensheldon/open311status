@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open311 Status - Bloomington, IN</title>
+    <meta name="description" content="Open311 Status monitors the 311 API endpoint for Bloomington, IN, providing benchmarks and insights.">
+    <link rel="stylesheet" href="/assets/application-45e5b11b619b5705bf263c519a28d2e8d3bf924969219c0eec2930067e356a5d.css" media="all" />
+    
+    <script src="/vite/assets/application-ATYA0P_R.js" crossorigin="" type="module"></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary mb-3">
+  <div class="container">
+    <a class="navbar-brand" href="/">Open311 Status</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <form class="d-flex ms-auto my-2 my-lg-0" action="/search" method="get" role="search">
+        <input id="navbar-search" class="form-control form-control-sm" type="search" name="q" placeholder="Search requests" aria-label="Search service requests" autocomplete="off">
+      </form>
+      <ul class="nav navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="/about">
+            <i class="fa fa-question-circle"></i>
+            About
+</a>        </li>
+        <li class="nav-item">
+          <a target="_blank" rel="noopener" class="nav-link" href="https://github.com/codeforamerica/open311status">
+            <i class="fa fa-github-alt"></i>
+            Github
+</a>        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    </header>
+    <main role="main" class="flex-grow-1">
+      <div class="container">
+        
+<h1>Bloomington, IN</h1>
+
+<div class="card card-default mb-3">
+  <div class="card-header">
+    <h3 class="card-title">Service Requests created during previous 48 hours</h3>
+  </div>
+  <div class="card-body">
+    <div data-controller="line-chart" data-line-chart-series-value="[{&quot;name&quot;:&quot;Bloomington, IN&quot;,&quot;data&quot;:{&quot;2026-12-24T12:00:00Z&quot;:0,&quot;2026-12-24T13:00:00Z&quot;:0,&quot;2026-12-24T14:00:00Z&quot;:0,&quot;2026-12-24T15:00:00Z&quot;:1,&quot;2026-12-24T16:00:00Z&quot;:0,&quot;2026-12-24T17:00:00Z&quot;:0,&quot;2026-12-24T18:00:00Z&quot;:0,&quot;2026-12-24T19:00:00Z&quot;:0,&quot;2026-12-24T20:00:00Z&quot;:1,&quot;2026-12-24T21:00:00Z&quot;:0,&quot;2026-12-24T22:00:00Z&quot;:1,&quot;2026-12-24T23:00:00Z&quot;:0,&quot;2026-12-25T00:00:00Z&quot;:0,&quot;2026-12-25T01:00:00Z&quot;:0,&quot;2026-12-25T02:00:00Z&quot;:0,&quot;2026-12-25T03:00:00Z&quot;:0,&quot;2026-12-25T04:00:00Z&quot;:0,&quot;2026-12-25T05:00:00Z&quot;:0,&quot;2026-12-25T06:00:00Z&quot;:0,&quot;2026-12-25T07:00:00Z&quot;:0,&quot;2026-12-25T08:00:00Z&quot;:0,&quot;2026-12-25T09:00:00Z&quot;:0,&quot;2026-12-25T10:00:00Z&quot;:0,&quot;2026-12-25T11:00:00Z&quot;:0,&quot;2026-12-25T12:00:00Z&quot;:0,&quot;2026-12-25T13:00:00Z&quot;:0,&quot;2026-12-25T14:00:00Z&quot;:0,&quot;2026-12-25T15:00:00Z&quot;:0,&quot;2026-12-25T16:00:00Z&quot;:0,&quot;2026-12-25T17:00:00Z&quot;:0,&quot;2026-12-25T18:00:00Z&quot;:0,&quot;2026-12-25T19:00:00Z&quot;:0,&quot;2026-12-25T20:00:00Z&quot;:0,&quot;2026-12-25T21:00:00Z&quot;:0,&quot;2026-12-25T22:00:00Z&quot;:0,&quot;2026-12-25T23:00:00Z&quot;:1,&quot;2026-12-26T00:00:00Z&quot;:0,&quot;2026-12-26T01:00:00Z&quot;:0,&quot;2026-12-26T02:00:00Z&quot;:0,&quot;2026-12-26T03:00:00Z&quot;:0,&quot;2026-12-26T04:00:00Z&quot;:0,&quot;2026-12-26T05:00:00Z&quot;:0,&quot;2026-12-26T06:00:00Z&quot;:0,&quot;2026-12-26T07:00:00Z&quot;:0,&quot;2026-12-26T08:00:00Z&quot;:0,&quot;2026-12-26T09:00:00Z&quot;:0,&quot;2026-12-26T10:00:00Z&quot;:0,&quot;2026-12-26T11:00:00Z&quot;:0}}]"></div>
+  </div>
+</div>
+
+<div class="card mb-3">
+  <div class="card-header">
+    <ul class="nav nav-tabs card-header-tabs">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="service-requests-tab" data-bs-toggle="tab" data-bs-target="#service-requests-contents" type="button" role="tab" aria-controls="service-requests-contents" aria-selected="false">
+          Service Requests
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="service-definitions-tab" data-bs-toggle="tab" data-bs-target="#service-definitions-contents" type="button" role="tab" aria-controls="service-definitions-contents" aria-selected="false">
+          Service Definitions
+        </button>
+      </li>
+    </ul>
+  </div>
+  <div class="card-body">
+    <div class="tab-content">
+      <div class="tab-pane show active" id="service-requests-contents" role="tabpanel" aria-labelledby="service-requests-tab" tabindex="0">
+        <table class="table table-condensed table-bordered table-striped table-responsive">
+  <thead>
+    <tr>
+      <th>Endpoint</th>
+      <th>Service Name</th>
+      <th>Status</th>
+      <th>Description</th>
+      <th>Media</th>
+      <th>Requested At</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Biking &amp; Walking</td>
+        <td>open</td>
+        <td>Looks like street sign down but base remains as trip hazard</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/25/6b2efb6c6f674">
+              <img class="img-responsive" alt="Biking &amp; Walking" src="https://bloomington.in.gov/crm/media/2026/12/25/6b2efb6c6f674" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216123/looks-like-street-sign-down-but-base-remains-as-trip-hazard">about 12 hours ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Water Utility Problems</td>
+        <td>open</td>
+        <td>Per report from plumber while replacing our water heater, our water does not completely shut off. Steady, low pressure stream of water still flows even when shut off. He recommended we reach out to the city for repair.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216122/per-report-from-plumber-while-replacing-our-water-heater-our-water-does-not-completely-shut-off-stea">1 day ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>The dumpster area by garage 1 has had a number of mattresses left by it for over a week.
+
+Please come out on Monday. I&#39;m sure the trash area will be even worse by then</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216121/the-dumpster-area-by-garage-1-has-had-a-number-of-mattresses-left-by-it-for-over-a-week-please-come">1 day ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Parks &amp; Playgrounds</td>
+        <td>open</td>
+        <td>What appears to be a possible tripping hazard as part of Hopewell Commons&#39; interactive Wetland Garden / Undulate public art.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/24/6b2d40c43c9f6">
+              <img class="img-responsive" alt="Parks &amp; Playgrounds" src="https://bloomington.in.gov/crm/media/2026/12/24/6b2d40c43c9f6" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216120/what-appears-to-be-a-possible-tripping-hazard-as-part-of-hopewell-commons-interactive-wetland-garden">2 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Expanded parking area, when compared to current Beacon aerial view. Authorized?</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/23/6b2c874d3edae">
+              <img class="img-responsive" alt="City Performance" src="https://bloomington.in.gov/crm/media/2026/12/23/6b2c874d3edae" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216119/expanded-parking-area-when-compared-to-current-beacon-aerial-view-authorized">2 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Recycling</td>
+        <td>open</td>
+        <td>Hello,
+
+When I stepped outside this morning to retrieve our recycling bin, I discovered that it was missing. I wonder if it may have accidentally fallen into the collection truck.
+
+I am hoping we can receive a replacement soon, although I realize the holiday is upon us. Please let me know the earliest a replacement bin could be delivered.
+
+Thank you, Lawrence J. Ruich</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216118/hello-when-i-stepped-outside-this-morning-to-retrieve-our-recycling-bin-i-discovered-that-it-was-mis">2 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Number one repeal the rainbow turd raise  They don&#39;t deserve it.Number two.How about you?Remove the rainbow trash spray painted on the street.That&#39;s near the courthouse where the rainbow surrendering, commie supporters did everything they could to trash the veterans monuments.
+
+The black lives movement rainbows surrender queers, don&#39;t deserve to have a memorialization for them on the street, not considering that the headphones are now facing years in a federal prison for their bull.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216117/number-one-repeal-the-rainbow-turd-raise-they-dont-deserve-itnumber-twohow-about-youremove-the-rainb">2 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>Our trash was not picked up this morning 12/23/26. Recycling was picked up - but the trash can was left full at the curb. The same happened to neighbors adjacent to us on Longview Ave (the side of the house that we put our trash bin out).</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216116/our-trash-was-not-picked-up-this-morning-122326-recycling-was-picked-up-but-the-trash-can-was-left-f">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>closed</td>
+        <td>My trash collector picked up trash this morning and I think my receptacle wound up in the truck. I need a replacement. Thank you.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216114/my-trash-collector-picked-up-trash-this-morning-and-i-think-my-receptacle-wound-up-in-the-truck-i-ne">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Temporary Signage w/o permit</td>
+        <td>closed</td>
+        <td>Multiple yard signs up all semester! How unfair!!</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216113/multiple-yard-signs-up-all-semester-how-unfair">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Sewer Problems (Storm Sewers)</td>
+        <td>closed</td>
+        <td>Giant puddle of water on westbound 3rd Street in front the turn-in to Academy Sports.  It encroaches into the right and left lanes.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216112/giant-puddle-of-water-on-westbound-3rd-street-in-front-the-turn-in-to-academy-sports-it-encroaches-i">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Traffic Suggestions</td>
+        <td>open</td>
+        <td>On weekdays during the academic year, about 10 a.m. to 4 p.m., near-constant pedestrian crossings on E 10th St between N Fee Ln and N Eagleson Ave back up traffic. With one lane each way, Bloomington Transit and IU buses get trapped and run late. It is also a safety risk, as frustrated drivers may push through gaps while people are crossing.
+
+I am asking the City to work with IU to:
+1. Now: place a crossing guard or traffic officer here 10 a.m. to 4 p.m. on class days.
+2. Long term: install a traffic or pedestrian signal.
+
+Does the federally funded 10th St safety project, including the HAWK signal, cover this stretch? If so, when will work begin? If not, please consider this location.
+
+I would like to meet after the holidays, ideally with Bloomington Transit and IU. I can bring bus delay logs and signatures. Please reply with times and the name of the person responsible for this request.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216111/on-weekdays-during-the-academic-year-about-10-am-to-4-pm-near-constant-pedestrian-crossings-on-e-10t">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Potholes, Other Street Repair</td>
+        <td>open</td>
+        <td>Street light has been replaced with a horribly bright LED. It&#39;s thankfully not blue, but since the leaves have fallen the light is so bright it lights my backyard and especially into my bedroom. Even with the curtains closed the light is so bright from the western window that I can see the shelves on the northern wall, which should be dark. My entire house is now illuminated inside from street lights and dusk-to-dawn lights to the west and outdoor garage lights left on all night + the street light to the east. Since the leaves have fallen it&#39;s been very difficult to get a good night&#39;s sleep because even with all my lights off inside and curtains drawn and blinds closed light still comes in. I can&#39;t imagine what this does to moths and other wildlife. A bagel directing the light to the intersection instead of the entire neighborhood would be very appreciated. Thank you.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/22/6b2b425c0486f">
+              <img class="img-responsive" alt="Potholes, Other Street Repair" src="https://bloomington.in.gov/crm/media/2026/12/22/6b2b425c0486f" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216110/street-light-has-been-replaced-with-a-horribly-bright-led-its-thankfully-not-blue-but-since-the-leav">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>Trash mess still is there. See Closed case #215937</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216109/trash-mess-still-is-there-see-closed-case-215937">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Traffic Suggestions</td>
+        <td>open</td>
+        <td>There is a no parking zone in the alley next to the chipotle, I suggest this zone be changed to a loading zone. The no parking signs do not deter many and confuse others who believe they can park in alleys unmolested. Enforcement of this zone is much harsher on food delivery workers than the general public without actually deterring them from using the space as a loading zone already.
+
+In addition I suggest there be more loading zones on downtown to accommodate transportation company (uber, lyft) and food delivery drivers. Perhaps the parklets that are already closed off when the demand for these services is also lower. 
+As it currently functions, these drivers consistently block traffic on kirkwood, walnut, and college, creating frustrating and unsafe traffic patterns. No amount of citations will discourage them into compliance. The continued violations simply perpetuate an unequal enforcement of a traffic law that is difficult to enforce to begin with. It would be better and just to give them safer locations to utilize.This problem is not going away and should be worked into our traffic patterns sooner rather than later. Note cities like Indianapolis have already taken these measures.
+
+I hope you take my suggestions into consideration especially as you are also considering the effects of drastic changes to college and walnut’s traffic patterns. When you add together all of the vehicles that block traffic (and cannot be cited ie semi trucks, and package delivery vehicles) this problem only grows.
+Thank you.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/22/6b2b18aa28041">
+              <img class="img-responsive" alt="Traffic Suggestions" src="https://bloomington.in.gov/crm/media/2026/12/22/6b2b18aa28041" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216108/there-is-a-no-parking-zone-in-the-alley-next-to-the-chipotle-i-suggest-this-zone-be-changed-to-a-loa">3 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Other</td>
+        <td>open</td>
+        <td>What project is planned for 800 block of S. Park?  I live at 806.  Yesterday Bynum, Fanyo, and Associates were here pulling up manhole covers.  Surveying for City work.  Today the street and sidewalk have blue and green painted markings.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/22/6b2ad34661264">
+              <img class="img-responsive" alt="Other" src="https://bloomington.in.gov/crm/media/2026/12/22/6b2ad34661264" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216107/what-project-is-planned-for-800-block-of-s-park-i-live-at-806-yesterday-bynum-fanyo-and-associates-w">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Recycling</td>
+        <td>open</td>
+        <td>recycling was not picked up today</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216105/recycling-was-not-picked-up-today">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Drainage or Runoff</td>
+        <td>open</td>
+        <td>Potential clogged pipe culvert going under Headley Road. Neighbor reached out and complained about flooding on his property due to clogged drain. Water does tend to pond in this area due to slow intake into culvert.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/22/6b2ac33bc0295">
+              <img class="img-responsive" alt="Drainage or Runoff" src="https://bloomington.in.gov/crm/media/2026/12/22/6b2ac33bc0295" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216104/potential-clogged-pipe-culvert-going-under-headley-road-neighbor-reached-out-and-complained-about-fl">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Parking Meters and Citations</td>
+        <td>open</td>
+        <td>Abandoned Vehicle.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/22/6b2ac154bbefd">
+              <img class="img-responsive" alt="Parking Meters and Citations" src="https://bloomington.in.gov/crm/media/2026/12/22/6b2ac154bbefd" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216103/abandoned-vehicle">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Potholes, Other Street Repair</td>
+        <td>open</td>
+        <td>https://bloomington.in.gov/crm/tickets/view?ticket_id=215350
+
+
+Cheyene--
+I have called you twice and both times you said you would get back to me but I have recieved no calls.
+
+How have you tried to reach me?  
+
+I ask that the sidewalk continue &quot;over&quot; the alley and an apron being poured, not doing anything in the alleyway. Right now,  the stopping of the sidewalk creates an ADA problem. And if Streets is saying that it is a shared driveway, I would like to get that officially designated in writing. And I notice that when 6th street was improved, aprons were poured at curbcuts going to alleys--spaces that look like what you are calling a driveway.  So wht not here on 4th St?  If this alley between my house and Patterson&#39;s is a shared driveway, then we are allowed to build in the shared driveway, right?  
+Sandy.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216102/httpsbloomingtoningovcrmticketsviewticket-id215350-cheyene-i-have-called-you-twice-and-both-times-yo">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Parking on Unimproved Surface</td>
+        <td>closed</td>
+        <td>Auto parking on side of road, half on half off roadway.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216101/auto-parking-on-side-of-road-half-on-half-off-roadway">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Other</td>
+        <td>open</td>
+        <td>A large branch fell off the maple tree in front of my house into the street. Someone moved it to the verge in front of the house. Would you please remove it. Thank you</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216099/a-large-branch-fell-off-the-maple-tree-in-front-of-my-house-into-the-street-someone-moved-it-to-the">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>There has been construction debris all along the East and North side of the property.  Trash and other materials have been there for 2 months.  Also, there is construction work taking place with no permits posted.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216098/there-has-been-construction-debris-all-along-the-east-and-north-side-of-the-property-trash-and-other">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Street &amp; Traffic Signs</td>
+        <td>open</td>
+        <td>Damaged bike route sign and post at intersection of Brighton Avenue and Baldwin Drive.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b29f9ac4cd3e">
+              <img class="img-responsive" alt="Street &amp; Traffic Signs" src="https://bloomington.in.gov/crm/media/2026/12/21/6b29f9ac4cd3e" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216097/damaged-bike-route-sign-and-post-at-intersection-of-brighton-avenue-and-baldwin-drive">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Potholes, Other Street Repair</td>
+        <td>open</td>
+        <td>I have reported the pothole directly inf ront of my driveway at least twice but it has yet to be repaired. It seems that crews were sent but on at least one occasion, but they repaired potholes elsewhere in the street. (FWIW, my street is in terrible condition and has not been fully repaved in the 25 years I have lived in my house.) Anyway, this pothole really needs to be repaired.  I included ohotos in my last request.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216096/i-have-reported-the-pothole-directly-inf-ront-of-my-driveway-at-least-twice-but-it-has-yet-to-be-rep">4 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Debris Removal (Sand, General Street Debris)</td>
+        <td>open</td>
+        <td>The entrance to this cul-de-sac has piles of leave in the street that have been pulled from the edge of the drains after a report was made, but as soon as it rains, the leaves will be pushed back into the drains and block them causing flooding. These leaves are in a street and need to be removed to ensure rainwater goes into the drains. When there was a storm a few weeks ago, every storm drain in this cul-de-sac, the one across the street, and W RCA Drive were blocked by leaves and caused large areas of standing water and flooding.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216094/the-entrance-to-this-cul-de-sac-has-piles-of-leave-in-the-street-that-have-been-pulled-from-the-edge">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Line of Sight</td>
+        <td>open</td>
+        <td>Man taking poop in the alley by my daughter&#39;s apt. Roommate witnessed it. Needle with blood and heroin in it. I paid someone to clean these up. No pictures. Please patrol the alley and have sanitation check it so we don&#39;t have to risk health of ourselves and workers</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216093/man-taking-poop-in-the-alley-by-my-daughters-apt-roommate-witnessed-it-needle-with-blood-and-heroin">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Blocked Sidewalk</td>
+        <td>open</td>
+        <td>Portalet down!</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b29925567c45">
+              <img class="img-responsive" alt="Blocked Sidewalk" src="https://bloomington.in.gov/crm/media/2026/12/21/6b29925567c45" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216092/portalet-down">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>Backyard being used as a dumping ground for construction debris.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b2974d2119da">
+              <img class="img-responsive" alt="Trash" src="https://bloomington.in.gov/crm/media/2026/12/21/6b2974d2119da" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216090/backyard-being-used-as-a-dumping-ground-for-construction-debris">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>More great news from the command and control of a non surrender rainbow commie president ,looks like the Bloomington rainbow surrender queers just lost their S. B1070 Arizona immigration boycott response again.
+
+Repeal the rainbow surrender queers raise</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216089/more-great-news-from-the-command-and-control-of-a-non-surrender-rainbow-commie-president-looks-like">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Blocked Sidewalk</td>
+        <td>open</td>
+        <td>Car parked blocking sidewalk</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b29727a4b953">
+              <img class="img-responsive" alt="Blocked Sidewalk" src="https://bloomington.in.gov/crm/media/2026/12/21/6b29727a4b953" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216088/car-parked-blocking-sidewalk">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Traffic Signals</td>
+        <td>open</td>
+        <td>The pedestrian walk signal on the north east corner of E 4th and S Walnut is too dim to be seen. The &quot;don&#39;t go&quot; orange hand is visible, but the white walk sign is too dim.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216087/the-pedestrian-walk-signal-on-the-north-east-corner-of-e-4th-and-s-walnut-is-too-dim-to-be-seen-the">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>There are numerous neighbors who are leaving trash bins, full (overflowing) included, all the time.   These are in front of the townhomes and are very unsightly.  There is an HOA at Commons at Curry which has repeatedly asked them to put them “out of sight” after pickup but they are not complying. 
+Street is Heritage Way, Bloomington IN 47403.  Off Curry Pike</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216085/there-are-numerous-neighbors-who-are-leaving-trash-bins-full-overflowing-included-all-the-time-these">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Potholes, Other Street Repair</td>
+        <td>open</td>
+        <td>Several potholes are getting quite large in the middle stretch of Burberry lane</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216084/several-potholes-are-getting-quite-large-in-the-middle-stretch-of-burberry-lane">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Other</td>
+        <td>open</td>
+        <td>Large yellow dump truck with a city logo was being driven without license plates and leaking water and mud from the back of the vehicle while it was being driven. The number on the vehicle is partially scraped off, beginning with a seven number.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b2962a9dd2db">
+              <img class="img-responsive" alt="Other" src="https://bloomington.in.gov/crm/media/2026/12/21/6b2962a9dd2db" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216083/large-yellow-dump-truck-with-a-city-logo-was-being-driven-without-license-plates-and-leaking-water-a">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Parks &amp; Playgrounds</td>
+        <td>open</td>
+        <td>There’s a big hole right at the edge of the sidewalk near the end of the bumpy slide</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b2961878a48e">
+              <img class="img-responsive" alt="Parks &amp; Playgrounds" src="https://bloomington.in.gov/crm/media/2026/12/21/6b2961878a48e" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216082/theres-a-big-hole-right-at-the-edge-of-the-sidewalk-near-the-end-of-the-bumpy-slide">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Parks &amp; Playgrounds</td>
+        <td>open</td>
+        <td>Leaves need to be removed. tx</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216081/leaves-need-to-be-removed-tx">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Potholes, Other Street Repair</td>
+        <td>open</td>
+        <td>Potholes multiple on a Dunn 1200 block 
+Please help
+Thank you</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216080/potholes-multiple-on-a-dunn-1200-block-please-help-thank-you">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trash</td>
+        <td>open</td>
+        <td>There is trash leftover from at least two camps (one on Madison and north of 11th and one by the tracks north of 11th). I noticed a dead rat on 11th yesterday, so we may want to take care of it…</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b29465754f1b">
+              <img class="img-responsive" alt="Trash" src="https://bloomington.in.gov/crm/media/2026/12/21/6b29465754f1b" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216079/there-is-trash-leftover-from-at-least-two-camps-one-on-madison-and-north-of-11th-and-one-by-the-trac">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Repeal the rainbow surrender commies supporters raise.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216078/repeal-the-rainbow-surrender-commies-supporters-raise">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Trails</td>
+        <td>open</td>
+        <td>Light is out at pole on PollyGrimshaw trail. 3rd pole east of pete ellis.</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/21/6b2939277a070">
+              <img class="img-responsive" alt="Trails" src="https://bloomington.in.gov/crm/media/2026/12/21/6b2939277a070" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216077/light-is-out-at-pole-on-pollygrimshaw-trail-3rd-pole-east-of-pete-ellis">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Abandoned Vehicle</td>
+        <td>open</td>
+        <td>The red car never seems to move from where it is parked, it always seems to be in the way for trash and recycle pick up, as well as individuals trying to get in and out of the cul-de-sac. They do have a driveway they don&#39;t seem to want to use.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216076/the-red-car-never-seems-to-move-from-where-it-is-parked-it-always-seems-to-be-in-the-way-for-trash-a">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Street &amp; Traffic Signs</td>
+        <td>open</td>
+        <td>On Eagleson, south of 3rd Street, the speed limit sign is 30mph. It should be 25mph.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216075/on-eagleson-south-of-3rd-street-the-speed-limit-sign-is-30mph-it-should-be-25mph">5 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Repeal the rainbow raises you don&#39;t get raise to an elected official.Just because you like to suck on turd, covered packers
+
+
+
+I demand as a constituent that you follow ,The likeness of Tennessee and make sure that the rainbow queers can no longer title themselves. Other than male and female on a marriage license.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216074/repeal-the-rainbow-raises-you-dont-get-raise-to-an-elected-officialjust-because-you-like-to-suck-on">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Still demanding that the rainbow queers lose the rays that they got for merely acknowledging the fact that they like to suck on turds , covered pecker. Good news is, the major baseball league is now taking a giant dump on the rainbow turds.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216073/still-demanding-that-the-rainbow-queers-lose-the-rays-that-they-got-for-merely-acknowledging-the-fac">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Street Trees</td>
+        <td>open</td>
+        <td>Hello, I am requesting an inspection of several trees located just north of my property at 2300 s Milton dr, near my north fence. My house is the last house on the block, and I believe these trees may be on city property or in the public right-of-way because they are outside my property line and people use this ally to go to a north side of this street.
+
+During a storm on September 18, 2026, a piece of one of these trees fell and broke the rear window of my car. Now that the trees have lost their leaves, I can see several branches that already appear broken and are barely still attached to the trees. Yesterday, December 19, 2026, wind caused another small piece to fall onto the roof of my car. Fortunately, it did not cause serious damage this time.
+
+I am concerned that more of these broken or weakened branches could fall toward my fence, driveway, car, or the roof of my front porch, especially during strong winds or storms. I am not necessarily requesting full tree removal. I would appreciate it if Urban Forestry could confirm ownership, inspect the trees as soon as reasonably possible, and remove or prune any hazardous, broken, or deteriorated limbs if needed.
+
+I have attached a combined photo showing the trees, the broken branches, their proximity to my property, and the damage to my car&#39;s rear window. Please let me know if you need additional information. Thank you for your time and assistance.
+
+Jhoan Melendez
+8126799134</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/20/6b280c791928e">
+              <img class="img-responsive" alt="Street Trees" src="https://bloomington.in.gov/crm/media/2026/12/20/6b280c791928e" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216072/hello-i-am-requesting-an-inspection-of-several-trees-located-just-north-of-my-property-at-2300-s-mil">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Sewer Problems (Sanitary Sewers)</td>
+        <td>open</td>
+        <td>On 12/16/2026 (at night) our sewer line became blocked along with waste backup onto the shower room floor.  We initially called CBU and since it was after hours they connected us with Roto Rooter.  Roto Rooter was able to remove the blockage.  They also sent their SeeSnake into the line.  This showed that about 90 feet from the cleanout  and about 4 feet from the road there was damage to the sewer line.  The damage consisted of  roughly round holes on both sides of the sewer line.  (see attached file).  It certainly appeared as if a boring machine produced these holes.  We are aware of some issues that occurred when Gigabite Now was installing their fiber optic cable, and can&#39;t help but make a connection.  We are asking for your assistance in handling this matter.  Thank you.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216071/on-12162026-at-night-our-sewer-line-became-blocked-along-with-waste-backup-onto-the-shower-room-floo">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Animal Control &amp; Neglected Pets</td>
+        <td>open</td>
+        <td>One of the horses kept on this property was loose this morning, and wandering S Rogers St, the private side road, and neighboring properties. Police were called, but the chain went to animal control and the owner, and police did not arrive, so I just want to make sure there is a record of this incident. The fence is severely damaged at multiple points along the fence line and has been left in disrepair and this is not the first time the horses have gotten loose. This is a serious hazard for the horses, neighbors, and traffic along Rogers St.</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216070/one-of-the-horses-kept-on-this-property-was-loose-this-morning-and-wandering-s-rogers-st-the-private">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Biking &amp; Walking</td>
+        <td>open</td>
+        <td>Second request.  Homeowner has moved their sump pump discharge to the sidewalk which is now icing over.  If this is not a street dept issue, please elevate or let me know who to contact 
+
+Sidewalk is on Moores Pike, back side of address listed</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/20/6b27d66a75777">
+              <img class="img-responsive" alt="Biking &amp; Walking" src="https://bloomington.in.gov/crm/media/2026/12/20/6b27d66a75777" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216069/second-request-homeowner-has-moved-their-sump-pump-discharge-to-the-sidewalk-which-is-now-icing-over">6 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>City Performance</td>
+        <td>open</td>
+        <td>Repeal the rainbow surrender morons supporters raises</td>
+        <td>
+        </td>
+        <td><a href="/cities/bloomington/requests/216068/repeal-the-rainbow-surrender-morons-supporters-raises">7 days ago</a></td>
+      </tr>
+      <tr>
+        <td>Bloomington, IN</td>
+        <td>Street &amp; Traffic Signs</td>
+        <td>open</td>
+        <td>Vehicle parked in yellow in front of a stop sign on north summit street</td>
+        <td>
+            <a rel="noopener nofollow" href="https://bloomington.in.gov/crm/media/2026/12/19/6b26b9c72cb81">
+              <img class="img-responsive" alt="Street &amp; Traffic Signs" src="https://bloomington.in.gov/crm/media/2026/12/19/6b26b9c72cb81" />
+</a>        </td>
+        <td><a href="/cities/bloomington/requests/216067/vehicle-parked-in-yellow-in-front-of-a-stop-sign-on-north-summit-street">7 days ago</a></td>
+      </tr>
+  </tbody>
+</table>
+
+      </div>
+      <div class="tab-pane" id="service-definitions-contents" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+        <table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>Service Name</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+      <tr>
+        <td>Debris Removal (Sand, General Street Debris)</td>
+        <td>Report issues involving the removal of sand and other debris off city streets.</td>
+      </tr>
+      <tr>
+        <td>Excessive Growth</td>
+        <td>Report overgrown yards</td>
+      </tr>
+      <tr>
+        <td>Graffiti</td>
+        <td>Report graffiti on public or private structures</td>
+      </tr>
+      <tr>
+        <td>Recycling</td>
+        <td>Report issues related to City of Bloomington recycling collection</td>
+      </tr>
+      <tr>
+        <td>Trash</td>
+        <td>Report trash being where it does not belong or issues with City of Bloomington trash collection</td>
+      </tr>
+      <tr>
+        <td>Yard Waste</td>
+        <td>Report issues related to City of Bloomington yard waste pickup</td>
+      </tr>
+      <tr>
+        <td>Biking &amp; Walking</td>
+        <td>Report issues related to bicycling or walking in Bloomington</td>
+      </tr>
+      <tr>
+        <td>Blocked Sidewalk</td>
+        <td>Report a sidewalk that has been blocked.</td>
+      </tr>
+      <tr>
+        <td>Blocked Street</td>
+        <td>Report a street or alley that has been blocked from access.</td>
+      </tr>
+      <tr>
+        <td>Close Calls</td>
+        <td>Report near collisions involving bicyclists or pedestrians.  This information will be used to help identify hazardous locations</td>
+      </tr>
+      <tr>
+        <td>Inaccessible Parking</td>
+        <td>Report issues with public parking for people with disabilities.</td>
+      </tr>
+      <tr>
+        <td>Nuisance Lights</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Parking Garages</td>
+        <td>Report issues with city parking garages</td>
+      </tr>
+      <tr>
+        <td>Parking Meters and Citations</td>
+        <td>Report issues related to parking citations. This is not a way to appeal a citation.</td>
+      </tr>
+      <tr>
+        <td>Parking on Unimproved Surface</td>
+        <td>Report vehicles continually parked in the grass or other surfaces not prepared for vehicle use</td>
+      </tr>
+      <tr>
+        <td>Parking Permits</td>
+        <td>Report issues with City-issued parking permits</td>
+      </tr>
+      <tr>
+        <td>Potholes, Other Street Repair</td>
+        <td>Report potholes and other issues involving streets in need of repair.</td>
+      </tr>
+      <tr>
+        <td>Request a new Street Light</td>
+        <td>Request a new Street Light</td>
+      </tr>
+      <tr>
+        <td>Scooters, Bike-share and Related Issues</td>
+        <td>Report problems with scooters, bikeshare and related  transportation services.</td>
+      </tr>
+      <tr>
+        <td>Sidewalk &amp; Curb Complaints</td>
+        <td>Report hazardous sidewalks and curbs</td>
+      </tr>
+      <tr>
+        <td>Sidewalk Requests</td>
+        <td>Request a new sidewalk</td>
+      </tr>
+      <tr>
+        <td>Sidewalk Snow Removal</td>
+        <td>Report issues involving snow on public sidewalks</td>
+      </tr>
+      <tr>
+        <td>Street &amp; Traffic Signs</td>
+        <td>Report problems related to street signs and traffic signs.</td>
+      </tr>
+      <tr>
+        <td>Street Lights</td>
+        <td>Duke Energy maintains street lights in Bloomington.  Please report street light outages here: www.duke-energy.com/lightrepair</td>
+      </tr>
+      <tr>
+        <td>Street Snow Removal</td>
+        <td>Report issues involving snow removal of roads within the City of Bloomington.</td>
+      </tr>
+      <tr>
+        <td>Street Trees</td>
+        <td>Tree care requests for trees in right of way</td>
+      </tr>
+      <tr>
+        <td>Taxi Complaints</td>
+        <td>Report issues with taxi cabs</td>
+      </tr>
+      <tr>
+        <td>Traffic Related Complaints</td>
+        <td>Report concerns about dangerous traffic situations including faulty or missing equipment</td>
+      </tr>
+      <tr>
+        <td>Traffic Signals</td>
+        <td>Report an issue or request new traffic signal</td>
+      </tr>
+      <tr>
+        <td>Traffic Suggestions</td>
+        <td>Make a request for the Traffic division including new traffic markings and equipment</td>
+      </tr>
+      <tr>
+        <td>Parks &amp; Playgrounds</td>
+        <td>Report issues related to public spaces maintained by the City of Bloomington Parks &amp; Recreation Department.</td>
+      </tr>
+      <tr>
+        <td>Parks &amp; Rec Buildings</td>
+        <td>Report issues related to buildings maintained by the City of Bloomington Parks &amp; Recreation Department.</td>
+      </tr>
+      <tr>
+        <td>Parks &amp; Rec Programs</td>
+        <td>Report issues related to Parks and Recreation Department programs</td>
+      </tr>
+      <tr>
+        <td>Trails</td>
+        <td>Report issues related to trails maintained by the Parks &amp; Recreation Department</td>
+      </tr>
+      <tr>
+        <td>Abandoned Vehicle</td>
+        <td>Report an abandoned vehicle on public or private property.</td>
+      </tr>
+      <tr>
+        <td>Animal Control &amp; Neglected Pets</td>
+        <td>Report animal-related issues including animal abuse, stray animals or dead animal removal.</td>
+      </tr>
+      <tr>
+        <td>City Construction Projects</td>
+        <td>Report issues related to construction projects of the Bloomington Public Works Department</td>
+      </tr>
+      <tr>
+        <td>Fire Hazards</td>
+        <td>Report potential fire hazards</td>
+      </tr>
+      <tr>
+        <td>Line of Sight</td>
+        <td>Report sight and visibility issues along public streets</td>
+      </tr>
+      <tr>
+        <td>Unsafe Buildings</td>
+        <td>Report a building or structure in an impaired structural condition that makes it unsafe to a person or property.</td>
+      </tr>
+      <tr>
+        <td>Utility Construction Projects</td>
+        <td>Report issues related to construction projects of the Bloomington Utilities Department</td>
+      </tr>
+      <tr>
+        <td>Drainage or Runoff</td>
+        <td>Report a storm water drainage or runoff issue</td>
+      </tr>
+      <tr>
+        <td>Illicit Discharge (Storm Sewers)</td>
+        <td>Report illicit pollution into a storm drain</td>
+      </tr>
+      <tr>
+        <td>Sewer Problems (Sanitary Sewers)</td>
+        <td>Report issues involving the sewage systems of residences and businesses</td>
+      </tr>
+      <tr>
+        <td>Sewer Problems (Storm Sewers)</td>
+        <td>Report issues involving public storm sewers</td>
+      </tr>
+      <tr>
+        <td>Utilities Construction</td>
+        <td>Report issues with construction for projects of the City of Bloomington&#39;s Utilities Department</td>
+      </tr>
+      <tr>
+        <td>Utilities Yardwork</td>
+        <td>Report issues with yardwork performed by the City of Bloomington Utilities Department</td>
+      </tr>
+      <tr>
+        <td>Water Quality</td>
+        <td>Submit comments on the City of Bloomington&#39;s water quality</td>
+      </tr>
+      <tr>
+        <td>Water Utility Billing Problems</td>
+        <td>Report issues with billing services for City of Bloomington Utilities Department</td>
+      </tr>
+      <tr>
+        <td>Water Utility Problems</td>
+        <td>Report issues involving Cit of Bloomington water utilities</td>
+      </tr>
+      <tr>
+        <td>Accessibility Problem</td>
+        <td>Report public facilities where accessibility is difficult for people with disabilities</td>
+      </tr>
+      <tr>
+        <td>Business</td>
+        <td>Provide feedback to the City on a business-related issue</td>
+      </tr>
+      <tr>
+        <td>City Performance</td>
+        <td>Report issues, comments or concerns about the City of Bloomington&#39;s performance in serving the public.</td>
+      </tr>
+      <tr>
+        <td>Food Truck Issues</td>
+        <td>Issues related to Food Trucks, including but not limited to location violations, cleanliness, safety, noise, etc.</td>
+      </tr>
+      <tr>
+        <td>GIS Issue</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Other</td>
+        <td>Misc issues</td>
+      </tr>
+      <tr>
+        <td>Public Art Maintenance</td>
+        <td>Report damage or wear and tear on public art.  Examples of damage: graffiti, words written on the piece, materials used in damage (if known), piece is missing, broken, bent/dented, chipping significantly, lights do not work, etc.
+
+Note: Bloomington has a large collection of public art. But not all of it is City-owned or City-maintained. This form only pertains to City-owned art work.</td>
+      </tr>
+      <tr>
+        <td>Rental Complaint</td>
+        <td>PLEASE NOTE: the uReport system indicates that you may submit your complaint anonymously. While this is true for most issues reported to the City, rental complaints are an exception. You must provide your contact information so HAND can follow up and properly investigate the reported violations.
+
+Before you begin, please carefully review HAND&#39;s policy on complaint inspections: &lt;https://bloomington.in.gov/housing/rental-complaints&gt;</td>
+      </tr>
+      <tr>
+        <td>Report issues with BIRD scooters</td>
+        <td>Report issues with BIRD scooters</td>
+      </tr>
+      <tr>
+        <td>Smoking Violation</td>
+        <td>Report smoking in public places in violation of Bloomington&#39;s Smoking Ordinance</td>
+      </tr>
+      <tr>
+        <td>Temporary Signage w/o permit</td>
+        <td>Planning Violation</td>
+      </tr>
+      <tr>
+        <td>Website &amp; Web Services Feedback</td>
+        <td>Report issues and suggestions involving the bloomington.in.gov website, and other City web services and web apps.</td>
+      </tr>
+      <tr>
+        <td>Wildlife Conflict</td>
+        <td>Report problematic interactions with wildlife.  For sick or aggressive animals contact the shelter directly at 812-349-3492</td>
+      </tr>
+  </tbody>
+</table>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </main>
+    <footer class="page-footer">
+      <div class="container">
+  <div class="row">
+    <div class="col-md-6">
+      <p><strong>Open311 Status</strong> monitors and aggregates the status of dozens of Open311 API endpoints, providing benchmarks and comparative insights.</p>
+    </div>
+    <div class="col-md-6">
+      <ul>
+        <li>
+          Learn more about the <strong>Open311 API</strong> at
+          <a rel="noopener" href="http://www.open311.org/">
+            <i class="fa fa-bullhorn"></i>
+            Open311.org
+</a>        </li>
+        <li>
+          Help us <strong>improve the code</strong> at
+          <a rel="noopener" href="https://github.com/codeforamerica/open311status">
+            <i class="fa fa-github-alt"></i>
+            Github
+</a>        </li>
+        <li>
+          Send us an <strong>email</strong> at
+          <a href="mailto:bensheldon@gmail.com">
+            <i class="fa fa-paper-plane"></i>
+            bensheldon@gmail.com
+</a>        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+    </footer>
+  </body>
+</html>
