@@ -10,6 +10,7 @@ require 'rspec/rails'
 Rails.root.glob('spec/support/**/*.rb').each { |f| require f }
 
 RSpec.configure do |config|
+  config.file_fixture_path = Rails.root.join('spec/fixtures')
   config.infer_spec_type_from_file_location!
   config.filter_rails_from_backtrace!
   config.include ActiveSupport::Testing::TimeHelpers
