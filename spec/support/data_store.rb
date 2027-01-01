@@ -2,7 +2,7 @@
 
 module DataStoreHelpers
   def fixture_json(name)
-    JSON.parse(Rails.root.join("spec/fixtures/#{name}.json").read)
+    JSON.parse(file_fixture("#{name}.json").read)
   end
 
   # Writes a city's data files, with service requests re-dated to be recent.

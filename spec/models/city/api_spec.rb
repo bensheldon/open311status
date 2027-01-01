@@ -7,7 +7,7 @@ RSpec.describe City::Api do
   let(:api) { described_class.new(city) }
 
   it 'fetches the service list and records a status' do
-    stub_request(:get, %r{cityofchicago\.org/open311/v2/services\.json}).to_return(body: Rails.root.join('spec/fixtures/service_list.json').read, headers: { 'Content-Type' => 'application/json' })
+    stub_request(:get, %r{cityofchicago\.org/open311/v2/services\.json}).to_return(body: file_fixture('service_list.json').read, headers: { 'Content-Type' => 'application/json' })
 
     definitions = api.fetch_service_list
     expect(definitions.size).to eq fixture_json('service_list').size
@@ -15,7 +15,7 @@ RSpec.describe City::Api do
   end
 
   it 'fetches service requests and merges them' do
-    stub_request(:get, %r{cityofchicago\.org/open311/v2/requests\.json}).to_return(body: Rails.root.join('spec/fixtures/service_requests.json').read, headers: { 'Content-Type' => 'application/json' })
+    stub_request(:get, %r{cityofchicago\.org/open311/v2/requests\.json}).to_return(body: file_fixture('service_requests.json').read, headers: { 'Content-Type' => 'application/json' })
 
     requests = api.fetch_service_requests
     expect(requests).not_to be_empty
